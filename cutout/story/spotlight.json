@@ -1,0 +1,35 @@
+{
+ "id": "spotlight",
+ "title": "Nobody Noticed As Much As You Think",
+ "youtube": {
+  "title": "Why It Feels Like Everyone Saw That | The Spotlight Effect",
+  "description": "The spotlight effect: we tend to overestimate how much other people notice us.\n\nSource: Gilovich, Medvec and Savitsky (2000), Journal of Personality and Social Psychology, 78(2), 211-222.\n\n#Psychology #SpotlightEffect #Shorts",
+  "tags": ["psychology", "spotlight effect", "social anxiety", "stickman animation"]
+ },
+ "voice": "am_adam",
+ "pace": {"speed": 1.2, "rate": 4.35, "comma": 0.03, "sentence": 0.12, "beat": 0.2, "lead": 0.12, "tail": 1.9},
+ "ambient": {"chords": [[50, 57, 64, 65], [46, 53, 60, 62], [48, 55, 62, 64], [45, 52, 59, 60]]},
+ "beats": [
+  {"id": "hook", "text": "You spill your drink in a crowded room. [0.2] Why does it feel like everyone saw?"},
+  {"id": "name", "text": "Psychologists call this the spotlight effect."},
+  {"id": "shirt", "text": "In one study, a student puts on an embarrassing shirt, with a singer's face on it."},
+  {"id": "room", "text": "Then they walk into a room full of other students."},
+  {"id": "guess", "text": "Afterwards, they guess that about half the room can say who was on it."},
+  {"id": "truth", "text": "The real number? [0.2] Only about a quarter."},
+  {"id": "why", "text": "You live inside your own head. So your mistake feels huge, and you assume it looks huge to them."},
+  {"id": "busy", "text": "But they are busy, worrying about themselves."},
+  {"id": "end", "text": "So next time you spill that drink, remember. [0.25] Fewer people are looking than you think."}
+ ],
+ "shots": [
+  ["hook", null, "mdsSpill"],
+  ["hook", "Why", "mdsFace"],
+  ["name", null, "mdsName", "dip"],
+  ["shirt", null, "mdsShirt", "whip"],
+  ["room", null, "mdsRoom", "push"],
+  ["guess", null, "mdsGuess", "dissolve"],
+  ["truth", null, "mdsTruth"],
+  ["why", null, "mdsInside", "whip"],
+  ["busy", null, "mdsBusy", "push"],
+  ["end", null, "mdsEnd", "dissolve"]
+ ]
+}
