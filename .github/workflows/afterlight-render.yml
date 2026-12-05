@@ -1,26 +1,11 @@
 name: AFTERLIGHT render Short
 on:
-  push:
-    branches: [main, "claude/afterlight-**"]
-    paths:
-      - "cutout/engine/**"
-      - "cutout/audio/**"
-      - "cutout/story/**"
-      - "cutout/film.html"
-      - "cutout/render.mjs"
-      - "cutout/sound.py"
-      - ".github/workflows/afterlight-render.yml"
   workflow_dispatch:
     inputs:
       story:
         description: "Story id (file name in cutout/story, without .json) or 'all'"
         required: true
         default: all
-      publish:
-        description: "Create a GitHub release, which sends the video to YouTube through Zapier. Single story only."
-        type: boolean
-        required: true
-        default: false
 permissions:
   contents: read
 jobs:
@@ -33,7 +18,6 @@ jobs:
       - id: pick
         env:
           STORY: ${{ inputs.story }}
-          PUBLISH: ${{ inputs.publish }}
         run: |
           python3 - <<'PY'
           import glob, json, os
@@ -88,33 +72,3 @@ jobs:
           path: out/afterlight_${{ matrix.story }}.mp4
           if-no-files-found: error
           retention-days: 30
-  # Runs only when a person starts the workflow by hand and ticks "publish".
-  publish:
-    needs: render
-    if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true && inputs.story != 'all' }}
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    env:
-      STORY: ${{ inputs.story }}
-      GH_TOKEN: ${{ github.token }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: afterlight-${{ inputs.story }}
-          path: out
-      - name: Create the release Zapier listens for
-        run: |
-          file="cutout/story/$STORY.json"
-          title="$(jq -r .youtube.title "$file")"
-          jq -r .youtube.description "$file" > notes.md
-          if [ "${#title}" -gt 100 ]; then echo "YouTube titles stop at 100 characters"; exit 1; fi
-          if gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].tag_name' | grep -Eq "^afterlight-$STORY-[0-9]+$"; then
-            echo "$STORY already has a release, so it is not posted twice. Delete that release first to post it again."
-            exit 1
-          fi
-          # a fixed file name, so the Zap can build the download link from the tag
-          cp "out/afterlight_$STORY.mp4" out/video.mp4
-          gh release create "afterlight-$STORY-$GITHUB_RUN_ID" out/video.mp4 \
-            --target "$GITHUB_SHA" --title "$title" --notes-file notes.md

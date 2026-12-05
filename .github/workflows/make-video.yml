@@ -1,0 +1,72 @@
+name: Make video
+# Put a story id in cutout/make.txt and push: this records the narration, renders the
+# video and saves it to the branch "video/<id>".
+on:
+  push:
+    branches: [main]
+    paths: ["cutout/make.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: make-video
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Read the story id
+        run: |
+          id="$(tr -d '[:space:]' < cutout/make.txt | head -c 60)"
+          [[ "$id" =~ ^[a-z0-9-]+$ ]] && test -f "cutout/story/$id.json"
+          echo "STORY=$id" >> "$GITHUB_ENV"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q kokoro huggingface_hub soundfile numpy scipy
+          for i in 1 2 3 4 5; do pip install -q "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" && break || sleep 5; done
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Narrate
+        run: python cutout/tts.py "cutout/story/$STORY.json" "cutout/audio/$STORY"
+      - name: Save narration
+        run: |
+          git config user.name "video-bot"
+          git config user.email "video-bot@users.noreply.github.com"
+          git add "cutout/audio/$STORY"
+          if ! git diff --cached --quiet; then
+            git commit -qm "chore(audio): narration for $STORY"
+            git pull -q --rebase origin "$GITHUB_REF_NAME"
+            git push -q origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - name: Render 1080x1920
+        env:
+          SCALE: "1"
+        run: |
+          mkdir -p out
+          node cutout/render.mjs info out/shots.json
+          python cutout/sound.py "cutout/story/$STORY.json" "cutout/audio/$STORY" out/shots.json out/mix.wav
+          node cutout/render.mjs film "out/$STORY.mp4" out/mix.wav
+          ffmpeg -v error -i "out/$STORY.mp4" -f null -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ env.STORY }}
+          path: out/${{ env.STORY }}.mp4
+          retention-days: 30
+      - name: Save the video to its own branch
+        run: |
+          mkdir deliver && cp "out/$STORY.mp4" deliver/ && cd deliver
+          git init -q
+          git config user.name "video-bot"
+          git config user.email "video-bot@users.noreply.github.com"
+          git add . && git commit -qm "video: $STORY"
+          auth="$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          git -c http.extraheader="AUTHORIZATION: basic $auth" push -qf "https://github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/video/$STORY"
+        env:
+          TOKEN: ${{ github.token }}

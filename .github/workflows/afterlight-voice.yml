@@ -1,12 +1,5 @@
 name: AFTERLIGHT narration
 on:
-  push:
-    branches: [main, "claude/afterlight-**"]
-    paths:
-      - "cutout/story/**"
-      - "cutout/samples/**"
-      - "cutout/tts.py"
-      - ".github/workflows/afterlight-voice.yml"
   workflow_dispatch:
 permissions:
   contents: write
