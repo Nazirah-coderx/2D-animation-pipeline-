@@ -1,0 +1,301 @@
+{
+ "id": "musa",
+ "title": "The King Of Gold",
+ "youtube": {
+  "title": "This King Spent So Much Gold, It Got Cheaper",
+  "description": "In 1324, King Mansa Musa of Mali reached Cairo and spent so much gold that its price there fell. Then came the twist.\n\nWould you spend it, or keep it? Tell me in the comments.\n\nA true story, told mainly from the account of al-Umari, a scholar who wrote about twelve years after the visit. Historians still debate how big the effect on gold really was.\n\nLorelit. Stories time tried to bury.\n\n#history",
+  "tags": [
+   "mansa musa",
+   "mali empire",
+   "african history",
+   "cairo",
+   "gold",
+   "history stories"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.35,
+  "comma": 0.03,
+  "sentence": 0.12,
+  "beat": 0.2,
+  "lead": 0.12,
+  "tail": 1.9
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    62,
+    65
+   ],
+   [
+    46,
+    53,
+    58,
+    62
+   ],
+   [
+    48,
+    55,
+    60,
+    64
+   ],
+   [
+    45,
+    52,
+    57,
+    61
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Can one man make gold cheaper? In old Cairo, they say one king did."
+  },
+  {
+   "id": "king",
+   "text": "His name is Mansa Musa. He rules Mali, a West African empire rich in gold."
+  },
+  {
+   "id": "road",
+   "text": "In thirteen twenty-four, he crosses the desert toward Mecca. His caravan is so huge that writers still argue about its size."
+  },
+  {
+   "id": "cairo",
+   "text": "That July, he reaches Cairo."
+  },
+  {
+   "id": "court",
+   "text": "At the palace, he is told to kiss the ground before the sultan. He refuses."
+  },
+  {
+   "id": "bow",
+   "text": "Then someone whispers to him. I bow to God who made me, Musa says. He kneels, then walks forward. The sultan seats him by his side."
+  },
+  {
+   "id": "gifts",
+   "text": "Now the gold starts to flow. Loads of it for the treasury. A load for every officer of the court."
+  },
+  {
+   "id": "market",
+   "text": "His people shop all over the city. Merchants overcharge them. A shirt worth less than one gold coin sells for five."
+  },
+  {
+   "id": "fall",
+   "text": "So much gold changes hands that its price drops."
+  },
+  {
+   "id": "years",
+   "text": "About twelve years later, a scholar writes that people still talk about it. And gold still has not recovered."
+  },
+  {
+   "id": "twist",
+   "text": "But here is the twist. On the way home, Musa's gold runs out. The man who showered Cairo with gold has to borrow from its merchants. And they charge him dearly."
+  },
+  {
+   "id": "map",
+   "text": "Fifty years later, a map maker on the island of Majorca draws him. A king on a throne, holding gold."
+  },
+  {
+   "id": "end",
+   "text": "He spends a fortune, and the world still knows his name. Would you spend it, or keep it?"
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "mTitle",
+   {
+    "title": "THE KING OF GOLD",
+    "subtitle": "CAIRO, 1324. A TRUE STORY"
+   }
+  ],
+  [
+   "hook",
+   "In",
+   "mSkyline",
+   "dissolve"
+  ],
+  [
+   "king",
+   null,
+   "mThrone",
+   "dip"
+  ],
+  [
+   "king",
+   "He",
+   "mMali",
+   "dissolve"
+  ],
+  [
+   "road",
+   null,
+   "mDesert",
+   "dip"
+  ],
+  [
+   "road",
+   "toward",
+   "mCaravan",
+   "dissolve"
+  ],
+  [
+   "road",
+   "writers",
+   "mEndless"
+  ],
+  [
+   "cairo",
+   null,
+   "mArrive",
+   "dip"
+  ],
+  [
+   "court",
+   null,
+   "mCourt",
+   "dip"
+  ],
+  [
+   "court",
+   "kiss",
+   "mPoint"
+  ],
+  [
+   "court",
+   "He#2",
+   "mRefuse"
+  ],
+  [
+   "bow",
+   null,
+   "mWhisper",
+   "dissolve"
+  ],
+  [
+   "bow",
+   "I",
+   "mSpeak"
+  ],
+  [
+   "bow",
+   "He",
+   "mKneel",
+   "dissolve"
+  ],
+  [
+   "bow",
+   "The",
+   "mSeated",
+   "dissolve"
+  ],
+  [
+   "gifts",
+   null,
+   "mFlow",
+   "dip"
+  ],
+  [
+   "gifts",
+   "Loads",
+   "mTreasury"
+  ],
+  [
+   "gifts",
+   "A",
+   "mOfficers",
+   "dissolve"
+  ],
+  [
+   "market",
+   null,
+   "mMarket",
+   "dip"
+  ],
+  [
+   "market",
+   "Merchants",
+   "mMerchant"
+  ],
+  [
+   "market",
+   "A",
+   "mPrice",
+   "dissolve"
+  ],
+  [
+   "fall",
+   null,
+   "mFall",
+   "dip"
+  ],
+  [
+   "years",
+   null,
+   "mScholar",
+   "dip"
+  ],
+  [
+   "years",
+   "people",
+   "mTalk"
+  ],
+  [
+   "years",
+   "And",
+   "mStill",
+   "dissolve"
+  ],
+  [
+   "twist",
+   null,
+   "mRoad",
+   "dip"
+  ],
+  [
+   "twist",
+   "Musa's",
+   "mEmpty"
+  ],
+  [
+   "twist",
+   "The#3",
+   "mBorrow",
+   "dissolve"
+  ],
+  [
+   "twist",
+   "And",
+   "mLedger"
+  ],
+  [
+   "map",
+   null,
+   "mMapmaker",
+   "dip"
+  ],
+  [
+   "map",
+   "A#2",
+   "mMap",
+   "dissolve"
+  ],
+  [
+   "end",
+   null,
+   "mFinale",
+   {
+    "line1": "WOULD YOU",
+    "line2": "SPEND OR KEEP?",
+    "after": "Would"
+   },
+   "dissolve"
+  ]
+ ]
+}

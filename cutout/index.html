@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090e13">
+<meta name="description" content="A free, browser-based cinematic 2D cutout animation studio proof.">
+<title>AFTERLIGHT — Cinematic Cutout Studio</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="app">
+<header class="topbar">
+  <div class="brand">
+    <div class="mark"><span>A</span></div>
+    <div><p class="eyebrow">INDEPENDENT STORY ENGINE / VISUAL DEVELOPMENT</p><h1>AFTERLIGHT</h1><p class="subline">A vertical-first illustrated storytelling engine</p></div>
+  </div>
+  <span class="status"><i></i> REAL-TIME SCENE</span>
+</header>
+<section class="stage-wrap" aria-label="Vertical 9:16 cinematic Shorts scene">
+  <div id="stage"></div>
+  <div class="scene-label"><b>SCENE STUDY 01</b><span>A character enters a story world</span></div>
+  <div class="hud"><span id="action-label">WALK / PERFORMANCE</span><span id="camera-label">CAMERA / TRACKING</span></div>
+</section>
+<section class="toolbar" aria-label="Animation and camera controls">
+  <div class="control-group">
+    <button id="play" class="primary" type="button">Pause</button>
+    <button id="walk" type="button" aria-pressed="true">Walk cycle</button>
+    <button id="idle" type="button" aria-pressed="false">Hold</button>
+    <button id="wave" type="button" aria-pressed="false">Signal</button>
+  </div>
+  <div class="control-group">
+    <label for="camera">Camera language</label>
+    <select id="camera"><option value="tracking">Tracking shot</option><option value="establishing">Establishing shot</option><option value="push">Slow push-in</option></select>
+  </div>
+</section>
+<p class="note"><strong>ART DIRECTION — STORY-DRIVEN ILLUSTRATED REALISM.</strong> Neutral base character design; costume, palette, setting and atmosphere are selected per story brief. Vertical 9:16 composition for YouTube Shorts.</p>
+<footer><span>AFTERLIGHT / SHORTS FORMAT STUDY</span><span>PIXIJS 8 · CUSTOM CUTOUT RIG · OPEN WEB STACK</span></footer>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

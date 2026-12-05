@@ -1,0 +1,218 @@
+{
+ "id": "mincemeat",
+ "title": "Operation Mincemeat",
+ "youtube": {
+  "title": "They Dressed a Dead Man as a Spy to Fool Hitler",
+  "description": "In 1943, British intelligence took the body of a man who died alone, gave him the name Major William Martin, chained a briefcase of fake invasion plans to his coat, and floated him ashore in Spain. Hitler believed it. This is Operation Mincemeat, a true story of the Second World War.\n\nLorelit. Stories time tried to bury.\n\n#history #ww2",
+  "tags": [
+   "operation mincemeat",
+   "ww2 history",
+   "the man who never was",
+   "world war two",
+   "spy story",
+   "true story",
+   "history stories",
+   "sicily 1943"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    38,
+    45,
+    50,
+    53
+   ],
+   [
+    36,
+    43,
+    48,
+    52
+   ],
+   [
+    34,
+    41,
+    46,
+    50
+   ],
+   [
+    36,
+    43,
+    48,
+    52
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Nineteen forty-three. Britain dresses a dead man as a spy, and floats him ashore to fool Hitler.",
+   "tempo": 1.04
+  },
+  {
+   "id": "setup",
+   "text": "The Allies must invade Sicily. Britain needs Germany looking elsewhere.",
+   "tempo": 1.0
+  },
+  {
+   "id": "body",
+   "text": "A man dies alone in a London warehouse. They give him a name: Major William Martin.",
+   "tempo": 1.0
+  },
+  {
+   "id": "props",
+   "text": "In his pockets: love letters, theatre tickets, a bank warning.",
+   "tempo": 1.0
+  },
+  {
+   "id": "case",
+   "text": "A briefcase, chained to his coat, says the invasion is coming to Greece.",
+   "tempo": 1.0
+  },
+  {
+   "id": "sub",
+   "text": "A submarine carries him to Spain, and slides him into the sea at dawn.",
+   "tempo": 1.0
+  },
+  {
+   "id": "find",
+   "text": "A fisherman finds him. Spain copies the papers for German spies.",
+   "tempo": 1.0
+  },
+  {
+   "id": "swallow",
+   "text": "Hitler believes it, and moves his troops.",
+   "tempo": 1.0
+  },
+  {
+   "id": "pay",
+   "text": "The Allies land in Sicily. Churchill's telegram: Mincemeat swallowed whole.",
+   "tempo": 1.0
+  },
+  {
+   "id": "last",
+   "text": "His name stayed secret fifty years. He was Glyndwr Michael, and he may have saved thousands.",
+   "tempo": 1.0
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "mmWorkshop"
+  ],
+  [
+   "hook",
+   "floats",
+   "mmFloat"
+  ],
+  [
+   "hook",
+   "fool",
+   "mmHitlerCU"
+  ],
+  [
+   "setup",
+   null,
+   "mmMap"
+  ],
+  [
+   "body",
+   null,
+   "mmWarehouse"
+  ],
+  [
+   "body",
+   "They",
+   "mmOfficers"
+  ],
+  [
+   "body",
+   "Major",
+   "mmIDCard"
+  ],
+  [
+   "props",
+   null,
+   "mmTable"
+  ],
+  [
+   "case",
+   null,
+   "mmCase"
+  ],
+  [
+   "case",
+   "says",
+   "mmLetter"
+  ],
+  [
+   "sub",
+   null,
+   "mmSub"
+  ],
+  [
+   "sub",
+   "slides",
+   "mmSlide"
+  ],
+  [
+   "find",
+   null,
+   "mmFisher"
+  ],
+  [
+   "find",
+   "Spain",
+   "mmCopy"
+  ],
+  [
+   "swallow",
+   null,
+   "mmHitlerCU",
+   {
+    "tag": "The man who believed"
+   }
+  ],
+  [
+   "swallow",
+   "moves",
+   "mmTroops"
+  ],
+  [
+   "pay",
+   null,
+   "mmLanding"
+  ],
+  [
+   "pay",
+   "telegram",
+   "mmTelegram"
+  ],
+  [
+   "last",
+   null,
+   "mmGrave"
+  ],
+  [
+   "last",
+   "saved",
+   "mmFinale",
+   {
+    "line1": "THE MAN WHO",
+    "line2": "NEVER WAS.",
+    "after": "thousands"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "id": "roanoke",
+ "title": "The Lost Colony",
+ "youtube": {
+  "title": "Over 100 People Vanished. They Left One Word.",
+  "description": "In 1587, English settlers landed on Roanoke Island. When their governor got back three years later, they were gone, and one word was carved on a post: CROATOAN.\n\nWhat do you think happened to them? Tell me in the comments.\n\nA true story, told mainly from Governor John White's own account of his 1590 return. What became of the settlers is still not proven.\n\nLorelit. Stories time tried to bury.\n\n#history #roanoke",
+  "tags": [
+   "roanoke",
+   "lost colony",
+   "croatoan",
+   "american history",
+   "unsolved mysteries",
+   "history stories"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.35,
+  "comma": 0.03,
+  "sentence": 0.12,
+  "beat": 0.2,
+  "lead": 0.12,
+  "tail": 1.9
+ },
+ "ambient": {
+  "chords": [
+   [
+    45,
+    52,
+    57,
+    60
+   ],
+   [
+    41,
+    48,
+    53,
+    57
+   ],
+   [
+    38,
+    45,
+    50,
+    53
+   ],
+   [
+    40,
+    47,
+    52,
+    56
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Over a hundred people vanish. They leave behind one word."
+  },
+  {
+   "id": "land",
+   "text": "In fifteen eighty-seven, English settlers land on Roanoke Island, in today's North Carolina."
+  },
+  {
+   "id": "baby",
+   "text": "A baby, Virginia Dare, is born. Days later, her grandfather, the governor, sails home for supplies."
+  },
+  {
+   "id": "code",
+   "text": "Before he goes, they agree on a code. If you move, carve the place. If in danger, add a cross."
+  },
+  {
+   "id": "war",
+   "text": "War with Spain delays him. Three years pass."
+  },
+  {
+   "id": "return",
+   "text": "When he returns, he sees a fire in the night. His men blow a trumpet. No one answers."
+  },
+  {
+   "id": "shore",
+   "text": "He lands on his granddaughter's third birthday. The houses are gone."
+  },
+  {
+   "id": "cro",
+   "text": "On a tree, three letters. [0.15] C, R, O."
+  },
+  {
+   "id": "word",
+   "text": "On a post, the whole word. [0.15] [Croatoan](/kɹˌOəˈtOən/). And no cross."
+  },
+  {
+   "id": "hope",
+   "text": "[Croatoan](/kɹˌOəˈtOən/) is an island nearby, home to friends. He feels hope."
+  },
+  {
+   "id": "storm",
+   "text": "Then a storm drives his ships away. He never gets there."
+  },
+  {
+   "id": "today",
+   "text": "Some researchers think the settlers joined the [Croatoan](/kɹˌOəˈtOən/) people. It is still not proven."
+  },
+  {
+   "id": "end",
+   "text": "Did they find a new home, or something far worse?"
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "roTitle",
+   {
+    "title": "THE LOST COLONY",
+    "subtitle": "ROANOKE, 1587. A TRUE STORY"
+   }
+  ],
+  [
+   "hook",
+   "They",
+   "roTease",
+   "dissolve"
+  ],
+  [
+   "land",
+   null,
+   "roShips",
+   "dip"
+  ],
+  [
+   "land",
+   "settlers",
+   "roLanding",
+   "dissolve"
+  ],
+  [
+   "land",
+   "in#2",
+   "roMap",
+   "push"
+  ],
+  [
+   "baby",
+   null,
+   "roBaby",
+   "dip"
+  ],
+  [
+   "baby",
+   "Days",
+   "roSail",
+   "dissolve"
+  ],
+  [
+   "code",
+   null,
+   "roPact",
+   "dip"
+  ],
+  [
+   "code",
+   "If",
+   "roCarve",
+   "push"
+  ],
+  [
+   "code",
+   "If#2",
+   "roCross",
+   "dissolve"
+  ],
+  [
+   "war",
+   null,
+   "roArmada",
+   "whip"
+  ],
+  [
+   "war",
+   "Three",
+   "roYears",
+   "dissolve"
+  ],
+  [
+   "return",
+   null,
+   "roFire",
+   "dip"
+  ],
+  [
+   "return",
+   "His",
+   "roTrumpet",
+   "whip"
+  ],
+  [
+   "return",
+   "No",
+   "roSilence",
+   "dissolve"
+  ],
+  [
+   "shore",
+   null,
+   "roBirthday",
+   "dip"
+  ],
+  [
+   "shore",
+   "The",
+   "roGone",
+   "dissolve"
+  ],
+  [
+   "cro",
+   null,
+   "roTree",
+   "dip"
+  ],
+  [
+   "cro",
+   "C",
+   "roLetters",
+   "push"
+  ],
+  [
+   "word",
+   null,
+   "roPost",
+   "dissolve"
+  ],
+  [
+   "word",
+   "Croatoan",
+   "roWord",
+   "push"
+  ],
+  [
+   "word",
+   "And",
+   "roNoCross",
+   "dissolve"
+  ],
+  [
+   "hope",
+   null,
+   "roIsland",
+   "whip"
+  ],
+  [
+   "hope",
+   "He",
+   "roHope",
+   "dissolve"
+  ],
+  [
+   "storm",
+   null,
+   "roStorm",
+   "whip"
+  ],
+  [
+   "storm",
+   "He",
+   "roAway",
+   "dissolve"
+  ],
+  [
+   "today",
+   null,
+   "roTheory",
+   "dissolve"
+  ],
+  [
+   "today",
+   "It",
+   "roUnproven",
+   "push"
+  ],
+  [
+   "end",
+   null,
+   "roFinale",
+   {
+    "line1": "NEW HOME,",
+    "line2": "OR WORSE?",
+    "after": "or"
+   },
+   "dissolve"
+  ]
+ ]
+}

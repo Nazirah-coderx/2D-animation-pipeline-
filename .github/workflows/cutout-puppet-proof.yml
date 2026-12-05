@@ -1,0 +1,41 @@
+name: Cutout puppet browser proof
+
+on:
+  push:
+    branches:
+      - chatgpt/free-cutout-puppet-engine
+    paths:
+      - "cutout/**"
+      - ".github/workflows/cutout-puppet-proof.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out prototype
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install browser test dependency
+        run: npm install --no-save playwright
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Render and verify cutout demo
+        run: node cutout/smoke-test.mjs
+      - name: Upload browser proof screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: free-cutout-puppet-browser-proof
+          path: |
+            cutout-proof.png
+            cutout-wave-proof.png
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,180 @@
+{
+ "id": "b59",
+ "title": "The Man Who Said No",
+ "youtube": {
+  "title": "The Man Who Stopped World War III",
+  "description": "October 1962. A Soviet submarine, cut off from Moscow, is hit by American depth charges and armed with a nuclear torpedo. Launching it needs three officers to agree. Two say yes. This is the story of Vasili Arkhipov, the man who said no.\n\nLorelit. Stories time tried to bury.\n\n#history #coldwar",
+  "tags": [
+   "vasili arkhipov",
+   "cuban missile crisis",
+   "b-59",
+   "cold war",
+   "nuclear submarine",
+   "true story",
+   "man who saved the world",
+   "history stories"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    33,
+    40,
+    45,
+    48
+   ],
+   [
+    31,
+    38,
+    43,
+    47
+   ],
+   [
+    29,
+    36,
+    41,
+    45
+   ],
+   [
+    31,
+    38,
+    43,
+    47
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "October nineteen sixty-two. A Soviet submarine is under attack, and it carries a nuclear torpedo.",
+   "tempo": 1.04
+  },
+  {
+   "id": "setup",
+   "text": "Hidden near Cuba, the B-59 has lost contact with Moscow. The air is foul. The heat is brutal.",
+   "tempo": 1.0
+  },
+  {
+   "id": "esc",
+   "text": "Then American destroyers drop depth charges, to force it to surface. Inside, the crew thinks war has begun.",
+   "tempo": 1.0
+  },
+  {
+   "id": "blast",
+   "text": "Explosions rock the hull. The lights fail. Men faint in the heat.",
+   "tempo": 1.0
+  },
+  {
+   "id": "vote",
+   "text": "The captain screams: we will die, but we will sink them all. To fire, three officers must agree. Two say yes.",
+   "tempo": 1.0
+  },
+  {
+   "id": "no",
+   "text": "The third is Vasili Arkhipov. He says no. He argues for hours, until the captain gives way.",
+   "tempo": 1.0
+  },
+  {
+   "id": "end",
+   "text": "The sub surfaces, and goes home. The world never knew. One man's no may have saved millions.",
+   "tempo": 1.0
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "sbDeep"
+  ],
+  [
+   "hook",
+   "nuclear",
+   "sbTorpedo"
+  ],
+  [
+   "setup",
+   null,
+   "sbMap"
+  ],
+  [
+   "setup",
+   "lost",
+   "sbRadio"
+  ],
+  [
+   "setup",
+   "air",
+   "sbHeat"
+  ],
+  [
+   "esc",
+   null,
+   "sbDestroyer"
+  ],
+  [
+   "esc",
+   "Inside",
+   "sbFear"
+  ],
+  [
+   "esc",
+   "thinks",
+   "sbFaceCU"
+  ],
+  [
+   "blast",
+   null,
+   "sbBlast"
+  ],
+  [
+   "vote",
+   null,
+   "sbCaptain"
+  ],
+  [
+   "vote",
+   "To",
+   "sbThree"
+  ],
+  [
+   "no",
+   null,
+   "sbArk1"
+  ],
+  [
+   "no",
+   "He",
+   "sbNoCU"
+  ],
+  [
+   "no",
+   "argues",
+   "sbHours"
+  ],
+  [
+   "end",
+   null,
+   "sbSurface"
+  ],
+  [
+   "end",
+   "world",
+   "sbEnd",
+   {
+    "line1": "ONE MAN SAID NO.",
+    "line2": "THE WORLD WENT ON.",
+    "after": "man's"
+   }
+  ]
+ ]
+}

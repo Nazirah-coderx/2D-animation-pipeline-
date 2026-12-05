@@ -1,0 +1,4 @@
+idea: why patient people end up ahead, told with one bag of seed
+type: story
+words: 200
+# third run, with a worked example and a plan step

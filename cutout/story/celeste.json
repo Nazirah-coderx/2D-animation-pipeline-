@@ -1,0 +1,188 @@
+{
+ "id": "celeste",
+ "title": "The Ship With Nobody Aboard",
+ "youtube": {
+  "title": "The Ship Found With Nobody Aboard | Mary Celeste, 1872",
+  "description": "December 1872: the Mary Celeste was found drifting in the Atlantic, still afloat, with all ten people gone. The scene of them leaving in the boat is a reconstruction of one theory.\n\n#MaryCeleste #GhostShip #SeaMystery #Atlantic",
+  "tags": [
+   "Mary Celeste",
+   "ghost ship",
+   "sea mystery",
+   "Atlantic Ocean"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {"speed": 1.2, "rate": 4.35, "comma": 0.03, "sentence": 0.12, "beat": 0.2, "lead": 0.12, "tail": 1.9},
+ "ambient": {
+  "chords": [
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    41,
+    48,
+    55,
+    57
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    43,
+    50,
+    57,
+    59
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "drift",
+   "text": "December, eighteen seventy-two. Out in the Atlantic, a ship drifts all by herself."
+  },
+  {
+   "id": "board",
+   "text": "Sailors from a passing vessel row across, and climb aboard. [0.15] There is nobody there."
+  },
+  {
+   "id": "voyage",
+   "text": "Weeks earlier, the Mary Celeste had left New York with ten people. The captain, his wife, their little daughter, and seven crew."
+  },
+  {
+   "id": "below",
+   "text": "Their belongings are still below. So is almost all of her cargo, barrels of alcohol."
+  },
+  {
+   "id": "clues",
+   "text": "But there is water in the hold. One pump has been taken apart. And the only boat [0.15] is gone."
+  },
+  {
+   "id": "log",
+   "text": "The last log entry was written more than a week earlier."
+  },
+  {
+   "id": "theory",
+   "text": "One theory says the captain feared she was sinking, and ordered everyone into the boat."
+  },
+  {
+   "id": "end",
+   "text": "The ship stayed afloat. [0.2] The ten people were never found."
+  }
+ ],
+ "shots": [
+  [
+   "drift",
+   null,
+   "adrift",
+   {
+    "title": "MARY CELESTE",
+    "subtitle": "ATLANTIC OCEAN  ·  DECEMBER 1872"
+   }
+  ],
+  [
+   "drift",
+   "a",
+   "adriftClose",
+   "dissolve"
+  ],
+  [
+   "board",
+   null,
+   "approach",
+   "dissolve"
+  ],
+  [
+   "board",
+   "and",
+   "deckBoard"
+  ],
+  [
+   "board",
+   "There",
+   "emptyWheel"
+  ],
+  [
+   "voyage",
+   null,
+   "map",
+   {
+    "date": "7 NOVEMBER 1872"
+   },
+   "dip"
+  ],
+  [
+   "voyage",
+   "The#2",
+   "people",
+   {
+    "word": "captain"
+   },
+   "dissolve"
+  ],
+  [
+   "below",
+   null,
+   "cabin",
+   "dip"
+  ],
+  [
+   "below",
+   "So",
+   "hold",
+   "dissolve"
+  ],
+  [
+   "clues",
+   null,
+   "flooded"
+  ],
+  [
+   "clues",
+   "One",
+   "pump"
+  ],
+  [
+   "clues",
+   "And",
+   "noBoat",
+   {
+    "big": "THE ONLY BOAT",
+    "small": "GONE",
+    "word": "gone"
+   }
+  ],
+  [
+   "log",
+   null,
+   "logbook",
+   {
+    "date": "25 NOVEMBER",
+    "place": "Near Santa Maria, Azores"
+   },
+   "dissolve"
+  ],
+  [
+   "theory",
+   null,
+   "leaving",
+   "dip"
+  ],
+  [
+   "end",
+   null,
+   "endShip",
+   {
+    "line1": "WHY DID THEY",
+    "line2": "LEAVE?",
+    "after": "found+0.6"
+   },
+   "dissolve"
+  ]
+ ]
+}

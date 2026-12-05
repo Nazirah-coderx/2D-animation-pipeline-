@@ -1,0 +1,46 @@
+name: AFTERLIGHT narration
+on:
+  push:
+    branches: [main, "claude/afterlight-**"]
+    paths:
+      - "cutout/story/**"
+      - "cutout/samples/**"
+      - "cutout/tts.py"
+      - ".github/workflows/afterlight-voice.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install Kokoro
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q kokoro huggingface_hub soundfile numpy
+          for i in 1 2 3 4 5; do pip install -q "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" && break || sleep 5; done
+      - name: Generate narration
+        run: |
+          for story in cutout/story/*.json; do
+            id=$(basename "$story" .json)
+            python cutout/tts.py "$story" "cutout/audio/$id"
+          done
+          # script-only drafts: narrated for listening, never rendered or published
+          for story in cutout/samples/*.json; do
+            id=$(basename "$story" .json)
+            python cutout/tts.py "$story" "cutout/audio/samples/$id"
+          done
+      - name: Commit narration
+        run: |
+          git config user.name "afterlight-bot"
+          git config user.email "afterlight-bot@users.noreply.github.com"
+          git add cutout/audio
+          git diff --cached --quiet && exit 0
+          git commit -qm "chore(audio): narration and word timings"
+          git pull -q --rebase origin "${GITHUB_REF_NAME}"
+          git push -q origin "HEAD:${GITHUB_REF_NAME}"

@@ -1,0 +1,55 @@
+{
+ "id": "one-bag-of-seed-qwen",
+ "title": "One Bag of Seed",
+ "kind": "story",
+ "request": "6c6a66edecde6358",
+ "writer": "qwen/qwen3.8-27b",
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.35,
+  "comma": 0.03,
+  "sentence": 0.12,
+  "beat": 0.2,
+  "lead": 0.12,
+  "tail": 1.9
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Why do the quiet ones always end up with the most? One bag of seed explains it."
+  },
+  {
+   "id": "reset",
+   "text": "A drought kills every crop in the valley. A cart rolls in with seed. One bag per person."
+  },
+  {
+   "id": "first",
+   "text": "The first group cooks it that night. One meal. Empty by morning."
+  },
+  {
+   "id": "second",
+   "text": "The second group plants. Six weeks later they harvest. They eat, they save one small bag for next spring. Same every year. They never starve. They never get ahead."
+  },
+  {
+   "id": "turn",
+   "text": "The third group notices one thing: after harvest, the second group always tosses about two handfuls to the birds. Not enough to matter. So they walk up and say: Give us those two handfuls. By next planting you get back a full bag. The second group agrees. Two handfuls is nothing. A full bag is dinner."
+  },
+  {
+   "id": "weeks",
+   "text": "The third group plants those handfuls in river soil. Harvests a full bag plus more to plant again. They do the same with four more neighbours. Now they hold six bags."
+  },
+  {
+   "id": "months",
+   "text": "By spring two, they hold twenty. They buy the river plot. They hire the first group to dig."
+  },
+  {
+   "id": "squeeze",
+   "text": "The second group's plots shrink. The best soil is gone. They still eat, still save one bag. But the gap is now measured in acres."
+  },
+  {
+   "id": "end",
+   "text": "One drought. One crate. The first group is gone. The second still gets by. The third group owns the river."
+  }
+ ]
+}

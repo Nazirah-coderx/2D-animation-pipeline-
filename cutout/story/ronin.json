@@ -1,0 +1,319 @@
+{
+ "id": "ronin",
+ "title": "The 47 Ronin",
+ "youtube": {
+  "title": "47 Samurai Pretended to Be Drunks for 2 Years",
+  "description": "In 1701, Lord Asano drew a dagger in the shogun's palace and was ordered to die. His forty-seven samurai spent nearly two years pretending to be worthless, then struck. Would you have waited that long? Tell me in the comments.\n\nA true story: the Akō incident of 1701 to 1703. Later plays and films added many details, so this telling keeps to the events historians agree on.\n\nLorelit. Stories time tried to bury.\n\n#history #samurai",
+  "tags": [
+   "47 ronin",
+   "forty-seven ronin",
+   "samurai",
+   "japan history",
+   "akō incident",
+   "true story",
+   "history stories"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    43,
+    50,
+    55,
+    58
+   ],
+   [
+    41,
+    48,
+    53,
+    56
+   ],
+   [
+    38,
+    45,
+    50,
+    53
+   ],
+   [
+    40,
+    47,
+    52,
+    55
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Forty-seven samurai spend two years pretending to be worthless.",
+   "tempo": 1.05
+  },
+  {
+   "id": "insult",
+   "text": "Japan, seventeen oh one. A court official mocks Lord Asano. He draws a dagger inside the shogun's palace."
+  },
+  {
+   "id": "law",
+   "text": "The shogun orders him to die that day.",
+   "tempo": 1.05
+  },
+  {
+   "id": "ronin",
+   "text": "His samurai become [ronin](/ɹˈOnɪn/), warriors with no master."
+  },
+  {
+   "id": "drink",
+   "text": "Their leader, [Ōishi](/ˈOIʃi/), drinks. He wanders the pleasure district, sends his wife away, and lets the world laugh. Legend says a samurai even spits on him. He does nothing.",
+   "tempo": 1.03
+  },
+  {
+   "id": "spies",
+   "text": "Enemy spies watch him, and relax.",
+   "tempo": 1.05
+  },
+  {
+   "id": "raid",
+   "text": "One winter night, forty-seven [ronin](/ɹˈOnɪn/) storm the mansion of Kira, who mocked their lord.",
+   "tempo": 1.05
+  },
+  {
+   "id": "fight",
+   "text": "Guards pour out. Steel flashes in the snow. The ronin cut through every one.",
+   "tempo": 1.05
+  },
+  {
+   "id": "find",
+   "text": "They search the house, and find Kira hiding in a courtyard."
+  },
+  {
+   "id": "end",
+   "text": "They offer him an honorable death. He says nothing. So they take his head."
+  },
+  {
+   "id": "grave",
+   "text": "They carry it to their master's grave. Then they surrender."
+  },
+  {
+   "id": "law2",
+   "text": "The shogun orders them to die. One is spared. Forty-six obey."
+  },
+  {
+   "id": "last",
+   "text": "They are buried beside their lord. And every December, people still visit that grave."
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "rnTitle",
+   {
+    "subtitle": "JAPAN, 1701. A TRUE STORY"
+   }
+  ],
+  [
+   "hook",
+   "pretending",
+   "rnStreet",
+   "push"
+  ],
+  [
+   "insult",
+   null,
+   "rnEdo",
+   "dip"
+  ],
+  [
+   "insult",
+   "A",
+   "rnHall",
+   "push"
+  ],
+  [
+   "insult",
+   "draws",
+   "rnDagger",
+   "push"
+  ],
+  [
+   "law",
+   null,
+   "rnVerdict",
+   "dip"
+  ],
+  [
+   "ronin",
+   null,
+   "rnGate",
+   "dip"
+  ],
+  [
+   "drink",
+   null,
+   "rnTavern",
+   "dip"
+  ],
+  [
+   "drink",
+   "wanders",
+   "rnStreet",
+   {
+    "chip": "DRUNK BY DAY"
+   },
+   "push"
+  ],
+  [
+   "drink",
+   "sends",
+   "rnFarewell",
+   "dip"
+  ],
+  [
+   "drink",
+   "lets",
+   "rnStreet",
+   "whip"
+  ],
+  [
+   "drink",
+   "spits",
+   "rnSpit",
+   "dip"
+  ],
+  [
+   "spies",
+   null,
+   "rnSpy",
+   "dip"
+  ],
+  [
+   "raid",
+   null,
+   "rnNight",
+   "dip"
+  ],
+  [
+   "raid",
+   "storm",
+   "rnOverRaid",
+   "push"
+  ],
+  [
+   "raid",
+   "who",
+   "rnBreak",
+   "whip"
+  ],
+  [
+   "fight",
+   null,
+   "rnFight",
+   {
+    "mode": "a"
+   },
+   "dip"
+  ],
+  [
+   "fight",
+   "Steel",
+   "rnFightOver",
+   "whip"
+  ],
+  [
+   "fight",
+   "ronin",
+   "rnFight",
+   {
+    "mode": "b"
+   },
+   "push"
+  ],
+  [
+   "find",
+   null,
+   "rnOverRaid",
+   {
+    "mode": "search"
+   },
+   "dip"
+  ],
+  [
+   "find",
+   "hiding",
+   "rnCourt",
+   "push"
+  ],
+  [
+   "end",
+   null,
+   "rnOffer2",
+   "dip"
+  ],
+  [
+   "end",
+   "says",
+   "rnKiraFear",
+   "push"
+  ],
+  [
+   "end",
+   "So",
+   "rnShadow",
+   "whip"
+  ],
+  [
+   "grave",
+   null,
+   "rnProcession",
+   "dip"
+  ],
+  [
+   "grave",
+   "Then",
+   "rnSurrender",
+   "push"
+  ],
+  [
+   "law2",
+   null,
+   "rnVerdict",
+   {
+    "chip": "THE VERDICT"
+   },
+   "dip"
+  ],
+  [
+   "law2",
+   "One",
+   "rnCandles",
+   "dissolve"
+  ],
+  [
+   "last",
+   null,
+   "rnOverGraves",
+   "dip"
+  ],
+  [
+   "last",
+   "still",
+   "rnFinale",
+   {
+    "line1": "AND THEY ARE",
+    "line2": "REMEMBERED.",
+    "after": "grave"
+   },
+   "dissolve"
+  ]
+ ]
+}

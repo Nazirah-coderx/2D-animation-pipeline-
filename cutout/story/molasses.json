@@ -1,0 +1,205 @@
+{
+ "id": "molasses",
+ "title": "The Great Molasses Flood",
+ "youtube": {
+  "title": "The Day a Wave of Molasses Hit Boston",
+  "description": "January 15, 1919. A giant tank in Boston's North End bursts, and a wave of molasses sweeps through the streets at 35 miles an hour. Twenty-one people died. The case that followed changed how buildings are made.\n\nLorelit. Stories time tried to bury.\n\n#history #truestory",
+  "tags": [
+   "great molasses flood",
+   "boston 1919",
+   "molasses",
+   "boston history",
+   "true story",
+   "weird history",
+   "north end boston",
+   "history stories"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    40,
+    47,
+    52,
+    55
+   ],
+   [
+    38,
+    45,
+    50,
+    54
+   ],
+   [
+    36,
+    43,
+    48,
+    52
+   ],
+   [
+    38,
+    45,
+    50,
+    54
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "January fifteenth, nineteen nineteen. A wave of molasses, twenty-five feet high, is about to hit Boston at thirty-five miles an hour.",
+   "tempo": 1.04
+  },
+  {
+   "id": "setup",
+   "text": "A giant tank towers over the North End, holding over two million gallons. It leaks constantly, so the company paints it brown to hide it.",
+   "tempo": 1.0
+  },
+  {
+   "id": "esc",
+   "text": "Then the weather turns warm. The tank groans. Rivets shoot out like bullets.",
+   "tempo": 1.0
+  },
+  {
+   "id": "burst",
+   "text": "At lunchtime, it bursts. A wall of syrup sweeps through the streets, crushing houses and ripping apart an elevated railway.",
+   "tempo": 1.0
+  },
+  {
+   "id": "after",
+   "text": "Rescuers wade in, but the molasses is cold and thick as glue. Twenty-one people die.",
+   "tempo": 1.0
+  },
+  {
+   "id": "court",
+   "text": "The company blames anarchists. But the court blames the company, and the case changes the rules for building.",
+   "tempo": 1.0
+  },
+  {
+   "id": "end",
+   "text": "Today, engineers must sign off every plan. And on hot days, they say the North End still smells sweet.",
+   "tempo": 1.0
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "mlStreet"
+  ],
+  [
+   "hook",
+   "wave",
+   "mlWaveRuler"
+  ],
+  [
+   "hook",
+   "thirty-five",
+   "mlSpeed"
+  ],
+  [
+   "setup",
+   null,
+   "mlTankLow"
+  ],
+  [
+   "setup",
+   "leaks",
+   "mlSeam"
+  ],
+  [
+   "setup",
+   "paints",
+   "mlPaint"
+  ],
+  [
+   "esc",
+   null,
+   "mlWarm"
+  ],
+  [
+   "esc",
+   "tank",
+   "mlGroan"
+  ],
+  [
+   "esc",
+   "Rivets",
+   "mlRivet"
+  ],
+  [
+   "burst",
+   null,
+   "mlBurst"
+  ],
+  [
+   "burst",
+   "wall",
+   "mlWall3"
+  ],
+  [
+   "burst",
+   "crushing",
+   "mlCrush"
+  ],
+  [
+   "burst",
+   "ripping",
+   "mlRail"
+  ],
+  [
+   "after",
+   null,
+   "mlRescue"
+  ],
+  [
+   "after",
+   "cold",
+   "mlThick"
+  ],
+  [
+   "after",
+   "Twenty-one",
+   "mlTally"
+  ],
+  [
+   "court",
+   null,
+   "mlBlame"
+  ],
+  [
+   "court",
+   "But",
+   "mlCourt"
+  ],
+  [
+   "court",
+   "changes",
+   "mlRules"
+  ],
+  [
+   "end",
+   null,
+   "mlSign"
+  ],
+  [
+   "end",
+   "And",
+   "mlSweet",
+   {
+    "line1": "THE NORTH END STILL",
+    "line2": "SMELLS SWEET.",
+    "after": "smells"
+   }
+  ]
+ ]
+}

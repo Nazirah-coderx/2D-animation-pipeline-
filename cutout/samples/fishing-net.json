@@ -1,0 +1,63 @@
+{
+ "id": "fishing-net",
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.35,
+  "comma": 0.03,
+  "sentence": 0.12,
+  "beat": 0.2,
+  "lead": 0.12,
+  "tail": 1.9
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "How can two neighbours start with nothing, and only one end up owning the harbour? It began with a fishing net."
+  },
+  {
+   "id": "storm",
+   "text": "One night, a storm flattens a small island. By sunrise, the boats are splinters, the houses are mud, and nobody owns a single coin."
+  },
+  {
+   "id": "gift",
+   "text": "Then a crate washes ashore. Inside are fishing nets. Exactly one for every person."
+  },
+  {
+   "id": "sellers",
+   "text": "Some sell theirs before lunch. For one glorious week, they feast. On day eight, the money is gone."
+  },
+  {
+   "id": "fishers",
+   "text": "Others hold on tight. Each morning they wade in, haul up a few fish, and finish them by dark. Hard work. Full stomachs. Nothing spare."
+  },
+  {
+   "id": "idea",
+   "text": "But a few notice something the rest have missed. A net sleeps all night. So they knock on doors with an offer. Lend it to us after sunset, and we'll pay you in fish."
+  },
+  {
+   "id": "wants",
+   "text": "One side saw a free supper. The other saw a second shift."
+  },
+  {
+   "id": "grow",
+   "text": "Within a month, borrowed nets are working around the clock. The extra catch buys up every net the sellers gave away. Soon it buys a boat. Then five."
+  },
+  {
+   "id": "squeeze",
+   "text": "Now the sellers have nothing left to trade, except their mornings. So they trade those."
+  },
+  {
+   "id": "tide",
+   "text": "Out on the water, the big boats are scooping up fish long before they reach the shallows. The waders start walking home empty."
+  },
+  {
+   "id": "hire",
+   "text": "One by one, they climb aboard too. Their wages? Fish."
+  },
+  {
+   "id": "split",
+   "text": "Same storm. Same crate. Same net. Today, a few people on that island own the boats, and everyone else rows them."
+  }
+ ]
+}

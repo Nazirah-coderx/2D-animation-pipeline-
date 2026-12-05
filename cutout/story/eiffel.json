@@ -1,0 +1,303 @@
+{
+ "id": "eiffel",
+ "title": "The Man Who Sold The Eiffel Tower",
+ "youtube": {
+  "title": "He Sold the Eiffel Tower. Then Tried Again.",
+  "description": "Paris, 1925. A con man named Victor Lustig reads that the Eiffel Tower costs a fortune to repair, and sees his chance. As the story goes, he faked government letters, called scrap dealers to a grand hotel and sold them the tower for scrap.\n\nWould you have fallen for it? Tell me in the comments.\n\nA true story, as it is told in Smithsonian Magazine and other accounts of Lustig's life. Some details come from his own telling and cannot be fully proven.\n\nLorelit. Stories time tried to bury.\n\n#history #conman",
+  "tags": [
+   "eiffel tower",
+   "victor lustig",
+   "con man",
+   "true story",
+   "history stories",
+   "paris 1925",
+   "alcatraz"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.35,
+  "comma": 0.03,
+  "sentence": 0.12,
+  "beat": 0.2,
+  "lead": 0.12,
+  "tail": 1.9
+ },
+ "ambient": {
+  "chords": [
+   [
+    45,
+    52,
+    57,
+    60
+   ],
+   [
+    43,
+    50,
+    55,
+    58
+   ],
+   [
+    41,
+    48,
+    53,
+    57
+   ],
+   [
+    40,
+    47,
+    52,
+    56
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "You can't sell the Eiffel Tower. This man does."
+  },
+  {
+   "id": "paris",
+   "text": "Paris, nineteen twenty-five. Con man Victor [Lustig](/lˈʌstɪɡ/) reads that the tower costs a fortune to fix."
+  },
+  {
+   "id": "letters",
+   "text": "He fakes government letters and invites scrap dealers to a grand hotel."
+  },
+  {
+   "id": "pitch",
+   "text": "He whispers, the tower is coming down. Who wants the metal?"
+  },
+  {
+   "id": "mark",
+   "text": "He picks [André](/ˈɑndɹA/) [Poisson](/pwɑsˈOn/), a dealer hungry to prove himself."
+  },
+  {
+   "id": "bribe",
+   "text": "Now the clever part. [Lustig](/lˈʌstɪɡ/) hints that he wants a bribe."
+  },
+  {
+   "id": "believe",
+   "text": "As the story goes, that wins [Poisson](/pwɑsˈOn/) over. A crooked official feels real."
+  },
+  {
+   "id": "run",
+   "text": "He pays. [Lustig](/lˈʌstɪɡ/) bolts to Austria."
+  },
+  {
+   "id": "silence",
+   "text": "And the news? Silent. His victim is too ashamed to report it."
+  },
+  {
+   "id": "again",
+   "text": "So he comes back to sell it again. This time, someone calls the police."
+  },
+  {
+   "id": "jail",
+   "text": "Years later, in America, fake money catches him. He lands in Alcatraz."
+  },
+  {
+   "id": "end",
+   "text": "His death certificate? It calls him an apprentice salesman."
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "efTitle",
+   {
+    "subtitle": "PARIS, 1925. AS THE STORY GOES"
+   }
+  ],
+  [
+   "hook",
+   "This",
+   "efEyes",
+   "push"
+  ],
+  [
+   "paris",
+   null,
+   "efStreet",
+   "dip"
+  ],
+  [
+   "paris",
+   "Con",
+   "efFace",
+   "push"
+  ],
+  [
+   "paris",
+   "reads",
+   "efPaper",
+   "whip"
+  ],
+  [
+   "paris",
+   "costs",
+   "efRust",
+   "push"
+  ],
+  [
+   "letters",
+   null,
+   "efPen",
+   "dip"
+  ],
+  [
+   "letters",
+   "invites",
+   "efEnvelopes",
+   "whip"
+  ],
+  [
+   "letters",
+   "grand",
+   "efHotel",
+   "push"
+  ],
+  [
+   "pitch",
+   null,
+   "efWhisper",
+   "dip"
+  ],
+  [
+   "pitch",
+   "coming",
+   "efDown",
+   "dissolve"
+  ],
+  [
+   "pitch",
+   "Who",
+   "efDealers"
+  ],
+  [
+   "mark",
+   null,
+   "efPick",
+   "dip"
+  ],
+  [
+   "mark",
+   "a",
+   "efPoisson",
+   "push"
+  ],
+  [
+   "bribe",
+   null,
+   "efClever",
+   "dip"
+  ],
+  [
+   "bribe",
+   "hints",
+   "efRub",
+   "whip"
+  ],
+  [
+   "believe",
+   null,
+   "efDoubt"
+  ],
+  [
+   "believe",
+   "A",
+   "efSplit",
+   "whip"
+  ],
+  [
+   "run",
+   null,
+   "efMoney",
+   "dip"
+  ],
+  [
+   "run",
+   "Lustig",
+   "efTrain",
+   "whip"
+  ],
+  [
+   "run",
+   "Austria",
+   "efMap",
+   "dissolve"
+  ],
+  [
+   "silence",
+   null,
+   "efRead",
+   "dip"
+  ],
+  [
+   "silence",
+   "His",
+   "efShame",
+   "dissolve"
+  ],
+  [
+   "again",
+   null,
+   "efReturn",
+   "whip"
+  ],
+  [
+   "again",
+   "This",
+   "efPhone"
+  ],
+  [
+   "again",
+   "police",
+   "efPolice",
+   "push"
+  ],
+  [
+   "jail",
+   null,
+   "efFake",
+   "dip"
+  ],
+  [
+   "jail",
+   "He",
+   "efRock",
+   "dissolve"
+  ],
+  [
+   "jail",
+   "Alcatraz",
+   "efBars",
+   "push"
+  ],
+  [
+   "end",
+   null,
+   "efCert",
+   "dip"
+  ],
+  [
+   "end",
+   "apprentice",
+   "efTyped",
+   "push"
+  ],
+  [
+   "end",
+   "salesman+0.95",
+   "efFinale",
+   {
+    "line1": "APPRENTICE",
+    "line2": "SALESMAN.",
+    "after": "salesman+1.0"
+   },
+   "dissolve"
+  ]
+ ]
+}

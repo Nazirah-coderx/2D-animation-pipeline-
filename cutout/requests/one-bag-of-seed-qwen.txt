@@ -1,0 +1,5 @@
+# same idea as one-bag-of-seed, written by a different model to compare
+idea: why patient people end up ahead, told with one bag of seed
+type: story
+words: 200
+model: qwen/qwen3.8-27b

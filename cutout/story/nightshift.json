@@ -1,0 +1,83 @@
+{
+ "id": "nightshift",
+ "title": "The Night Shift",
+ "youtube": {
+  "title": "Why This Skyscraper Lights Up at 2 A.M. Every Night",
+  "description": "Every night at 2 a.m., a glass tower lights its windows in the same shape, and nobody will admit to doing it. A new night guard climbs the stairs to find out who is one floor ahead of her.\n\nA fictional story. Lorelit. Stories time tried to bury.\n\n#mystery #shortstory",
+  "tags": [
+   "mystery story",
+   "short story",
+   "night shift",
+   "skyscraper",
+   "modern story",
+   "fictional story",
+   "storytime",
+   "heartwarming"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    45,
+    52,
+    57,
+    60
+   ],
+   [
+    41,
+    48,
+    53,
+    57
+   ],
+   [
+    43,
+    50,
+    55,
+    59
+   ],
+   [
+    40,
+    47,
+    52,
+    55
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Every night at two a.m., a glass tower lights its windows in the same shape. Nobody inside admits to doing it, and the cameras never catch who does.",
+   "tempo": 1.04
+  },
+  {
+   "id": "setup",
+   "text": "Dana, the new night guard, checks the logs and the cameras. Every floor is empty. Every door is locked. Nothing makes sense."
+  },
+  {
+   "id": "esc",
+   "text": "On the third night, she climbs the stairs. Each floor she reaches, the lights have just gone dark. Someone is always one floor ahead."
+  },
+  {
+   "id": "tense",
+   "text": "On the top floor, a cleaner named Rosa stands at the window, looking across the street at a children's hospital."
+  },
+  {
+   "id": "reveal",
+   "text": "Her son is a patient there. He counts lights to sleep. So every night, Rosa switches on the windows, floor by floor, to draw him a heart."
+  },
+  {
+   "id": "end",
+   "text": "Dana switched off the cameras and never filed a report. She told the day shift it was a wiring fault. Across the street, one small window blinked twice."
+  }
+ ]
+}

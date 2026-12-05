@@ -1,0 +1,205 @@
+{
+ "id": "plague",
+ "title": "The Dancing Plague",
+ "youtube": {
+  "title": "The Town That Danced Itself to Death (1518)",
+  "description": "In July 1518, a woman in Strasbourg began to dance in the street and could not stop. Within a month, hundreds had joined her. The city's cure made it worse. This is the Dancing Plague of 1518, a true story that historians still cannot fully explain.\n\nLorelit. Stories time tried to bury.\n\n#history #mystery",
+  "tags": [
+   "dancing plague",
+   "1518",
+   "strasbourg",
+   "medieval history",
+   "true story",
+   "history mysteries",
+   "unexplained history",
+   "history stories"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    45,
+    52,
+    57,
+    60
+   ],
+   [
+    43,
+    50,
+    55,
+    59
+   ],
+   [
+    41,
+    48,
+    53,
+    57
+   ],
+   [
+    43,
+    50,
+    55,
+    59
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Strasbourg, July fifteen eighteen. A woman steps into the street, and starts to dance. She cannot stop.",
+   "tempo": 1.04
+  },
+  {
+   "id": "setup",
+   "text": "No music. No joy. She dances for days, until her feet bleed.",
+   "tempo": 1.0
+  },
+  {
+   "id": "spread",
+   "text": "Within a week, thirty people join her. Within a month, four hundred.",
+   "tempo": 1.0
+  },
+  {
+   "id": "doctors",
+   "text": "Doctors blame hot blood, and prescribe the strangest cure.",
+   "tempo": 1.0
+  },
+  {
+   "id": "cure",
+   "text": "More dancing. The city builds a stage, and hires musicians.",
+   "tempo": 1.0
+  },
+  {
+   "id": "worse",
+   "text": "It makes things worse. Dancers collapse from exhaustion, and some may never get up.",
+   "tempo": 1.0
+  },
+  {
+   "id": "weeks",
+   "text": "Days turn to weeks. The streets never go quiet.",
+   "tempo": 1.0
+  },
+  {
+   "id": "shrine",
+   "text": "At last, they march the dancers to a mountain shrine. Red shoes, a blessing, and the dancing stops.",
+   "tempo": 1.0
+  },
+  {
+   "id": "last",
+   "text": "Nobody knows why. Poison, panic, or a mind that breaks together.",
+   "tempo": 1.0
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "mdStreetA"
+  ],
+  [
+   "hook",
+   "steps",
+   "mdStreetB"
+  ],
+  [
+   "hook",
+   "She",
+   "mdFeetCU"
+  ],
+  [
+   "setup",
+   null,
+   "mdFaceCU"
+  ],
+  [
+   "setup",
+   "She",
+   "mdDays"
+  ],
+  [
+   "setup",
+   "feet",
+   "mdFeet2D"
+  ],
+  [
+   "spread",
+   null,
+   "mdJoin"
+  ],
+  [
+   "spread",
+   "month",
+   "mdPlaza"
+  ],
+  [
+   "doctors",
+   null,
+   "mdCouncil"
+  ],
+  [
+   "cure",
+   null,
+   "mdStage"
+  ],
+  [
+   "cure",
+   "hires",
+   "mdBand"
+  ],
+  [
+   "worse",
+   null,
+   "mdWorse"
+  ],
+  [
+   "worse",
+   "some",
+   "mdFallen"
+  ],
+  [
+   "weeks",
+   null,
+   "mdWeeks"
+  ],
+  [
+   "shrine",
+   null,
+   "mdMarch"
+  ],
+  [
+   "shrine",
+   "Red",
+   "mdShoes"
+  ],
+  [
+   "shrine",
+   "and",
+   "mdBless"
+  ],
+  [
+   "last",
+   null,
+   "mdWhy"
+  ],
+  [
+   "last",
+   "together",
+   "mdFinale",
+   {
+    "line1": "THE TOWN THAT",
+    "line2": "DANCED TO DEATH.",
+    "after": "together"
+   }
+  ]
+ ]
+}

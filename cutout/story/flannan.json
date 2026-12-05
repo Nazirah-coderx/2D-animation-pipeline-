@@ -1,0 +1,219 @@
+{
+ "id": "flannan",
+ "title": "The Lighthouse That Went Dark",
+ "youtube": {
+  "title": "The Lighthouse Keepers Who Vanished | Flannan Isles, 1900",
+  "description": "December 1900: three keepers vanished from a lighthouse off Scotland. The official report blamed a great sea. No bodies were ever found. The wave and running scenes are reconstructions of that theory.\n\n#FlannanIsles #LighthouseMystery #SeaMystery #Scotland",
+  "tags": [
+   "Flannan Isles",
+   "lighthouse mystery",
+   "sea mystery",
+   "Scotland history"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {"speed": 1.2, "rate": 4.35, "comma": 0.03, "sentence": 0.12, "beat": 0.2, "lead": 0.12, "tail": 1.9},
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "dark",
+   "text": "December, nineteen hundred. A lighthouse off the coast of Scotland suddenly goes dark."
+  },
+  {
+   "id": "ship",
+   "text": "A passing ship notices. But storms keep help away."
+  },
+  {
+   "id": "climb",
+   "text": "Eleven days later, relief keeper Joseph Moore climbs the steps alone."
+  },
+  {
+   "id": "empty",
+   "text": "The door is shut. The beds are unmade. All three keepers [0.15] are gone."
+  },
+  {
+   "id": "coat",
+   "text": "Two men's storm gear is missing. The third coat is still inside."
+  },
+  {
+   "id": "landing",
+   "text": "On the west landing, iron railings are bent, and a rock heavier than a ton has moved."
+  },
+  {
+   "id": "wave",
+   "text": "The official report blamed a giant wave."
+  },
+  {
+   "id": "end",
+   "text": "But why would one man run into that storm without his coat? [0.2] No bodies were ever found."
+  }
+ ],
+ "shots": [
+  [
+   "dark",
+   null,
+   "establish",
+   {
+    "title": "FLANNAN ISLES",
+    "subtitle": "SCOTLAND  ·  DECEMBER 1900"
+   }
+  ],
+  [
+   "dark",
+   "A",
+   "goesDark",
+   {
+    "off": "goes+0.22"
+   },
+   "dissolve"
+  ],
+  [
+   "ship",
+   null,
+   "spyglass"
+  ],
+  [
+   "ship",
+   "But",
+   "storm"
+  ],
+  [
+   "climb",
+   null,
+   "arrival",
+   {
+    "big": "11 DAYS",
+    "small": "LATER"
+   },
+   "dissolve"
+  ],
+  [
+   "climb",
+   "Joseph-0.3",
+   "climb",
+   {
+    "name": "JOSEPH MOORE",
+    "role": "Relief lighthouse keeper"
+   }
+  ],
+  [
+   "climb",
+   "steps",
+   "alone"
+  ],
+  [
+   "empty",
+   null,
+   "door",
+   "dip"
+  ],
+  [
+   "empty",
+   "The#2",
+   "beds",
+   "dissolve"
+  ],
+  [
+   "empty",
+   "All",
+   "gone",
+   {
+    "names": [
+     "DUCAT",
+     "MARSHALL",
+     "McARTHUR"
+    ],
+    "word": "gone"
+   }
+  ],
+  [
+   "empty",
+   "gone+0.55",
+   "shock"
+  ],
+  [
+   "coat",
+   "Two+0.3",
+   "hooks",
+   "dip"
+  ],
+  [
+   "coat",
+   "The",
+   "thirdCoat"
+  ],
+  [
+   "landing",
+   null,
+   "railings",
+   {
+    "name": "WEST LANDING",
+    "role": "Eilean Mòr"
+   },
+   "dissolve"
+  ],
+  [
+   "landing",
+   "and",
+   "rock",
+   {
+    "big": "1 TON +",
+    "small": "A ROCK SHIFTED BY THE SEA"
+   }
+  ],
+  [
+   "wave",
+   null,
+   "wave",
+   "dip"
+  ],
+  [
+   "end",
+   null,
+   "run",
+   {
+    "name": "DONALD McARTHUR",
+    "role": "His oilskin was left behind",
+    "flash": true
+   }
+  ],
+  [
+   "end",
+   "No",
+   "endLighthouse",
+   {
+    "line1": "WHAT DO YOU THINK",
+    "line2": "HAPPENED?",
+    "after": "found+0.6"
+   },
+   "dissolve"
+  ]
+ ]
+}

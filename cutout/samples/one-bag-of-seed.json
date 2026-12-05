@@ -1,0 +1,59 @@
+{
+ "id": "one-bag-of-seed",
+ "title": "One Bag of Seed",
+ "kind": "story",
+ "request": "47ed0d022f800deb",
+ "writer": "openai/gpt-oss-120b",
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.35,
+  "comma": 0.03,
+  "sentence": 0.12,
+  "beat": 0.2,
+  "lead": 0.12,
+  "tail": 1.9
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Why do some people get richer while others stay stuck? One bag of seed explains it."
+  },
+  {
+   "id": "flood",
+   "text": "A flash flood sweeps the valley clean. By sunrise, every field lies empty."
+  },
+  {
+   "id": "bag",
+   "text": "A caravan stops at the crossroads. Each traveler receives one bag of seed."
+  },
+  {
+   "id": "group1",
+   "text": "The first group tosses the seed across the ground. Most seeds never sprout and the bag empties quickly, leaving them hungry."
+  },
+  {
+   "id": "group2",
+   "text": "The second group rows a straight line and plants each seed. Their harvest feeds them but never grows."
+  },
+  {
+   "id": "group3",
+   "text": "The third group watches the leftovers and offers a deal. “Give me ten seeds, I’ll give you a seedling each week.”"
+  },
+  {
+   "id": "trade",
+   "text": "The hungry accept, needing food tomorrow, barely. The third group takes ten seeds and plants them."
+  },
+  {
+   "id": "expand",
+   "text": "Each week the third group hands out one seedling per family. The returned seeds let them buy more land."
+  },
+  {
+   "id": "market",
+   "text": "With larger fields they sell extra grain to the village. Prices rise and the other groups lose seed quickly."
+  },
+  {
+   "id": "end",
+   "text": "The first group runs out of food. The second trades meals for seed, while the third owns the market, stays ahead."
+  }
+ ]
+}

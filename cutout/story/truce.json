@@ -1,0 +1,275 @@
+{
+ "id": "truce",
+ "title": "The Christmas Truce",
+ "youtube": {
+  "title": "The Night Two Armies Stopped Shooting to Sing",
+  "description": "On Christmas Eve 1914, soldiers on the Western Front stopped fighting. They sang carols, climbed out of their trenches, shook hands, traded gifts and buried their dead together. Then their generals made sure it never happened again.\n\nA true story: the Christmas Truce of 1914. Some details, like the football games, are told differently in different accounts, so this film keeps to what historians agree on.\n\nLorelit. Stories time tried to bury.\n\n#history #christmas",
+  "tags": [
+   "christmas truce",
+   "1914",
+   "world war one",
+   "ww1 history",
+   "silent night",
+   "true story",
+   "history stories",
+   "christmas history"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    43,
+    50,
+    55,
+    59
+   ],
+   [
+    41,
+    48,
+    52,
+    57
+   ],
+   [
+    38,
+    45,
+    50,
+    54
+   ],
+   [
+    40,
+    47,
+    52,
+    56
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Christmas Eve, nineteen fourteen. Two enemy armies stop shooting, and start singing.",
+   "tempo": 1.04
+  },
+  {
+   "id": "setup",
+   "text": "The Western Front. Months of freezing mud, and men trying to kill each other.",
+   "tempo": 1.0
+  },
+  {
+   "id": "carol",
+   "text": "Then German soldiers light candles on little trees. They sing Silent Night, in German. The British answer with carols of their own.",
+   "tempo": 1.0
+  },
+  {
+   "id": "sign",
+   "text": "Someone holds up a sign. You don't fight. We won't fight.",
+   "tempo": 1.0
+  },
+  {
+   "id": "climb",
+   "text": "One soldier climbs out of his trench. Then another. Then hundreds.",
+   "tempo": 1.04
+  },
+  {
+   "id": "meet",
+   "text": "In no man's land, enemies shake hands. They trade cigarettes, chocolate, and photos from home.",
+   "tempo": 1.0
+  },
+  {
+   "id": "bury",
+   "text": "Together, they bury their dead.",
+   "tempo": 1.0
+  },
+  {
+   "id": "game",
+   "text": "Some say they even play football.",
+   "tempo": 1.0
+  },
+  {
+   "id": "orders",
+   "text": "Then the generals hear. Orders come down: this must never happen again.",
+   "tempo": 1.03
+  },
+  {
+   "id": "war",
+   "text": "The guns start again. The war lasts almost four more years.",
+   "tempo": 1.0
+  },
+  {
+   "id": "last",
+   "text": "And it never happens again. But every December, people remember the night two armies stopped to sing.",
+   "tempo": 1.0
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "trHook1"
+  ],
+  [
+   "hook",
+   "Two",
+   "trHook2"
+  ],
+  [
+   "hook",
+   "start",
+   "trHook3"
+  ],
+  [
+   "setup",
+   null,
+   "trTrench"
+  ],
+  [
+   "setup",
+   "Months",
+   "trFaceCold"
+  ],
+  [
+   "setup",
+   "men",
+   "trSlog"
+  ],
+  [
+   "carol",
+   null,
+   "trCarol1"
+  ],
+  [
+   "carol",
+   "light",
+   "trCandles"
+  ],
+  [
+   "carol",
+   "They",
+   "trSing"
+  ],
+  [
+   "carol",
+   "Night",
+   "trSingFace"
+  ],
+  [
+   "carol",
+   "The",
+   "trBrit"
+  ],
+  [
+   "sign",
+   null,
+   "trSignWide"
+  ],
+  [
+   "sign",
+   "sign",
+   "trSignCU"
+  ],
+  [
+   "sign",
+   "We",
+   "trSignRep"
+  ],
+  [
+   "climb",
+   null,
+   "trClimb1"
+  ],
+  [
+   "climb",
+   "Then",
+   "trClimb2"
+  ],
+  [
+   "climb",
+   "Then#2",
+   "trClimb3"
+  ],
+  [
+   "meet",
+   null,
+   "trMeet"
+  ],
+  [
+   "meet",
+   "shake",
+   "trHands"
+  ],
+  [
+   "meet",
+   "They",
+   "trMeetMid"
+  ],
+  [
+   "meet",
+   "cigarettes",
+   "trTrade"
+  ],
+  [
+   "meet",
+   "photos",
+   "trMeet3"
+  ],
+  [
+   "bury",
+   null,
+   "trBury"
+  ],
+  [
+   "game",
+   null,
+   "trGame"
+  ],
+  [
+   "orders",
+   null,
+   "trGeneral"
+  ],
+  [
+   "orders",
+   "Orders",
+   "trOrderCU"
+  ],
+  [
+   "war",
+   null,
+   "trWar1"
+  ],
+  [
+   "war",
+   "lasts",
+   "trWar2"
+  ],
+  [
+   "last",
+   null,
+   "trLast1"
+  ],
+  [
+   "last",
+   "December",
+   "trLast2"
+  ],
+  [
+   "last",
+   "stopped",
+   "trFinale3",
+   {
+    "line1": "THE NIGHT THEY",
+    "line2": "STOPPED TO SING.",
+    "after": "sing"
+   }
+  ]
+ ]
+}

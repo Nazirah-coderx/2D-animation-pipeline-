@@ -1,0 +1,199 @@
+{
+ "id": "skerry",
+ "title": "The Lighthouse That Lit Itself",
+ "youtube": {
+  "title": "Why This Lighthouse Lights Itself Every Evening",
+  "description": "On the island of Skerry Mor, a lighthouse lights itself every evening, with no oil and no keeper. The answer is stranger than a ghost story, and it is real optics.\n\nA fictional story. Lorelit. Stories time tried to bury.\n\n#mystery #shortstory",
+  "tags": [
+   "mystery story",
+   "short story",
+   "lighthouse",
+   "fresnel lens",
+   "fictional story",
+   "strange island",
+   "storytime"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    38,
+    45,
+    50,
+    53
+   ],
+   [
+    36,
+    43,
+    48,
+    52
+   ],
+   [
+    34,
+    41,
+    46,
+    50
+   ],
+   [
+    36,
+    43,
+    48,
+    52
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "On the island of Skerry Mor, a lighthouse lights itself every evening. There is no oil in the lamp, and no ship has ever passed it.",
+   "tempo": 1.04
+  },
+  {
+   "id": "setup",
+   "text": "A young keeper arrives to investigate. He checks the tank, the wick, the wiring. Everything is cold and dry.",
+   "tempo": 1.0
+  },
+  {
+   "id": "esc",
+   "text": "At dusk, the lamp begins to glow. The beam sweeps the empty sea, then stops on one patch of water, for exactly one minute.",
+   "tempo": 1.0
+  },
+  {
+   "id": "tense",
+   "text": "He rows out to that spot. The water is glass calm. And beneath his boat, he sees a ring of stone pillars, and a drowned church tower.",
+   "tempo": 1.0
+  },
+  {
+   "id": "reveal",
+   "text": "The lamp has no flame. Its great glass lens catches the last rays of the setting sun, and bends them into a single beam. Fresnel built lenses like that, to gather a whole sunset into one thread of light.",
+   "tempo": 1.0
+  },
+  {
+   "id": "end",
+   "text": "The old islanders aimed it on purpose, to light their sunken village every evening. The lighthouse was never for ships. It was a memorial that burned with the sun.",
+   "tempo": 1.0
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "skIslandS"
+  ],
+  [
+   "hook",
+   "itself",
+   "skSelfLit"
+  ],
+  [
+   "hook",
+   "oil",
+   "skOil"
+  ],
+  [
+   "hook",
+   "ship",
+   "skEmptySea"
+  ],
+  [
+   "setup",
+   null,
+   "skArrive"
+  ],
+  [
+   "setup",
+   "checks",
+   "skCheck"
+  ],
+  [
+   "setup",
+   "Everything",
+   "skCold"
+  ],
+  [
+   "esc",
+   null,
+   "skDuskS"
+  ],
+  [
+   "esc",
+   "beam",
+   "skSweep"
+  ],
+  [
+   "esc",
+   "stops",
+   "skStopsS"
+  ],
+  [
+   "tense",
+   null,
+   "skRowS"
+  ],
+  [
+   "tense",
+   "water",
+   "skGlassS"
+  ],
+  [
+   "tense",
+   "beneath",
+   "skPillarsS"
+  ],
+  [
+   "tense",
+   "drowned",
+   "skChurchS"
+  ],
+  [
+   "reveal",
+   null,
+   "skNoFlame"
+  ],
+  [
+   "reveal",
+   "lens",
+   "skLensS"
+  ],
+  [
+   "reveal",
+   "bends",
+   "skRaysS"
+  ],
+  [
+   "reveal",
+   "Fresnel",
+   "skSketch"
+  ],
+  [
+   "end",
+   null,
+   "skVillage"
+  ],
+  [
+   "end",
+   "lighthouse",
+   "skMemorial"
+  ],
+  [
+   "end",
+   "memorial",
+   "skEndS",
+   {
+    "line1": "IT NEVER GUIDED SHIPS.",
+    "line2": "IT REMEMBERED A VILLAGE.",
+    "after": "sun"
+   }
+  ]
+ ]
+}

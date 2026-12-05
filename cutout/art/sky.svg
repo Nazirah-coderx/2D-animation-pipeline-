@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#111b2a"/><stop offset=".48" stop-color="#354451"/><stop offset=".78" stop-color="#bd8060"/><stop offset="1" stop-color="#e2b18a"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#f4c48d" stop-opacity=".9"/><stop offset=".35" stop-color="#e6a47a" stop-opacity=".28"/><stop offset="1" stop-color="#e6a47a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#596976"/><stop offset="1" stop-color="#293b49"/></linearGradient>
+ <linearGradient id="ridge2" x2="0" y2="1"><stop stop-color="#344a55"/><stop offset="1" stop-color="#1d3039"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+ <pattern id="grain" width="97" height="97" patternUnits="userSpaceOnUse"><circle cx="8" cy="13" r="1" fill="#fff" opacity=".12"/><circle cx="51" cy="34" r=".8" fill="#fff" opacity=".1"/><circle cx="79" cy="78" r="1" fill="#0a1420" opacity=".14"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<ellipse cx="1135" cy="435" rx="430" ry="260" fill="url(#glow)"/>
+<circle cx="1135" cy="430" r="82" fill="#f1c69a" opacity=".82"/>
+<circle cx="1135" cy="430" r="112" fill="none" stroke="#f3d2ad" stroke-opacity=".2" stroke-width="2"/>
+<g fill="#f6d7b6" opacity=".2" filter="url(#soft)"><path d="M-60 385 Q170 280 360 365 T760 340 T1130 360 T1670 300 V540 H-60Z"/></g>
+<path d="M0 620 130 498 238 555 390 390 515 540 685 365 825 526 980 345 1110 520 1265 390 1435 550 1600 415 V900H0Z" fill="#667681" opacity=".62"/>
+<path d="m330 450 60-60 57 72-35-23-25 10-20-13Z M625 418l60-53 58 75-40-23-20 8-24-15Z M920 403l60-58 62 82-45-26-23 10-20-14Z" fill="#d3d0c3" opacity=".55"/>
+<path d="M0 685 150 585 270 624 430 510 575 630 760 485 920 628 1080 500 1230 620 1400 520 1600 640 V900H0Z" fill="url(#ridge)"/>
+<path d="M0 760 170 660 330 700 500 600 650 700 820 590 980 705 1160 610 1330 690 1480 610 1600 675 V900H0Z" fill="url(#ridge2)"/>
+<g fill="#d9b49a" opacity=".24"><path d="M0 700 Q350 650 640 710T1200 680T1600 700V730H0Z"/><path d="M0 780 Q400 735 800 780T1600 755V800H0Z"/></g>
+<rect width="1600" height="900" fill="url(#grain)" opacity=".6"/>
+</svg>

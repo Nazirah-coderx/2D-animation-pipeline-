@@ -1,0 +1,318 @@
+{
+ "id": "seed",
+ "title": "One Bag of Seed",
+ "youtube": {
+  "title": "One Bag of Seed: Why Patient People End Up Ahead",
+  "description": "A flood. A caravan. One bag of seed for every family. A short parable about waiting.\n\nThe story and its people are invented.\n\n#Parable #Patience #LifeLessons #Storytime",
+  "tags": [
+   "parable",
+   "patience",
+   "money lesson",
+   "story"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.35,
+  "comma": 0.03,
+  "sentence": 0.12,
+  "beat": 0.2,
+  "lead": 0.12,
+  "tail": 1.9
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    62,
+    66
+   ],
+   [
+    47,
+    54,
+    59,
+    62
+   ],
+   [
+    43,
+    50,
+    59,
+    62
+   ],
+   [
+    45,
+    52,
+    57,
+    64
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Why do patient people so often end up ahead? One bag of seed explains it."
+  },
+  {
+   "id": "flood",
+   "text": "A flash flood tears through a valley. By sunrise, every barn is empty and every field is bare."
+  },
+  {
+   "id": "bag",
+   "text": "Days later, a caravan stops at the crossroads. Each family receives one bag of seed."
+  },
+  {
+   "id": "eaters",
+   "text": "The first families are starving, so they boil their seed that night. For one week, their stomachs are full. Then the bag is empty."
+  },
+  {
+   "id": "planters",
+   "text": "The second families plant theirs. At harvest, they save just enough to sow the same small patch again, and eat the rest."
+  },
+  {
+   "id": "waiters",
+   "text": "The third families do something harder. Hungry as they are, they eat only half. The other half goes back into the ground."
+  },
+  {
+   "id": "grow",
+   "text": "Next spring, their field is twice the size. It is also too big to work alone."
+  },
+  {
+   "id": "deal",
+   "text": "So they knock on the first families' doors. Come and work our field, they say. Your wages will be grain."
+  },
+  {
+   "id": "wants",
+   "text": "One side wanted dinner tonight. The other wanted a bigger field next year."
+  },
+  {
+   "id": "spread",
+   "text": "Three harvests later, that small field stretches all the way to the river. The hired hands eat every week, but none of the land is theirs."
+  },
+  {
+   "id": "drought",
+   "text": "Then comes a dry summer. The second families have nothing stored, so they trade their patches for sacks of grain. Soon they are working the big field too."
+  },
+  {
+   "id": "end",
+   "text": "Same flood. Same caravan. Same bag of seed. The difference was how long each family could wait before eating it."
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "vSack",
+   {
+    "title": "ONE BAG OF SEED",
+    "subtitle": "A PARABLE ABOUT WAITING"
+   }
+  ],
+  [
+   "hook",
+   "One",
+   "vPour",
+   "dissolve"
+  ],
+  [
+   "flood",
+   null,
+   "vFlood",
+   "dip"
+  ],
+  [
+   "flood",
+   "By",
+   "vBarn",
+   "dissolve"
+  ],
+  [
+   "flood",
+   "and",
+   "vBare"
+  ],
+  [
+   "bag",
+   null,
+   "vCaravan",
+   "dissolve"
+  ],
+  [
+   "bag",
+   "Each",
+   "vHandout"
+  ],
+  [
+   "eaters",
+   null,
+   "vHungry",
+   "dip"
+  ],
+  [
+   "eaters",
+   "so",
+   "vBoil",
+   "dip"
+  ],
+  [
+   "eaters",
+   "For",
+   "vFeast"
+  ],
+  [
+   "eaters",
+   "Then",
+   "vEmpty"
+  ],
+  [
+   "planters",
+   null,
+   "vPlant",
+   "dip"
+  ],
+  [
+   "planters",
+   "At",
+   "vHarvest",
+   "dissolve"
+  ],
+  [
+   "planters",
+   "to",
+   "vSplit"
+  ],
+  [
+   "waiters",
+   null,
+   "vThird",
+   "dip"
+  ],
+  [
+   "waiters",
+   "Hungry",
+   "vHalf"
+  ],
+  [
+   "waiters",
+   "The#2",
+   "vUnder",
+   "dissolve"
+  ],
+  [
+   "grow",
+   null,
+   "vTwice",
+   "dissolve"
+  ],
+  [
+   "grow",
+   "It",
+   "vAlone"
+  ],
+  [
+   "deal",
+   null,
+   "vKnock",
+   "dip"
+  ],
+  [
+   "deal",
+   "Come",
+   "vOffer",
+   "dissolve"
+  ],
+  [
+   "deal",
+   "Your",
+   "vWages"
+  ],
+  [
+   "wants",
+   null,
+   "vTonight",
+   "dip"
+  ],
+  [
+   "wants",
+   "The",
+   "vNextYear"
+  ],
+  [
+   "spread",
+   null,
+   "vRiver",
+   "dip"
+  ],
+  [
+   "spread",
+   "The",
+   "vHired",
+   "dissolve"
+  ],
+  [
+   "spread",
+   "but",
+   "vFlag"
+  ],
+  [
+   "drought",
+   null,
+   "vDrought",
+   "dip"
+  ],
+  [
+   "drought",
+   "The",
+   "vStore",
+   "dip"
+  ],
+  [
+   "drought",
+   "so",
+   "vTrade"
+  ],
+  [
+   "drought",
+   "Soon",
+   "vWork",
+   "dissolve"
+  ],
+  [
+   "end",
+   null,
+   "vFlood",
+   {
+    "recall": true
+   },
+   "dip"
+  ],
+  [
+   "end",
+   "Same#2",
+   "vCaravan",
+   {
+    "recall": true
+   }
+  ],
+  [
+   "end",
+   "Same#3",
+   "vHandout",
+   {
+    "recall": true
+   }
+  ],
+  [
+   "end",
+   "The",
+   "vEnding",
+   {
+    "line1": "HOW LONG",
+    "line2": "CAN YOU WAIT?",
+    "after": "it+0.35"
+   },
+   "dissolve"
+  ]
+ ]
+}

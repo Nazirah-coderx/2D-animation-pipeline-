@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2D Animation Engine — Study 07 Recovery</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#10151c;font-family:system-ui,sans-serif}
+body{display:grid;place-items:center}.stage{height:min(100dvh,177.7778vw);width:min(100vw,56.25dvh);position:relative;background:#151b23;box-shadow:0 18px 70px #0009}
+canvas{display:block;position:absolute;inset:0;width:100%!important;height:100%!important;z-index:0}.hud,.controls{z-index:2}
+.hud{position:absolute;left:14px;right:14px;top:12px;display:flex;justify-content:space-between;align-items:center;color:#dce5ed;font-size:11px;letter-spacing:.12em;text-transform:uppercase;pointer-events:none}
+.hud span{opacity:.65}.controls{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+button{border:1px solid #ffffff30;background:#202a35;color:#e8eef4;border-radius:20px;padding:7px 13px;font-size:11px}
+</style>
+</head>
+<body>
+<div class="stage"><div class="hud"><b>INK / STUDY 07 RECOVERY</b><span>Multi-stroke writing · HI</span></div><div class="controls"><button id="play">Play</button><button id="restart">Restart</button></div></div>
+<script>
+const W=540,H=960,DURATION=10.5;
+let started=0,pausedAt=0,isPaused=false,lastState=null;
+const paper={x:68,y:438,w:410,h:246};
+const characterPose={torsoLeft:252,torsoTop:307,leftShoulderOffset:{x:24,y:64}};
+const shoulder={x:407,y:397},upperLen=92,foreLen=78,penLen=30;
+const writingStrokes=[
+  [{x:270,y:490},{x:270,y:535}],
+  [{x:270,y:518},{x:315,y:518}],
+  [{x:315,y:490},{x:315,y:535}],
+  [{x:350,y:490},{x:405,y:490}],
+  [{x:378,y:490},{x:378,y:535},{x:405,y:535}]
+];
+const STROKE_TIME=1.35,LIFT_TIME=.42,WRITE_START=.7,LIFT_HEIGHT=19;
+function pointOnPath(path,u){
+  let lengths=[],total=0;
+  for(let i=1;i<path.length;i++){let d=Math.hypot(path[i].x-path[i-1].x,path[i].y-path[i-1].y);lengths.push(d);total+=d;}
+  let wanted=u*total;
+  for(let i=0;i<lengths.length;i++){if(wanted<=lengths[i]||i===lengths.length-1){let a=path[i],b=path[i+1],q=lengths[i]?Math.max(0,Math.min(1,wanted/lengths[i])):0;return{x:lerp(a.x,b.x,q),y:lerp(a.y,b.y,q)};}wanted-=lengths[i];}
+  return path[path.length-1];
+}
+function writingState(t){
+  if(t<WRITE_START)return {ink:[],target:{x:270,y:471},penDown:false,strokeIndex:-1,strokeProgress:0};
+  let elapsed=Math.max(0,t-WRITE_START),ink=[],target={x:270,y:490},penDown=false,strokeIndex=-1,strokeProgress=0;
+  for(let i=0;i<writingStrokes.length;i++){
+    let path=writingStrokes[i],start=i*(STROKE_TIME+LIFT_TIME);
+    if(elapsed<start+STROKE_TIME){
+      if(elapsed<start){
+        let q=Math.max(0,Math.min(1,(elapsed-(start-LIFT_TIME))/LIFT_TIME));
+        let from=writingStrokes[i-1][writingStrokes[i-1].length-1],to=path[0],s=q*q*(3-2*q);
+        target={x:lerp(from.x,to.x,s),y:lerp(from.y,to.y,s)-Math.sin(q*Math.PI)*LIFT_HEIGHT};
+      }else{
+        strokeProgress=Math.max(0,Math.min(1,(elapsed-start)/STROKE_TIME));
+        for(let j=0;j<i;j++)ink.push(writingStrokes[j]);
+        let steps=Math.max(2,Math.floor(100*strokeProgress)),partial=[];
+        for(let k=0;k<=steps;k++)partial.push(pointOnPath(path,k/steps));
+        if(strokeProgress>0)ink.push(partial);
+        target=pointOnPath(path,strokeProgress);penDown=true;strokeIndex=i;
+      }
+      return {ink,target,penDown,strokeIndex,strokeProgress};
+    }
+    ink.push(path);
+  }
+  let last=writingStrokes[writingStrokes.length-1];target=last[last.length-1];
+  return {ink,target,penDown,strokeIndex:writingStrokes.length-1,strokeProgress:1};
+}
+function solveIK(target){
+  const dx=target.x-shoulder.x,dy=target.y-shoulder.y;
+  const dist=Math.hypot(dx,dy),l1=upperLen,l2=foreLen+penLen;
+  const d=Math.min(Math.max(dist,Math.abs(l1-l2)+.001),l1+l2-.001);
+  const a=Math.atan2(dy,dx);
+  const ca=(l1*l1+d*d-l2*l2)/(2*l1*d);
+  const elbowAngle=a-Math.acos(Math.max(-1,Math.min(1,ca)));
+  const elbow={x:shoulder.x+Math.cos(elbowAngle)*l1,y:shoulder.y+Math.sin(elbowAngle)*l1};
+  const wristAngle=Math.atan2(target.y-elbow.y,target.x-elbow.x);
+  const wrist={x:elbow.x+Math.cos(wristAngle)*foreLen,y:elbow.y+Math.sin(wristAngle)*foreLen};
+  const tip={x:wrist.x+Math.cos(wristAngle)*penLen,y:wrist.y+Math.sin(wristAngle)*penLen};
+  return {elbow,wrist,tip,error:Math.hypot(tip.x-target.x,tip.y-target.y),reachable:dist<=l1+l2};
+}
+function setup(){const c=createCanvas(W,H);c.parent(document.querySelector('.stage'));pixelDensity(1);textFont('Arial');started=millis();window.seek=seek;window.play=play;window.pause=pause;}
+function draw(){
+  let t=isPaused?pausedAt:(millis()-started)/1000;
+  if(!isPaused&&t>DURATION){started=millis();t=0;}
+  lastState=renderFrame(t);
+}
+function seek(t){t=Math.max(0,Math.min(DURATION,Number(t)||0));pausedAt=t;isPaused=true;lastState=renderFrame(t);return lastState;}
+function play(){if(isPaused){started=millis()-pausedAt*1000;isPaused=false;}}
+function pause(){if(!isPaused){pausedAt=(millis()-started)/1000;isPaused=true;}}
+document.getElementById('play').onclick=()=>isPaused?play():pause();
+document.getElementById('restart').onclick=()=>{pausedAt=0;started=millis();isPaused=false;};
+function renderFrame(t){
+  const state=writingState(t),progress=Math.max(0,Math.min(1,(t-WRITE_START)/(DURATION-WRITE_START)));
+  const zoomProgress=Math.max(0,Math.min(1,t/DURATION));
+  const easedZoom=zoomProgress*zoomProgress*(3-2*zoomProgress);
+  const cameraZoom=1.0+0.10*easedZoom;
+  const penTarget={x:state.target.x,y:state.target.y};
+  const ik=solveIK(penTarget);
+  background(18,24,32);
+  push();
+  translate(width/2,height/2);
+  scale(cameraZoom);
+  translate(-width/2,-height/2);
+  noStroke();for(let r=520;r>30;r-=12){fill(45,57,70,map(r,520,30,0,12));ellipse(275,330,r*1.35,r);}
+  drawRoomBackground(cameraZoom);drawTable();drawCharacterBehindPaper(t);drawPaper();drawLeftArm();drawInk(state.ink);drawArmAndPen(ik,t,state.penDown);
+  drawVignette();
+  pop();
+  const inkPoints=state.ink.reduce((n,path)=>n+path.length,0);
+  return {time:t,progress,penTip:ik.tip,target:penTarget,penTipError:ik.error,reachable:ik.reachable,inkPoints,penDown:state.penDown,strokeIndex:state.strokeIndex,cameraZoom};
+}
+function drawRoomBackground(cameraZoom=1){
+  // Back wall and window view are painted before all foreground objects.
+  noStroke();fill(63,67,72);rect(0,0,W,H);
+  const wx=38,wy=48,ww=464,wh=290;
+  // Clear blue sky with a subtle vertical gradient.
+  for(let y=0;y<wh;y+=5){
+    const q=y/wh;fill(lerp(75,160,q),lerp(157,202,q),lerp(220,239,q));
+    rect(wx+10,wy+10+y,ww-20,6);
+  }
+  // Sun behind the distant ridgeline.
+  noStroke();fill(255,218,137);ellipse(wx+350,wy+105,54,54);
+  // Mountain layer receives only 20% of the camera's zoom displacement.
+  // This keeps the distant landscape moving more slowly than the foreground.
+  const parallaxZoom=1+(cameraZoom-1)*0.2;
+  push();
+  translate(wx+ww/2,wy+wh/2);
+  scale(parallaxZoom);
+  translate(-(wx+ww/2),-(wy+wh/2));
+  fill(119,139,151);
+  beginShape();vertex(wx+10,wy+218);vertex(wx+80,wy+120);vertex(wx+130,wy+180);
+  vertex(wx+218,wy+92);vertex(wx+295,wy+183);vertex(wx+365,wy+125);
+  vertex(wx+ww-10,wy+205);vertex(wx+ww-10,wy+wh-10);vertex(wx+10,wy+wh-10);endShape(CLOSE);
+  fill(67,103,104);
+  beginShape();vertex(wx+10,wy+242);vertex(wx+88,wy+184);vertex(wx+150,wy+220);
+  vertex(wx+247,wy+158);vertex(wx+318,wy+218);vertex(wx+ww-10,wy+177);
+  vertex(wx+ww-10,wy+wh-10);vertex(wx+10,wy+wh-10);endShape(CLOSE);
+  pop();
+  // Wall surrounds the landscape aperture.
+  fill(54,52,51);rect(0,0,W,wy);rect(0,wy+wh,W,H-wy-wh);
+  rect(0,wy,wx,wh);rect(wx+ww,wy,W-wx-ww,wh);
+  // Window casing and crossbars.
+  noFill();stroke(29,31,34);strokeWeight(13);rect(wx+4,wy+4,ww-8,wh-8,2);
+  stroke(166,132,99);strokeWeight(5);rect(wx+10,wy+10,ww-20,wh-20,1);
+  line(wx+ww/2,wy+10,wx+ww/2,wy+wh-10);
+  line(wx+10,wy+wh*.57,wx+ww-10,wy+wh*.57);
+  noStroke();fill(111,81,60);rect(wx-8,wy+wh-1,ww+16,13,2);
+}
+function drawTable(){
+  noStroke();fill(42,35,30);rect(0,690,W,270);
+  fill(65,51,40);rect(0,690,W,8);
+  for(let i=0;i<10;i++){stroke(115,86,62,18);strokeWeight(2);line(0,720+i*27,W,710+i*27);}
+  noStroke();fill(12,16,22,70);ellipse(280,704,440,35);
+}
+function drawPaper(){
+  drawingContext.save();drawingContext.shadowColor='rgba(0,0,0,.42)';drawingContext.shadowBlur=24;drawingContext.shadowOffsetY=12;
+  noStroke();fill(239,235,222);rect(paper.x,paper.y,paper.w,paper.h,3);drawingContext.restore();
+  stroke(210,205,191,110);strokeWeight(1);line(paper.x+18,paper.y+38,paper.x+paper.w-18,paper.y+38);
+  noStroke();fill(100,103,99,90);textSize(9);text('NOTES',paper.x+20,paper.y+25);
+}
+function drawInk(strokes){
+  noFill();stroke(24,39,55);strokeWeight(3.1);strokeCap(ROUND);strokeJoin(ROUND);
+  for(const path of strokes){
+    if(!path||path.length<2)continue;
+    beginShape();for(const p of path)vertex(p.x,p.y);endShape();
+  }
+}
+function drawCharacterBehindPaper(t){
+  // Body is intentionally clipped at the rear edge of the sheet.
+  drawingContext.save();drawingContext.beginPath();drawingContext.rect(0,0,W,paper.y+2);drawingContext.clip();
+  push();
+  // seated torso, dark tailored hoodie
+  noStroke();fill(26,37,49);beginShape();vertex(276,344);bezierVertex(294,316,340,307,371,330);bezierVertex(407,354,429,405,434,477);vertex(characterPose.torsoLeft,477);bezierVertex(characterPose.torsoLeft,416,characterPose.torsoLeft,369,276,344);endShape(CLOSE);
+  fill(34,49,63);beginShape();vertex(291,344);bezierVertex(314,363,346,365,370,342);bezierVertex(388,378,399,425,401,476);vertex(279,476);endShape(CLOSE);
+  // neck and head
+  fill(164,112,83);rect(315,292,37,55,12);
+  fill(27,34,42);ellipse(335,266,91,108);
+  fill(190,137,103);ellipse(336,272,70,86);
+  fill(33,36,42);arc(336,252,78,69,PI,TWO_PI);ellipse(302,266,17,35);ellipse(369,265,15,33);
+  fill(35,39,44);ellipse(324,274,5,4);ellipse(350,274,5,4);
+  stroke(116,76,60);strokeWeight(2);noFill();arc(337,293,20,9,.1,PI-.1);
+  // The left sleeve is drawn by drawLeftArm() in the foreground pass.
+  pop();drawingContext.restore();
+}
+function drawLeftArm(){
+  // Exact requested joints, drawn after the torso AND paper so the arm stays connected.
+  const characterX=335;
+  const characterY=shoulder.y;
+  const deskY=690;
+  const shoulderX=characterX-25;
+  const shoulderY=characterY;
+  const elbowX=shoulderX-30;
+  const elbowY=deskY;
+  const handX=elbowX+20;
+  const handY=deskY;
+
+  // Sleeve matches the right arm: same dark color, 29 px thickness and rounded caps.
+  stroke(29,43,57);
+  strokeWeight(29);
+  strokeCap(ROUND);
+  strokeJoin(ROUND);
+  line(shoulderX,shoulderY,elbowX,elbowY);
+  noStroke();
+  fill(29,43,57);
+  ellipse(shoulderX,shoulderY,29,29);
+  ellipse(elbowX,elbowY,29,29);
+
+  // Forearm matches the right arm's skin tone and 17 px thickness.
+  stroke(163,111,83);
+  strokeWeight(17);
+  strokeCap(ROUND);
+  line(elbowX,elbowY,handX,handY);
+  noStroke();
+  fill(178,126,95);
+  ellipse(handX,handY,19,18);
+
+  // Compact fingers sit along the desk surface.
+  stroke(178,126,95);
+  strokeWeight(5.5);
+  strokeCap(ROUND);
+  line(handX-5,handY,handX-10,handY-5);
+  line(handX+1,handY,handX,handY-6);
+  line(handX+6,handY,handX+7,handY-5);
+}
+function drawArmAndPen(ik,t,penDown){
+  const {elbow,wrist,tip}=ik;
+  // upper sleeve and forearm, rounded articulated segments
+  stroke(29,43,57);strokeWeight(29);strokeCap(ROUND);line(shoulder.x,shoulder.y,elbow.x,elbow.y);
+  stroke(163,111,83);strokeWeight(17);line(elbow.x,elbow.y,wrist.x,wrist.y);
+  noStroke();fill(178,126,95);ellipse(wrist.x,wrist.y,19,18);
+  const a=Math.atan2(tip.y-wrist.y,tip.x-wrist.x);
+  push();translate(wrist.x,wrist.y);rotate(a);
+  noStroke();fill(33,43,54);rect(-3,-5,20,10,3);fill(195,157,94);rect(4,-5,3,10,1);
+  fill(210,214,215);triangle(17,-4,17,4,28,0);fill(35,39,44);triangle(26,-1,26,1,30,0);
+  fill(215,178,105);rect(8,-6,2,12,1);pop();
+  noStroke();fill(14,23,31);ellipse(tip.x,tip.y,3.5,3.5);
+  if(!penDown){noFill();stroke(225,190,125,80);strokeWeight(1);ellipse(tip.x,tip.y+5,8,8);}
+}
+function drawVignette(){
+  noFill();for(let i=0;i<18;i++){stroke(0,0,0,i*.75);strokeWeight(8);rect(i*4,i*4,W-i*8,H-i*8,18);}
+}
+</script>
+</body></html>

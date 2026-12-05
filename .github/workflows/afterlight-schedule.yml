@@ -1,0 +1,38 @@
+name: AFTERLIGHT scheduled post
+# Looks once a day. Posts only a story listed under "approved" in cutout/queue.json,
+# and only when the gap set by "every_days" has passed. An empty list posts nothing.
+on:
+  schedule:
+    # 15:17 UTC. With rendering and Zapier's check, the video lands around 5pm in Lagos.
+    - cron: "17 15 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only say what would be posted"
+        type: boolean
+        required: true
+        default: true
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: afterlight-scheduled-post
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Choose the next approved story and start its render
+        run: |
+          set -euo pipefail
+          releases="$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100")"
+          story="$(printf '%s' "$releases" | python3 cutout/schedule.py 2> reason.txt)" || { cat reason.txt; exit 1; }
+          cat reason.txt
+          cat reason.txt >> "$GITHUB_STEP_SUMMARY"
+          if [ -z "$story" ]; then exit 0; fi
+          if [ "$DRY_RUN" = "true" ]; then echo "dry run: nothing started"; exit 0; fi
+          gh workflow run afterlight-render.yml --ref "$GITHUB_REF_NAME" -f story="$story" -f publish=true

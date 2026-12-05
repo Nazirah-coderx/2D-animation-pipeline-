@@ -1,0 +1,36 @@
+name: AFTERLIGHT voice test
+on:
+  push:
+    branches: ["claude/afterlight-**"]
+    paths: ["cutout/voicetest.py", ".github/workflows/afterlight-voicetest.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q kokoro huggingface_hub soundfile numpy piper-tts
+          pip install -q chatterbox-tts || true
+          pip install -q styletts2 || true
+          for i in 1 2 3 4 5; do pip install -q "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" && break || sleep 5; done
+      - name: Shoot-out
+        continue-on-error: true
+        run: python cutout/voicetest.py
+      - name: Commit
+        run: |
+          git config user.name "afterlight-bot"
+          git config user.email "afterlight-bot@users.noreply.github.com"
+          git add cutout/audio/voicetest
+          git diff --cached --quiet && exit 0
+          git commit -qm "chore(audio): voice shoot-out samples"
+          git pull -q --rebase origin "${GITHUB_REF_NAME}"
+          git push -q origin "HEAD:${GITHUB_REF_NAME}"

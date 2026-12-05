@@ -1,0 +1,190 @@
+{
+ "id": "pendle",
+ "title": "The Town Where Every Clock Ticks Together",
+ "youtube": {
+  "title": "Why Every Clock in This Town Ticks at the Same Time",
+  "description": "In the town of Pendle Cross, every clock ticks at the exact same moment. The reason is stranger than a haunting, and it is real science.\n\nA fictional story. Lorelit. Stories time tried to bury.\n\n#mystery #shortstory",
+  "tags": [
+   "mystery story",
+   "short story",
+   "clocks",
+   "why do clocks sync",
+   "fictional story",
+   "strange town",
+   "huygens",
+   "storytime"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    43,
+    50,
+    55,
+    59
+   ],
+   [
+    41,
+    48,
+    53,
+    57
+   ],
+   [
+    40,
+    47,
+    52,
+    56
+   ],
+   [
+    41,
+    48,
+    53,
+    57
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "In the town of Pendle Cross, every clock ticks at the exact same moment. Hundreds of clocks, in hundreds of homes, never one beat apart.",
+   "tempo": 1.04
+  },
+  {
+   "id": "setup",
+   "text": "A clockmaker arrives, sure that someone has rigged them. He stops every pendulum by hand, then restarts them one at a time, minutes apart.",
+   "tempo": 1.0
+  },
+  {
+   "id": "esc",
+   "text": "By midnight, he is staring at the wall. Tick, tock, the pendulums are drifting closer. Then, they all swing together.",
+   "tempo": 1.0
+  },
+  {
+   "id": "tense",
+   "text": "He rips up the floorboards and finds nothing. No wires, no magnets, no hidden machine. Only a single beam of oak.",
+   "tempo": 1.0
+  },
+  {
+   "id": "reveal",
+   "text": "One long beam runs through every house on the street. Each tick sends a tiny shiver along it. In sixteen sixty five, Huygens found that clocks sharing a beam fall into step.",
+   "tempo": 1.0
+  },
+  {
+   "id": "end",
+   "text": "So Pendle Cross was never haunted. Every house was holding hands through the wall. The whole street was one clock.",
+   "tempo": 1.0
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "pxTown"
+  ],
+  [
+   "hook",
+   "ticks",
+   "pxParlour"
+  ],
+  [
+   "hook",
+   "Hundreds",
+   "pxRow"
+  ],
+  [
+   "setup",
+   null,
+   "pxArrive"
+  ],
+  [
+   "setup",
+   "stops",
+   "pxStop"
+  ],
+  [
+   "setup",
+   "restarts",
+   "pxRestart"
+  ],
+  [
+   "esc",
+   null,
+   "pxMidnight"
+  ],
+  [
+   "esc",
+   "staring",
+   "pxStare"
+  ],
+  [
+   "esc",
+   "Tick",
+   "pxDrift"
+  ],
+  [
+   "esc",
+   "Then",
+   "pxTogether"
+  ],
+  [
+   "tense",
+   null,
+   "pxRip"
+  ],
+  [
+   "tense",
+   "No",
+   "pxNothing"
+  ],
+  [
+   "tense",
+   "Only",
+   "pxOak"
+  ],
+  [
+   "reveal",
+   null,
+   "pxBeam"
+  ],
+  [
+   "reveal",
+   "Each",
+   "pxShiver"
+  ],
+  [
+   "reveal",
+   "In",
+   "pxHuygens"
+  ],
+  [
+   "end",
+   null,
+   "pxHaunt"
+  ],
+  [
+   "end",
+   "Every",
+   "pxHold"
+  ],
+  [
+   "end",
+   "The",
+   "pxEnd",
+   {
+    "line1": "IT WAS NEVER HAUNTED.",
+    "line2": "IT WAS ONE CLOCK.",
+    "after": "clock"
+   }
+  ]
+ ]
+}

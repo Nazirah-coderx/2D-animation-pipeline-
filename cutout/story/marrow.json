@@ -1,0 +1,185 @@
+{
+ "id": "marrow",
+ "title": "The Town That Painted Every Door Red",
+ "youtube": {
+  "title": "Why Every Door in This Town Is Painted Red",
+  "description": "In the town of Marrow Hill, every single door is painted red, and strangers are told to leave before dark. The reason is stranger than superstition.\n\nA fictional story. Lorelit. Stories time tried to bury.\n\n#mystery #shortstory",
+  "tags": [
+   "mystery story",
+   "short story",
+   "red doors",
+   "fog",
+   "why is it red",
+   "fictional story",
+   "creepy town",
+   "storytime"
+  ]
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 1.2,
+  "rate": 4.1,
+  "comma": 0.02,
+  "sentence": 0.08,
+  "beat": 0.12,
+  "lead": 0.12,
+  "tail": 1.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    38,
+    45,
+    50,
+    53
+   ],
+   [
+    36,
+    43,
+    48,
+    52
+   ],
+   [
+    34,
+    41,
+    46,
+    50
+   ],
+   [
+    36,
+    43,
+    48,
+    52
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "In the town of Marrow Hill, every single door is painted red. Strangers who ask why are told to leave before dark.",
+   "tempo": 1.04
+  },
+  {
+   "id": "setup",
+   "text": "One evening, a traveler arrives and asks the innkeeper. She says nothing. She just bolts her own door, and lights every lantern.",
+   "tempo": 1.0
+  },
+  {
+   "id": "esc",
+   "text": "Then the bells begin to ring. A fog rolls in from the marsh, so thick he cannot see his own hand.",
+   "tempo": 1.0
+  },
+  {
+   "id": "tense",
+   "text": "He steps outside, and the whole town has vanished. But the red doors still glow, one after another, like a trail.",
+   "tempo": 1.0
+  },
+  {
+   "id": "reveal",
+   "text": "Years ago, a child wandered into that fog, and never came home. Red light scatters least in fog, so it is the last color the eye loses.",
+   "tempo": 1.0
+  },
+  {
+   "id": "end",
+   "text": "So the town painted every door red, so no one could ever be lost on their own street. It was never superstition. It was a map.",
+   "tempo": 1.0
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "mhTown"
+  ],
+  [
+   "hook",
+   "every",
+   "mhDoorCU"
+  ],
+  [
+   "hook",
+   "Strangers",
+   "mhAsk"
+  ],
+  [
+   "setup",
+   null,
+   "mhArrive"
+  ],
+  [
+   "setup",
+   "innkeeper",
+   "mhInn"
+  ],
+  [
+   "setup",
+   "bolts",
+   "mhBolt"
+  ],
+  [
+   "setup",
+   "lights",
+   "mhLantern"
+  ],
+  [
+   "esc",
+   null,
+   "mhBells"
+  ],
+  [
+   "esc",
+   "fog",
+   "mhFogRoll"
+  ],
+  [
+   "esc",
+   "thick",
+   "mhHand"
+  ],
+  [
+   "tense",
+   null,
+   "mhStep"
+  ],
+  [
+   "tense",
+   "red",
+   "mhGlow"
+  ],
+  [
+   "reveal",
+   null,
+   "mhChild"
+  ],
+  [
+   "reveal",
+   "Red",
+   "mhScatter"
+  ],
+  [
+   "reveal",
+   "last",
+   "mhEye"
+  ],
+  [
+   "end",
+   null,
+   "mhPaint"
+  ],
+  [
+   "end",
+   "lost",
+   "mhHome"
+  ],
+  [
+   "end",
+   "never",
+   "mhMap",
+   {
+    "line1": "IT WAS NEVER SUPERSTITION.",
+    "line2": "IT WAS A MAP.",
+    "after": "map"
+   }
+  ]
+ ]
+}
