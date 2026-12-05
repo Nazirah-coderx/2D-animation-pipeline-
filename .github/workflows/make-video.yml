@@ -1,6 +1,7 @@
 name: Make video
-# Put a story id in cutout/make.txt and push: this records the narration, renders the
-# video and saves it to the branch "video/<id>".
+# cutout/make.txt holds "<story id> narrate" or "<story id> render". Narrate records the
+# voice and commits it. Render builds the video in parallel parts and saves it to the
+# branch "video/<id>".
 on:
   push:
     branches: [main]
@@ -11,30 +12,37 @@ permissions:
 concurrency:
   group: make-video
 jobs:
-  make:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    outputs:
+      story: ${{ steps.read.outputs.story }}
+      mode: ${{ steps.read.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: "22" }
+      - id: read
+        run: |
+          read -r id mode < cutout/make.txt
+          [[ "$id" =~ ^[a-z0-9-]+$ ]] && test -f "cutout/story/$id.json"
+          [[ "$mode" == narrate || "$mode" == render ]]
+          echo "story=$id" >> "$GITHUB_OUTPUT"
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+  narrate:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      STORY: ${{ needs.plan.outputs.story }}
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - name: Read the story id
+      - name: Install voice
         run: |
-          id="$(tr -d '[:space:]' < cutout/make.txt | head -c 60)"
-          [[ "$id" =~ ^[a-z0-9-]+$ ]] && test -f "cutout/story/$id.json"
-          echo "STORY=$id" >> "$GITHUB_ENV"
-      - name: Install
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q kokoro huggingface_hub soundfile numpy scipy
+          pip install -q kokoro huggingface_hub soundfile numpy
           for i in 1 2 3 4 5; do pip install -q "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" && break || sleep 5; done
-          npm install --no-save playwright@1
-          npx playwright install --with-deps chromium
-      - name: Narrate
-        run: python cutout/tts.py "cutout/story/$STORY.json" "cutout/audio/$STORY"
+      - run: python cutout/tts.py "cutout/story/$STORY.json" "cutout/audio/$STORY"
       - name: Save narration
         run: |
           git config user.name "video-bot"
@@ -45,21 +53,75 @@ jobs:
             git pull -q --rebase origin "$GITHUB_REF_NAME"
             git push -q origin "HEAD:$GITHUB_REF_NAME"
           fi
-      - name: Render 1080x1920
-        env:
-          SCALE: "1"
+  render:
+    needs: [plan, narrate]
+    if: needs.plan.outputs.mode == 'render'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      STORY: ${{ needs.plan.outputs.story }}
+      SCALE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install renderer
         run: |
-          mkdir -p out
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy scipy
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - run: node cutout/render.mjs part "out/part${{ matrix.part }}.mp4" ${{ matrix.part }} 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: out/part${{ matrix.part }}.mp4
+          if-no-files-found: error
+          retention-days: 3
+  join:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      STORY: ${{ needs.plan.outputs.story }}
+      SCALE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy scipy
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with: { path: out, pattern: part-*, merge-multiple: true }
+      - name: Sound mix and join
+        run: |
           node cutout/render.mjs info out/shots.json
           python cutout/sound.py "cutout/story/$STORY.json" "cutout/audio/$STORY" out/shots.json out/mix.wav
-          node cutout/render.mjs film "out/$STORY.mp4" out/mix.wav
+          for i in 0 1 2 3 4 5 6 7; do echo "file 'part$i.mp4'"; done > out/list.txt
+          ffmpeg -v error -f concat -safe 0 -i out/list.txt -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest "out/$STORY.mp4"
           ffmpeg -v error -i "out/$STORY.mp4" -f null -
+          ls -l "out/$STORY.mp4"
       - uses: actions/upload-artifact@v4
         with:
           name: video-${{ env.STORY }}
           path: out/${{ env.STORY }}.mp4
           retention-days: 30
       - name: Save the video to its own branch
+        env:
+          TOKEN: ${{ github.token }}
         run: |
           mkdir deliver && cp "out/$STORY.mp4" deliver/ && cd deliver
           git init -q
@@ -68,5 +130,3 @@ jobs:
           git add . && git commit -qm "video: $STORY"
           auth="$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
           git -c http.extraheader="AUTHORIZATION: basic $auth" push -qf "https://github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/video/$STORY"
-        env:
-          TOKEN: ${{ github.token }}
