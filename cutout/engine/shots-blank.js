@@ -346,7 +346,7 @@ scene('blBird', 'lab', (c, t, d, T) => {
     const bx = lerp(-200, 2200, ease(seg(t, b - .1, b + 1.1))), by = 300 + Math.sin(t * 10) * 40;
     if (t > b - .1 && bx < 2200) { c.save(); c.translate(bx, by); cel(c, circle(0, 0, 36), { base: '#e0a83f', shade: '#8a5a14', ...LK, depth: 8 }); const f = Math.sin(t * 40) * .9; cel(c, poly([[-10, 0], [-70, -40 * f - 20], [-20, -10]]), { base: '#c4553a', ...LK, depth: 4 }); cel(c, poly([[30, -4], [70, 2], [30, 10]]), { base: '#ffc04d', depth: 3 }); c.restore(); }
   });
-}, T => [['birds', Math.max(0, at2(T, 'birdsong') - .05), .3], ['hit', at2(T, 'birdsong') + .1, .24]]);
+}, T => [['birds', Math.max(0, at2(T, 'birdsong') - .05), .3, 0, 2.5], ['hit', at2(T, 'birdsong') + .1, .24]]);
 scene('blBars', 'night', (c, t, d, T) => {
   const k = cam(t, [[0, 960, 540, 1.0], [d, 960, 540, 1.1]]); night(c, k, t, '#10202e', '#1c3a4a');
   const a = P(t, at2(T, 'seventy'), .8), b = P(t, at2(T, 'seventy#2'), .8);
