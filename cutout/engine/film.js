@@ -50,14 +50,14 @@ const Film = (() => {
     // big on-screen titles take over from the captions
     if (!g || shot.def.noCaptions || (shot.def.endCard && t > shot.start + context(shot).at(shot.p.after))) return;
     const pop = easeOut(seg(t, g.s, g.s + .13)), words = g.words.map(w => w.w.replace(/[.,]$/, '').toUpperCase());
-    c.save(); c.font = '104px Anton'; c.textBaseline = 'alphabetic'; c.lineJoin = 'round';
-    const space = 28; let size = words.reduce((n, w) => n + c.measureText(w).width, 0) + space * (words.length - 1);
-    const fit = Math.min(1, 940 / size);
-    c.translate(540, 1560); c.scale(fit * lerp(.86, 1, pop), fit * lerp(.86, 1, pop));
+    c.save(); c.font = (WIDE ? '62px Anton' : '104px Anton'); c.textBaseline = 'alphabetic'; c.lineJoin = 'round';
+    const space = WIDE ? 18 : 28; let size = words.reduce((n, w) => n + c.measureText(w).width, 0) + space * (words.length - 1);
+    const fit = Math.min(1, (WIDE ? 1500 : 940) / size);
+    c.translate(CX, WIDE ? 1000 : 1560); c.scale(fit * lerp(.86, 1, pop), fit * lerp(.86, 1, pop));
     let x = -size / 2;
     words.forEach((w, i) => {
       const active = t >= g.words[i].s - .03 && (i === words.length - 1 || t < g.words[i + 1].s - .03);
-      c.lineWidth = 22; c.strokeStyle = 'rgba(4,6,12,.96)'; c.strokeText(w, x, 0);
+      c.lineWidth = WIDE ? 13 : 22; c.strokeStyle = 'rgba(4,6,12,.96)'; c.strokeText(w, x, 0);
       c.fillStyle = active ? '#ffc04d' : '#ffffff'; c.fillText(w, x, 0);
       x += c.measureText(w).width + space;
     });
@@ -65,7 +65,7 @@ const Film = (() => {
   }
   function makeGrain() {
     for (let k = 0; k < 4; k++) {
-      const cv = new OffscreenCanvas(540, 960), g = cv.getContext('2d'), img = g.createImageData(540, 960);
+      const cv = new OffscreenCanvas(CX, CY), g = cv.getContext('2d'), img = g.createImageData(CX, CY);
       for (let i = 0; i < img.data.length; i += 4) { const v = 128 + (hash(i / 4 + k * 99991) - .5) * 150; img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 255; }
       g.putImageData(img, 0, 0); grains.push(cv);
     }
@@ -82,12 +82,12 @@ const Film = (() => {
     c.save(); c.globalCompositeOperation = 'soft-light'; c.globalAlpha = .2;
     c.fillStyle = vgrad(c, 0, H, [[0, '#ffb878'], [.5, '#808080'], [1, '#30508c']]); c.fillRect(0, 0, W, H); c.restore();
     c.save(); c.globalCompositeOperation = 'overlay'; c.globalAlpha = .022; c.drawImage(grains[(frame >> 1) % 4], 0, 0, W, H); c.restore();
-    const v = c.createRadialGradient(540, 920, 520, 540, 960, 1260); v.addColorStop(0, 'rgba(2,4,10,0)'); v.addColorStop(1, 'rgba(2,4,10,.62)');
+    const v = c.createRadialGradient(CX, CY - 40, 520, CX, CY, WIDE ? 1180 : 1260); v.addColorStop(0, 'rgba(2,4,10,0)'); v.addColorStop(1, 'rgba(2,4,10,.62)');
     c.fillStyle = v; c.fillRect(0, 0, W, H);
   }
   async function init(storyData, timingData, target) {
     story = storyData; timing = timingData; canvas = target; canvas.width = Math.round(W * SCALE); canvas.height = Math.round(H * SCALE); c = canvas.getContext('2d');
-    stage = sheet(); back = sheet(); bloomA = new OffscreenCanvas(270, 480); bloomB = new OffscreenCanvas(270, 480);
+    stage = sheet(); back = sheet(); bloomA = new OffscreenCanvas(W / 4, H / 4); bloomB = new OffscreenCanvas(W / 4, H / 4);
     await Promise.all([document.fonts.load('100px Anton'), document.fonts.load('700 40px Crimson')]);
     if (!document.fonts.check('100px Anton')) throw new Error('caption font failed to load');
     buildShots(); buildCaptions(); makeGrain();
@@ -102,20 +102,20 @@ const Film = (() => {
   // the operator: a settling punch-in on each hard cut, and a jolt on each strike
   function operator(shot, local) {
     let zoom = 1, x = 0, y = 0;
-    if (shot.enter === 'cut' && shot.index > 0) zoom += .05 * (1 - easeOut(local / .5));
+    if (shot.enter === 'cut' && shot.index > 0 && !WIDE) zoom += .05 * (1 - easeOut(local / .5));
     for (const [at, gain] of shot.hits) {
       const u = local - at; if (u < 0 || u > .6) continue;
       const k = gain * 46 * Math.exp(-u * 9);
       x += k * Math.sin(u * 71); y += k * .7 * Math.sin(u * 93); zoom += gain * .13 * Math.exp(-u * 7) * Math.min(1, u / .03);
     }
-    return { zoom: Math.max(zoom, 1 + Math.abs(x) / 520, 1 + Math.abs(y) / 930), x, y };
+    return { zoom: Math.max(zoom, 1 + Math.abs(x) / (CX - 20), 1 + Math.abs(y) / (CY - 30)), x, y };
   }
   function paint(canvasOut, shot, t) {
     const g = canvasOut.getContext('2d'), local = t - shot.start, d = shot.end - shot.start, op = operator(shot, local);
     g.setTransform(SCALE, 0, 0, SCALE, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.filter = 'none';
     g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
     SHOT = { u: local / d, dir: shot.dir };
-    g.save(); g.translate(540 + op.x, 960 + op.y); g.scale(op.zoom, op.zoom); g.translate(-540, -960);
+    g.save(); g.translate(CX + op.x, CY + op.y); g.scale(op.zoom, op.zoom); g.translate(-CX, -CY);
     shot.def.draw(g, local, d, context(shot)); g.restore();
   }
   const TRANSITION = { dissolve: .35, whip: .34, push: .4 };

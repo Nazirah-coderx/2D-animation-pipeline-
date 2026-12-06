@@ -1,6 +1,8 @@
 // Core drawing kit: math, easing, seeded noise, cel-shaded shapes, camera layers.
 'use strict';
-const W = 1080, H = 1920, TAU = Math.PI * 2;
+// wide=1 turns the stage landscape (16:9); the default stays vertical
+const WIDE = new URLSearchParams(location.search).get('wide') === '1';
+const W = WIDE ? 1920 : 1080, H = WIDE ? 1080 : 1920, CX = W / 2, CY = H / 2, TAU = Math.PI * 2;
 // output pixels per drawing unit: all art is vector, so higher is simply sharper
 const SCALE = +new URLSearchParams(location.search).get('scale') || 1;
 const sheet = (res = 1) => new OffscreenCanvas(Math.round(W * SCALE * res), Math.round(H * SCALE * res));
@@ -77,8 +79,8 @@ function glow(c, x, y, r, rgb, a, mode = 'lighter') {
 // depth 0 is infinitely far, 1 is the subject plane, above 1 is foreground.
 function layer(c, cam, depth, fn) {
   const z = 1 + (cam.z - 1) * Math.min(depth, 1.4);
-  const x = 540 + (cam.x - 540) * depth, y = 960 + (cam.y - 960) * depth;
-  c.save(); c.translate(540, 960); c.rotate(cam.r || 0); c.scale(z, z); c.translate(-x, -y); fn(); c.restore();
+  const x = CX + (cam.x - CX) * depth, y = CY + (cam.y - CY) * depth;
+  c.save(); c.translate(CX, CY); c.rotate(cam.r || 0); c.scale(z, z); c.translate(-x, -y); fn(); c.restore();
 }
 // Keyframed camera: keys [[time, x, y, zoom, roll], ...]. A monotone spline keeps the
 // camera gliding through intermediate keys, and a faint operator drift keeps it alive.

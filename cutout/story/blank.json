@@ -5,24 +5,411 @@
  "youtube": {
   "title": "Why Your Mind Goes Blank When You See Someone You Didn't Expect",
   "description": "You know the face. You should say something. Nothing comes. Here are the pieces of psychology that may explain it, and what is still unproven.\n\nSources:\nWessel et al. (2016), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC4837448\nShields, Sazma and Yonelinas (2016), meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27371161/\nArnsten (2009), Nature Reviews Neuroscience: https://www.nature.com/articles/nrn2648\nMcWeeny et al. (1987), British Journal of Psychology 78(2), 143-149\nMemory review discussing the butcher on the bus: https://pmc.ncbi.nlm.nih.gov/articles/PMC4385384\nSavitsky and Gilovich (2003), speech anxiety and the illusion of transparency: https://en.wikipedia.org/wiki/Illusion_of_transparency\nBoothby et al. (2018), Psychological Science: https://pubmed.ncbi.nlm.nih.gov/30183512/",
-  "tags": ["psychology", "mind goes blank", "memory", "social psychology"]
+  "tags": [
+   "psychology",
+   "mind goes blank",
+   "memory",
+   "social psychology"
+  ]
  },
  "voice": "am_adam",
- "pace": {"speed": 0.94, "comma": 0.06, "sentence": 0.26, "beat": 0.75, "lead": 0.5, "tail": 3.0},
- "ambient": {"chords": [[50, 57, 64, 65], [46, 53, 60, 62], [48, 55, 62, 64], [45, 52, 59, 60], [43, 50, 57, 58], [46, 53, 57, 62]]},
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 3.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
  "beats": [
-  {"id": "hook", "text": "You are standing in a supermarket, comparing two brands of rice. [0.4] Someone says your name. You turn around, and there is a face you have not seen in years. [0.4] You know this person. You know that you know them. And your mind gives you nothing. [0.5] No name. No question. Not even a decent hello. [0.4] You hear yourself say, hey, you! [0.5] So where did all your words go?"},
-  {"id": "after", "text": "The strange part is what happens next. [0.3] Ten minutes later, in the car park, everything comes back. The name. The school. The thing you should have asked about their mother. [0.4] The information was never gone. It was there the whole time. [0.3] You just could not reach it while that person was standing in front of you. [0.4] And in that gap, it is easy to decide something unkind about yourself. That you are awkward. Or rude. Or that your memory is failing. [0.4] But one moment like this does not show any of that."},
-  {"id": "butcher", "text": "The first one starts with the face. [0.3] Memory researchers have an old example, often linked to the psychologist George Mandler. [0.4] You see a man on a bus. You are certain you know him. But you cannot say from where. [0.4] Then it lands. He is your butcher. [0.3] You have only ever seen him behind a counter, in an apron. Take all that away, and the face still feels familiar, while the details refuse to come."},
-  {"id": "familiar", "text": "Many researchers describe these as two different experiences of memory. [0.3] One is familiarity. The quick sense that, yes, I have met this before. [0.4] The other is recollection. Pulling back the where, the when, and the who. [0.4] Familiarity can arrive without recollection. [0.3] And places are powerful clues. At the office, your colleague comes with a desk, a voice in meetings and a coffee mug. At a beach, on a Sunday, you get only the face. [0.4] So your brain says, important person, and then has to search for the file."},
-  {"id": "name", "text": "Then there is the name, which is a special kind of trouble. [0.4] In a well known line of research, people learned facts to go with unfamiliar faces. [0.3] Some learned that a man was a baker. Others learned that a man was called Baker. [0.4] Same word. [0.3] Yet the job was easier to remember than the name. [0.4] One likely reason is that a job connects to other things. Ovens, bread, early mornings. A surname often connects to almost nothing. It is a label with very few roads leading to it. [0.3] So remembering that someone studied law, but not what they are called, is not unusual."},
-  {"id": "surprise", "text": "The second piece is surprise itself. [0.4] In twenty sixteen, a team led by Jan Wessel asked people to hold a string of letters in mind. [0.3] Just before they were tested, a sound played. Usually it was a plain, expected tone. But sometimes, without warning, it was birdsong. [0.5] After the surprising sound, people did worse. In one experiment, accuracy fell from about seventy eight percent to about seventy one. [0.4] The researchers also recorded brain activity. Their results suggest that surprise may engage some of the same machinery the brain uses to stop a movement. [0.3] As if a brake meant for your body also catches your train of thought. [0.5] Be careful here. This was a laboratory memory task, not an old classmate in aisle four. And a drop of a few points is not a total wipe. [0.3] But it does suggest that the unexpected can knock something out of what you were holding in mind."},
-  {"id": "stress", "text": "The third piece is pressure. [0.4] An unplanned meeting can be a small social test, with no time to prepare. How do I look? Did I forget to reply to them? Do they remember something I do not? [0.4] A review of experiments on short term stress found that it tended to impair working memory, and the ability to shift flexibly from one idea to another. [0.4] Working memory is your mental desk. It holds what you are using right now. [0.3] The neuroscientist Amy Arnsten has described how even fairly mild stress, when it feels out of your control, can weaken the front parts of the brain that help manage that desk. Much of the detailed evidence for that comes from animals. [0.4] And not every surprise meeting is stressful, so this piece will not apply every time."},
-  {"id": "desk", "text": "Now put it together. [0.3] In about two seconds, you may be trying to do all of this. Work out who they are. Find the name. Read their face. Check your own. Remember how close you were. Decide between a handshake and a hug. And produce a sentence. [0.5] That is a lot to put on one small desk. [0.4] No single study has captured this exact moment, as far as we could find. So treat this as an explanation assembled from nearby research, not a proven chain of events."},
-  {"id": "meaning", "text": "This can quietly change how we behave. [0.4] Someone spots an old friend across the shop, and suddenly becomes very interested in the back of a cereal box. [0.4] Perhaps not because they dislike the person. They just do not want to be caught empty. [0.4] And the other person may notice, and wonder what they did wrong. [0.3] Two people who might have been glad to talk, each leaving with the wrong story."},
-  {"id": "help", "text": "So what can you do in the moment? [0.4] First, do not search in silence. Say the true thing you already have. [0.3] Oh, wow. I did not expect to see you here. [0.4] It is honest, it is warm, and it buys you a few seconds. [0.4] Second, use the surroundings. Say why you are there, and ask what brings them. It is an easy question, and the answer may hand you the clue you were missing. [0.4] Third, if the name will not come, stop wrestling with it. Try, remind me of your name, it has been a while. A brief awkward moment is usually easier than ten minutes of pretending."},
-  {"id": "liking", "text": "It may also help to know that you are probably a harsh judge of yourself. [0.4] In an experiment by the psychologists Kenneth Savitsky and Thomas Gilovich, people about to give a speech were told that nervousness usually shows less than it feels. [0.3] Those speakers did better, both in their own eyes and in the eyes of the audience. [0.5] And in research on what has been called the liking gap, people who had just had a conversation tended to underestimate how much the other person liked them. [0.4] These were not supermarket ambushes. Many were conversations between strangers. [0.3] Still, the version of you that they walked away with may be kinder than the one you are replaying."},
-  {"id": "end", "text": "So think about that blank moment again. [0.4] A face arrives without its usual place. A name has few roads leading to it. A surprise interrupts you. Maybe some pressure joins in. [0.5] Your mind is not empty. It is busy. [0.4] And the next time it happens, you do not need the perfect sentence. [0.3] You can simply say, give me a second. I am really glad to see you, and my brain is still catching up. [0.6] Has this happened to you? What was the first strange thing that came out of your mouth?"}
+  {
+   "id": "hook",
+   "text": "You are standing in a supermarket, comparing two brands of rice. [0.4] Someone says your name. You turn around, and there is a face you have not seen in years. [0.4] You know this person. You know that you know them. And your mind gives you nothing. [0.5] No name. No question. Not even a decent hello. [0.4] You hear yourself say, hey, you! [0.5] So where did all your words go?"
+  },
+  {
+   "id": "after",
+   "text": "The strange part is what happens next. [0.3] Ten minutes later, in the car park, everything comes back. The name. The school. The thing you should have asked about their mother. [0.4] The information was never gone. It was there the whole time. [0.3] You just could not reach it while that person was standing in front of you. [0.4] And in that gap, it is easy to decide something unkind about yourself. That you are awkward. Or rude. Or that your memory is failing. [0.4] But one moment like this does not show any of that."
+  },
+  {
+   "id": "butcher",
+   "text": "The first one starts with the face. [0.3] Memory researchers have an old example, often linked to the psychologist George Mandler. [0.4] You see a man on a bus. You are certain you know him. But you cannot say from where. [0.4] Then it lands. He is your butcher. [0.3] You have only ever seen him behind a counter, in an apron. Take all that away, and the face still feels familiar, while the details refuse to come."
+  },
+  {
+   "id": "familiar",
+   "text": "Many researchers describe these as two different experiences of memory. [0.3] One is familiarity. The quick sense that, yes, I have met this before. [0.4] The other is recollection. Pulling back the where, the when, and the who. [0.4] Familiarity can arrive without recollection. [0.3] And places are powerful clues. At the office, your colleague comes with a desk, a voice in meetings and a coffee mug. At a beach, on a Sunday, you get only the face. [0.4] So your brain says, important person, and then has to search for the file."
+  },
+  {
+   "id": "name",
+   "text": "Then there is the name, which is a special kind of trouble. [0.4] In a well known line of research, people learned facts to go with unfamiliar faces. [0.3] Some learned that a man was a baker. Others learned that a man was called Baker. [0.4] Same word. [0.3] Yet the job was easier to remember than the name. [0.4] One likely reason is that a job connects to other things. Ovens, bread, early mornings. A surname often connects to almost nothing. It is a label with very few roads leading to it. [0.3] So remembering that someone studied law, but not what they are called, is not unusual."
+  },
+  {
+   "id": "surprise",
+   "text": "The second piece is surprise itself. [0.4] In twenty sixteen, a team led by Jan Wessel asked people to hold a string of letters in mind. [0.3] Just before they were tested, a sound played. Usually it was a plain, expected tone. But sometimes, without warning, it was birdsong. [0.5] After the surprising sound, people did worse. In one experiment, accuracy fell from about seventy eight percent to about seventy one. [0.4] The researchers also recorded brain activity. Their results suggest that surprise may engage some of the same machinery the brain uses to stop a movement. [0.3] As if a brake meant for your body also catches your train of thought. [0.5] Be careful here. This was a laboratory memory task, not an old classmate in aisle four. And a drop of a few points is not a total wipe. [0.3] But it does suggest that the unexpected can knock something out of what you were holding in mind."
+  },
+  {
+   "id": "stress",
+   "text": "The third piece is pressure. [0.4] An unplanned meeting can be a small social test, with no time to prepare. How do I look? Did I forget to reply to them? Do they remember something I do not? [0.4] A review of experiments on short term stress found that it tended to impair working memory, and the ability to shift flexibly from one idea to another. [0.4] Working memory is your mental desk. It holds what you are using right now. [0.3] The neuroscientist Amy Arnsten has described how even fairly mild stress, when it feels out of your control, can weaken the front parts of the brain that help manage that desk. Much of the detailed evidence for that comes from animals. [0.4] And not every surprise meeting is stressful, so this piece will not apply every time."
+  },
+  {
+   "id": "desk",
+   "text": "Now put it together. [0.3] In about two seconds, you may be trying to do all of this. Work out who they are. Find the name. Read their face. Check your own. Remember how close you were. Decide between a handshake and a hug. And produce a sentence. [0.5] That is a lot to put on one small desk. [0.4] No single study has captured this exact moment, as far as we could find. So treat this as an explanation assembled from nearby research, not a proven chain of events."
+  },
+  {
+   "id": "meaning",
+   "text": "This can quietly change how we behave. [0.4] Someone spots an old friend across the shop, and suddenly becomes very interested in the back of a cereal box. [0.4] Perhaps not because they dislike the person. They just do not want to be caught empty. [0.4] And the other person may notice, and wonder what they did wrong. [0.3] Two people who might have been glad to talk, each leaving with the wrong story."
+  },
+  {
+   "id": "help",
+   "text": "So what can you do in the moment? [0.4] First, do not search in silence. Say the true thing you already have. [0.3] Oh, wow. I did not expect to see you here. [0.4] It is honest, it is warm, and it buys you a few seconds. [0.4] Second, use the surroundings. Say why you are there, and ask what brings them. It is an easy question, and the answer may hand you the clue you were missing. [0.4] Third, if the name will not come, stop wrestling with it. Try, remind me of your name, it has been a while. A brief awkward moment is usually easier than ten minutes of pretending."
+  },
+  {
+   "id": "liking",
+   "text": "It may also help to know that you are probably a harsh judge of yourself. [0.4] In an experiment by the psychologists Kenneth Savitsky and Thomas Gilovich, people about to give a speech were told that nervousness usually shows less than it feels. [0.3] Those speakers did better, both in their own eyes and in the eyes of the audience. [0.5] And in research on what has been called the liking gap, people who had just had a conversation tended to underestimate how much the other person liked them. [0.4] These were not supermarket ambushes. Many were conversations between strangers. [0.3] Still, the version of you that they walked away with may be kinder than the one you are replaying."
+  },
+  {
+   "id": "end",
+   "text": "So think about that blank moment again. [0.4] A face arrives without its usual place. A name has few roads leading to it. A surprise interrupts you. Maybe some pressure joins in. [0.5] Your mind is not empty. It is busy. [0.4] And the next time it happens, you do not need the perfect sentence. [0.3] You can simply say, give me a second. I am really glad to see you, and my brain is still catching up. [0.6] Has this happened to you? What was the first strange thing that came out of your mouth?"
+  }
  ],
- "shots": []
+ "shots": [
+  [
+   "hook",
+   null,
+   "blStore"
+  ],
+  [
+   "hook",
+   "Someone",
+   "blTurn",
+   "dissolve"
+  ],
+  [
+   "hook",
+   "know",
+   "blBlank",
+   "push"
+  ],
+  [
+   "hook",
+   "hey",
+   "blHey",
+   "dissolve"
+  ],
+  [
+   "hook",
+   "where",
+   "blWhere",
+   "dissolve"
+  ],
+  [
+   "after",
+   null,
+   "blLot",
+   "dip"
+  ],
+  [
+   "after",
+   "information",
+   "blHead",
+   "dissolve"
+  ],
+  [
+   "after",
+   "gap",
+   "blAlone",
+   "dissolve"
+  ],
+  [
+   "after",
+   "moment",
+   "blMoment",
+   "dissolve"
+  ],
+  [
+   "butcher",
+   null,
+   "blBus",
+   "dip"
+  ],
+  [
+   "butcher",
+   "Then",
+   "blLands",
+   "push"
+  ],
+  [
+   "butcher",
+   "seen",
+   "blShop",
+   "dissolve"
+  ],
+  [
+   "butcher",
+   "Take",
+   "blFace",
+   "dissolve"
+  ],
+  [
+   "familiar",
+   null,
+   "blTwo",
+   "dip"
+  ],
+  [
+   "familiar",
+   "office",
+   "blOffice",
+   "dissolve"
+  ],
+  [
+   "familiar",
+   "beach",
+   "blBeach",
+   "dissolve"
+  ],
+  [
+   "familiar",
+   "important",
+   "blFile",
+   "dissolve"
+  ],
+  [
+   "name",
+   null,
+   "blTag",
+   "dip"
+  ],
+  [
+   "name",
+   "baker",
+   "blBaker",
+   "dissolve"
+  ],
+  [
+   "name",
+   "baker#2",
+   "blNamed",
+   "dissolve"
+  ],
+  [
+   "name",
+   "Same",
+   "blSame",
+   "push"
+  ],
+  [
+   "name",
+   "So",
+   "blLaw",
+   "dissolve"
+  ],
+  [
+   "surprise",
+   null,
+   "blLab",
+   "dip"
+  ],
+  [
+   "surprise",
+   "Just",
+   "blBird",
+   "dissolve"
+  ],
+  [
+   "surprise",
+   "After",
+   "blBars",
+   "dissolve"
+  ],
+  [
+   "surprise",
+   "researchers",
+   "blBrake",
+   "dissolve"
+  ],
+  [
+   "surprise",
+   "Be",
+   "blCareful",
+   "dissolve"
+  ],
+  [
+   "surprise",
+   "but#2",
+   "blKnock",
+   "push"
+  ],
+  [
+   "stress",
+   null,
+   "blPressure",
+   "dip"
+  ],
+  [
+   "stress",
+   "review",
+   "blReview",
+   "dissolve"
+  ],
+  [
+   "stress",
+   "working#2",
+   "blMental",
+   "dissolve"
+  ],
+  [
+   "stress",
+   "neuroscientist",
+   "blBrain",
+   "dissolve"
+  ],
+  [
+   "stress",
+   "every",
+   "blNot",
+   "dissolve"
+  ],
+  [
+   "desk",
+   null,
+   "blOverload",
+   "dip"
+  ],
+  [
+   "desk",
+   "That",
+   "blCollapse",
+   "push"
+  ],
+  [
+   "desk",
+   "treat",
+   "blPuzzle",
+   "dissolve"
+  ],
+  [
+   "meaning",
+   null,
+   "blAvoid",
+   "dip"
+  ],
+  [
+   "meaning",
+   "wonder",
+   "blWonder",
+   "dissolve"
+  ],
+  [
+   "meaning",
+   "Two",
+   "blApart",
+   "dissolve"
+  ],
+  [
+   "help",
+   null,
+   "blHelp1",
+   "dip"
+  ],
+  [
+   "help",
+   "Second",
+   "blHelp2",
+   "dissolve"
+  ],
+  [
+   "help",
+   "Third",
+   "blHelp3",
+   "dissolve"
+  ],
+  [
+   "liking",
+   null,
+   "blSpeech",
+   "dip"
+  ],
+  [
+   "liking",
+   "Those",
+   "blApplause",
+   "dissolve"
+  ],
+  [
+   "liking",
+   "liking",
+   "blGap",
+   "dissolve"
+  ],
+  [
+   "liking",
+   "Still",
+   "blKinder",
+   "dissolve"
+  ],
+  [
+   "end",
+   null,
+   "blRecap",
+   "dip"
+  ],
+  [
+   "end",
+   "Your",
+   "blBusy",
+   "dissolve"
+  ],
+  [
+   "end",
+   "simply",
+   "blWarm",
+   "dissolve"
+  ],
+  [
+   "end",
+   "Has#2",
+   "blEnd",
+   "push"
+  ]
+ ]
 }
