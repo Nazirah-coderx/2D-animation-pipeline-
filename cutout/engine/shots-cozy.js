@@ -150,4 +150,124 @@ SHOT_LIBRARY.czWalk = {
   },
   cues: (T, d) => { const out = []; for (let s = .3; s < d - 1.6; s += .435) out.push(['step', s, .08, 0]); return out; }
 };
+
+// ---------- cards, bubbles and the shots that use them (Life in Lines explainers) -------------
+const popIn = (t, at) => { const u = seg(t, at, at + .3); return u + Math.sin(u * Math.PI) * .18; };
+const TONES = { dark: ['#1d1b34', '#f4eee0', '#8a84a6'], warm: ['#ffd98a', '#241c10', '#fff1c4'], cool: ['#cfe0ff', '#14213d', '#ffffff'] };
+// a label card popping in at (x, y); text lines split by '|'; tail=true makes it a thought bubble
+function card(c, x, y, text, tone, a, tail = false) {
+  if (a <= 0) return;
+  const lines = text.split('|'), [bg, fg, rim] = TONES[tone] || TONES.cool;
+  c.save(); c.font = '48px Anton';
+  const tw = Math.max(...lines.map(l => c.measureText(l).width)), w = Math.max(280, tw + 70), h = lines.length * 60 + 36;
+  c.translate(x, y); c.scale(a, a);
+  if (tail) { fill(c, circle(0, h / 2 + 22, 11), bg); fill(c, circle(-14, h / 2 + 46, 7), bg); }
+  cel(c, box(-w / 2, -h / 2, w, h, 18), { base: bg, shade: 'rgba(0,0,0,.18)', light: [-.7, -.7], rim, rimW: 4, drop: 10, depth: 10 });
+  c.fillStyle = fg; c.textAlign = 'center'; c.textBaseline = 'middle';
+  lines.forEach((l, i) => c.fillText(l, 0, -h / 2 + 18 + 30 + i * 60 + 2));
+  c.restore();
+}
+// a speech bubble with three pulsing dots: someone is talking
+function dots(c, x, y, t, a) {
+  if (a <= 0) return;
+  c.save(); c.translate(x, y); c.scale(a, a);
+  fill(c, circle(0, 62, 9), '#cfe0ff'); fill(c, circle(-12, 84, 6), '#cfe0ff');
+  cel(c, box(-80, -42, 160, 84, 40), { base: '#cfe0ff', shade: 'rgba(0,0,0,.14)', light: [-.7, -.7], rim: '#ffffff', rimW: 4, drop: 8, depth: 8 });
+  for (let i = 0; i < 3; i++) fill(c, circle(-38 + i * 38, 0, 9 + 4 * Math.max(0, Math.sin(t * 8 - i * 1.1))), '#14213d');
+  c.restore();
+}
+const stepCues = (T, d) => { const out = []; for (let s = .3; s < d - .4; s += .6) out.push(['step', s, .06, 0]); return out; };
+
+// you, walking alone, with a thought bubble (p.text appears at word p.at)
+SHOT_LIBRARY.czAlone = {
+  draw(c, t, d, T) {
+    const p = T.p, sp = 95, k = camKeys(t, [[0, 780, 548, 1.04], [d, 780 + sp * d, 540, 1.12]]);
+    street(c, k, t, .1);
+    layer(c, k, 1, () => {
+      const ph = t * 5.2, x = 760 + sp * t;
+      sprite(c, 'blue', 'sideR', x, FL, { lift: 9 * Math.abs(Math.sin(ph)), rot: .02 * Math.sin(ph) });
+      if (p.text) card(c, x + 30, 190, p.text, 'dark', popIn(t, T.at(p.at)), true);
+    });
+  },
+  cues: stepCues
+};
+// generic caption-card shot: p.who characters in p.view, p.cards [[word, text, tone, x, y], ...]
+SHOT_LIBRARY.czCard = {
+  draw(c, t, d, T) {
+    const p = T.p, who = p.who || ['blue'], view = p.view || 'front';
+    const k = camKeys(t, [[0, 960, 560, 1.0], [d, 960, 548, 1.1]]);
+    street(c, k, t, p.dim || 0);
+    layer(c, k, 1, () => {
+      who.forEach((w, i) => {
+        const b = Math.sin(t * 2.1 + i * 1.7), x = 960 + (i - (who.length - 1) / 2) * 300;
+        sprite(c, w, view, x, FL, { sy: 1 + .005 * b, sx: 1 - .003 * b, rot: .006 * Math.sin(t * .9 + i * 2) });
+      });
+      (p.cards || []).forEach(([w, tx, tone, x, y]) => card(c, x, y, tx, tone, popIn(t, T.at(w))));
+    });
+  },
+  cues: () => []
+};
+// two people talking, taking turns (dots over the speaker)
+SHOT_LIBRARY.czTalk = {
+  draw(c, t, d) {
+    const k = camKeys(t, [[0, 960, 556, 1.04], [d, 960, 548, 1.16]]);
+    street(c, k, t);
+    layer(c, k, 1, () => {
+      const turn = Math.floor(t / 1.15) % 2, u = (t % 1.15) / 1.15, nod = Math.abs(Math.sin(u * Math.PI * 3)) * 5;
+      sprite(c, 'blue', 'sideR', 780, FL, { lift: turn === 0 ? nod : 0, sy: 1 + .004 * Math.sin(t * 2.1) });
+      sprite(c, 'purple', 'sideL', 1140, FL, { lift: turn === 1 ? nod : 0, sy: 1 + .004 * Math.sin(t * 2.1 + 1) });
+      dots(c, turn === 0 ? 800 : 1120, 190, t, easeOut(seg(u, 0, .12)) * (1 - easeIn(seg(u, .88, 1))));
+    });
+  },
+  cues: () => []
+};
+// the talk is over and they walk apart, each thinking something different
+SHOT_LIBRARY.czParted = {
+  draw(c, t, d, T) {
+    const p = T.p, k = camKeys(t, [[0, 960, 556, 1.0], [d, 960, 548, 1.1]]);
+    street(c, k, t);
+    layer(c, k, 1, () => {
+      const bx = 900 - 55 * t, px = 1020 + 55 * t, ph = t * 5.2;
+      sprite(c, 'blue', 'sideL', bx, FL, { lift: 9 * Math.abs(Math.sin(ph)), rot: -.02 * Math.sin(ph) });
+      sprite(c, 'purple', 'sideR', px, FL, { lift: 9 * Math.abs(Math.sin(ph + 1.2)), rot: .02 * Math.sin(ph + 1.2) });
+      card(c, bx, 190, 'THAT WAS|AWKWARD.', 'dark', popIn(t, T.at(p.blueAt)), true);
+      card(c, px, 190, 'THAT WAS|NICE.', 'warm', popIn(t, T.at(p.purpleAt)), true);
+    });
+  },
+  cues: stepCues
+};
+// two bars: what you guess they felt against what they felt, and the gap between. With
+// p.close the gap shrinks away between words p.startAt and p.doneAt. Illustration, not data.
+SHOT_LIBRARY.czGapBars = {
+  draw(c, t, d, T) {
+    const p = T.p, k = camKeys(t, [[0, 960, 540, 1.0], [d, 960, 540, 1.05]]);
+    street(c, k, t, .62);
+    layer(c, k, 1, () => {
+      const base = 800, x1 = 760, x2 = 1160, w = 230, hGuess = 190, hFelt = 330;
+      const close = p.close ? ease(seg(t, T.at(p.startAt), T.at(p.doneAt))) : 0;
+      const g1 = easeOut(seg(t, .25, 1)), g2 = easeOut(seg(t, .55, 1.3));
+      const h1 = (hGuess + (hFelt - hGuess) * close) * g1, h2 = hFelt * g2;
+      cel(c, box(x1 - w / 2, base - h1, w, h1, 14), { base: '#7aa8ff', shade: 'rgba(0,0,0,.2)', light: [-.7, -.7], rim: '#cfe0ff', rimW: 5, drop: 8, depth: 14 });
+      cel(c, box(x2 - w / 2, base - h2, w, h2, 14), { base: '#ffc04d', shade: 'rgba(0,0,0,.2)', light: [-.7, -.7], rim: '#fff1c4', rimW: 5, drop: 8, depth: 14 });
+      c.save(); c.font = '40px Anton'; c.textAlign = 'center'; c.fillStyle = '#ffffff';
+      c.fillText('WHAT YOU GUESS', x1, base + 56); c.fillText('WHAT THEY FELT', x2, base + 56);
+      if (p.label) { c.font = '56px Anton'; c.globalAlpha = easeOut(seg(t, .3, .7)); c.fillStyle = '#ffc04d'; c.fillText(p.label, 960, 150); }
+      c.restore();
+      const gapH = (hFelt - hGuess) * (1 - close) * g1 * g2, a = p.gapAt ? easeOut(seg(t, T.at(p.gapAt), T.at(p.gapAt) + .3)) : 0;
+      if (a > 0 && gapH > 6) {
+        const yT = base - h2, yB = yT + gapH, x = 960;
+        c.save(); c.globalAlpha = a; c.setLineDash([14, 12]);
+        line(c, [[x1 + w / 2 + 10, yT], [x2 - w / 2 - 10, yT]], '#fff1c4', 4, 1, false);
+        line(c, [[x1 + w / 2 + 10, yB], [x + 40, yB]], '#cfe0ff', 4, 1, false); c.setLineDash([]);
+        line(c, [[x, yT + 8], [x, yB - 8]], '#ffffff', 6, 1, false);
+        fill(c, poly([[x - 12, yT + 22], [x, yT + 2], [x + 12, yT + 22]]), '#ffffff'); fill(c, poly([[x - 12, yB - 22], [x, yB - 2], [x + 12, yB - 22]]), '#ffffff');
+        c.font = '44px Anton'; c.textAlign = 'center'; c.fillStyle = '#ffffff'; c.globalAlpha = a * clamp(gapH / 60);
+        c.fillText('THE GAP', x, yT - 20); c.restore();
+      }
+      c.save(); c.font = '28px Anton'; c.textAlign = 'center'; c.fillStyle = '#ffffff'; c.globalAlpha = .7;
+      c.fillText('ILLUSTRATION, NOT REAL DATA', 960, 915); c.restore();
+    });
+  },
+  cues: () => []
+};
 }

@@ -1,0 +1,81 @@
+{
+ "id": "doodletest",
+ "format": "wide",
+ "title": "Doodle cast test",
+ "youtube": {
+  "title": "Doodle cast test",
+  "description": "Test render of the doodle characters. Do not publish."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 3.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Heads. [0.4]"
+  },
+  {
+   "id": "b",
+   "text": "Faces."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "ddStand"
+  ],
+  [
+   "b",
+   null,
+   "ddWalk",
+   "dissolve"
+  ]
+ ]
+}
