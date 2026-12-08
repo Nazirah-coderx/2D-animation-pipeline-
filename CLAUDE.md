@@ -17,6 +17,19 @@ and the render runs on GitHub Actions (headless Chromium + ffmpeg), not on a loc
   the channel owner has watched it and said yes.
 - True stories: use only checked facts the owner lists. No invented details.
 
+### Cozy Trio sprite shots (2D, landscape only)
+
+The Cozy Trio (blue beanie, purple bun, gray hair) are flat sprites, not a rig. They are cut
+from the turnaround sheet by `cutout/tools/cut_cozy.py` into `cutout/art/cozy/` (21 PNGs named
+`<blue|purple|gray>_<front|back|sideR|sideL|threeQ|lookUp|headDown>.png`, plus `manifest.json`).
+`cutout/engine/shots-cozy.js` draws them: `sprite(c, who, view, x, y, opts)` and the shots
+`czStop`, `czTurn`, `czLookUp`, `czHeadDown`, `czWalk`. `story/cozytest.json` is a worked
+example. Movement is view-swapping, bobbing, hopping and a hop-and-rock walk; there are no
+moving limbs or expression changes. Shot positions assume the 1920x1080 floor line (930), so
+use `"format": "wide"`. Keep the three designs exactly as in `.claude/skills/blender-story-shorts/
+references/character_refs/`. Known flaws: sprites are about 400 px tall and drawn at 1.55x, so
+they are slightly soft; purple's hair edge has a few light flecks. Cleaner source art fixes both.
+
 ## B. Blender story shorts (3D), the `blender-story-shorts` skill
 
 Lives in `.claude/skills/blender-story-shorts/` (a project skill, loaded automatically by

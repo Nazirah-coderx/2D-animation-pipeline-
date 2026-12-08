@@ -1,0 +1,107 @@
+{
+ "id": "cozytest",
+ "format": "wide",
+ "title": "Cozy Trio sprite test",
+ "youtube": {
+  "title": "Cozy Trio sprite test",
+  "description": "Test render of the Cozy Trio sprite shots. Do not publish."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 3.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "stop",
+   "text": "Three friends wait at a bus stop. [0.4]"
+  },
+  {
+   "id": "turn",
+   "text": "Something moves behind them, and they all turn. [0.4]"
+  },
+  {
+   "id": "look",
+   "text": "Nothing there. So they look up. [0.3] Still nothing. They look down. [0.5]"
+  },
+  {
+   "id": "walk",
+   "text": "So they do what friends do. They walk home together."
+  }
+ ],
+ "shots": [
+  [
+   "stop",
+   null,
+   "czStop"
+  ],
+  [
+   "turn",
+   "moves",
+   "czTurn",
+   "dissolve"
+  ],
+  [
+   "look",
+   "up",
+   "czLookUp",
+   "dissolve"
+  ],
+  [
+   "look",
+   "down",
+   "czHeadDown",
+   "dissolve"
+  ],
+  [
+   "walk",
+   null,
+   "czWalk",
+   "dip"
+  ]
+ ]
+}

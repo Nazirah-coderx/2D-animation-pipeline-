@@ -43,11 +43,13 @@ canvas{width:min(100vw,56.25vh);aspect-ratio:9/16}
 <script src="./engine/shots-3d2.js"></script>
 <script src="./engine/shots-mind.js"></script>
 <script src="./engine/shots-blank.js"></script>
+<script src="./engine/shots-cozy.js"></script>
 <script src="./engine/film.js"></script>
 <script>
 (async () => {
   const id = new URLSearchParams(location.search).get('story') || 'flannan';
   const json = async url => { const r = await fetch(url); if (!r.ok) throw new Error('missing ' + url); return r.json(); };
+  if (window.COZY_READY) await window.COZY_READY; // sprite sheets for the Cozy Trio shots
   const story = await json(`./story/${id}.json`), timing = await json(`./audio/${id}/timing.json`);
   window.filmInfo = await Film.init(story, timing, document.getElementById('film'));
   window.frameJPEG = (t, quality = 0.93) => { Film.render(t); return document.getElementById('film').toDataURL('image/jpeg', quality); };
