@@ -95,7 +95,7 @@ function drawFace(c, P, ex, o) {
   };
   const bl = ex.blink || 0;
   // cheeks first (under everything)
-  if ((ex.blush || 0) > .02) for (const s of [-1, 1]) {
+  if ((ex.blush || 0) > .02 && !o.only) for (const s of [-1, 1]) {
     const u = s * .62, v = .34; if (!vis(u, v)) continue; const p = P(hp(u, v, 1.01)), nz = Math.max(.15, P(hn(u, v))[2] - P([0, 0, 0])[2]);
     c.save(); c.globalAlpha *= .55 * ex.blush; c.fillStyle = DSKIN.blush; c.fill(oval(p[0], p[1], 13 * nz + 3, 7.5)); c.restore();
   }
@@ -116,6 +116,7 @@ function drawFace(c, P, ex, o) {
       if (E.tear) { c.save(); c.globalAlpha *= .85; c.fillStyle = '#9fd3ff'; c.fill(oval(x - side * 3, y + ry + 7 + 3 * Math.sin(FILM_T * 5), 3, 6)); c.restore(); }
     }
   }
+  if (o.only === 'eyes') return;
   // mouth
   const m = ex.m || {}, mu = 0, mv = .52, mp = P(hp(mu, mv, 1.012)), mnz = Math.max(.15, P(hn(mu, mv))[2] - P([0, 0, 0])[2]);
   if (vis(mu, mv)) {
@@ -195,6 +196,7 @@ function drawHead(c, who, o = {}) {
   ddShape(c, outline, { ...skinO, inner: (c2) => { /* soft cheek/chin core shade */ } });
   if (!C.faceless) drawFace(c, P, ex, { seed, talk: o.talk || 0 });
   front.sort((a, b) => a.z - b.z).forEach(i => i.f());
+  if (!C.faceless && (C.style === 'beanie' || C.style === 'tousled')) drawFace(c, P, ex, { seed, only: 'eyes' });
   if (!C.faceless) drawBrows(c, P, ex);
 }
 
@@ -204,7 +206,7 @@ function beanieHair(c, P, C, seed, back, front, yaw) {
   // hair: curls around the cuff edge, sideburns, nape
   const spots = [];
   for (let i = 0; i < 17; i++) { const u = -1.55 + i * .194, fr = Math.abs(u) < 1.0; spots.push([u, vEdge(u) + (fr ? .035 : .1) + hash(seed + i) * (fr ? .03 : .08), fr ? 7.5 + hash(seed + i * 3) * 2.5 : 12 + hash(seed + i * 3) * 3.5]); }
-  for (const s of [-1, 1]) for (let j = 0; j < 4; j++) spots.push([s * (1.62 + j * .02), .0 + j * .16, 10.5 - j * .5]);
+  for (const s of [-1, 1]) for (let j = 0; j < 3; j++) spots.push([s * (1.66 + j * .02), -.08 + j * .13, 8.5 - j * .5]);
   for (let i = 0; i < 24; i++) { const u = Math.PI + (i - 12) * .26; spots.push([u, vEdge(u) + .13 + (i % 2) * .14, 13]); }
   for (let i = 0; i < 6; i++) { const u = Math.PI + (i - 2.5) * .3; spots.push([u, .42 + (i % 2) * .08, 11]); }
   spots.forEach(([u, v, r], i) => { const p = hp(u, v, 1.03), z = zOf(P, p); (z < -4 ? back : front).push({ z: z - 30, f: () => curl(c, P, p, r, C.hair, C.hairHi, seed + i * 5, 1) }); });
@@ -305,5 +307,5 @@ function tousledHair(c, P, C, seed, back, front, yaw) {
   // ragged fringe curls over the forehead
   for (let i = 0; i < 9; i++) { const u = -.95 + i * .24, v = vhs(u) + .02 + (i % 2) * .09, p = hp(u, v, 1.12); front.push({ z: zOf(P, p) + 30, f: () => curl(c, P, p, 15 - (i % 2) * 2, C.hair, C.hairHi, seed + 200 + i, .9) }); }
   // sideburn curls beside the ears
-  for (const s of [-1, 1]) for (let j = 0; j < 3; j++) { const p = hp(s * (1.45 + j * .02), .1 + j * .17, 1.07); front.push({ z: zOf(P, p) + 20, f: () => curl(c, P, p, 12 - j, C.hair, C.hairHi, seed + 300 + j * s, 1) }); }
+  for (const s of [-1, 1]) for (let j = 0; j < 2; j++) { const p = hp(s * (1.5 + j * .02), -.02 + j * .14, 1.07); front.push({ z: zOf(P, p) + 20, f: () => curl(c, P, p, 9 - j, C.hair, C.hairHi, seed + 300 + j * s, 1) }); }
 }

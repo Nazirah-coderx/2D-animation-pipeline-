@@ -31,6 +31,28 @@ function wsChart(c, o, x, t, T, d) {
   if (o.legend !== false) { c.font = '600 22px Poppins, Arial, sans-serif'; c.textAlign = 'left'; wrect(c, -w / 2 + 40, h / 2 - 40, 22, 22, { ...MAT('#6aa0ff'), r: 5, lw: 2 }); c.fillStyle = '#4a4258'; c.fillText('What you guess', -w / 2 + 70, h / 2 - 22); wrect(c, 40, h / 2 - 40, 22, 22, { ...MAT('#f4c542'), r: 5, lw: 2 }); c.fillText('What they felt', 70, h / 2 - 22); }
   c.restore();
 }
+
+// A label card that never covers a face and never leaves the frame. It keeps a constant on-screen size
+// (so it reads at any zoom), tries above the head, then beside it, then the frame corners, inside the
+// safe area (clear of the caption strip), and picks the first spot that misses every face in the shot.
+function wsCard(c, cam, cd, pop, cast, place, target, t) {
+  const z = cam.z, lines = cd.text.split('|'), sz = (cd.size || 1);
+  c.save(); c.font = '48px Anton'; const tw = Math.max(...lines.map(l => c.measureText(l).width)); c.restore();
+  let cw = Math.max(280, tw + 70), ch = lines.length * 60 + 36;
+  const maxW = (W * .84) / z, sc = Math.min(sz / z, maxW / cw), w = cw * sc, h = ch * sc;           // world size of the card
+  const L = cam.x - W / 2 / z + 40 / z, R = cam.x + W / 2 / z - 40 / z, Tp = cam.y - H / 2 / z + 40 / z, Bt = cam.y - H / 2 / z + (WIDE ? 920 : 1470) / z;
+  const heads = cast.map((m, i) => { const k = CK * (m.k || 1), y = (m.sit ? SITY() : FLR) + (m.dy || 0) * CK, hx = place(m, t), hy = y - (m.sit ? 290 : 440) * k - (m.hp || 0) * 30 * k; return { x: hx, y: hy, rx: 78 * k, ry: 96 * k, top: hy - 96 * k }; });
+  let idx = cd.who !== undefined ? cd.who : (typeof cd.x === 'string' && cd.x[0] === '@' ? +cd.x.slice(1) : -1);
+  if (idx < 0 && heads.length) { const tx = target(cd.x === undefined ? 'cast' : cd.x, t); idx = 0; heads.forEach((h2, i) => { if (Math.abs(h2.x - tx) < Math.abs(heads[idx].x - tx)) idx = i; }); }
+  const hd = heads[idx] || { x: cam.x, y: cam.y, rx: 0, ry: 0, top: cam.y };
+  const gap = 70 / z, hit = (x, y) => heads.some(h2 => Math.abs(x - h2.x) < w / 2 + h2.rx + 8 / z && Math.abs(y - h2.y) < h / 2 + h2.ry + 8 / z);
+  const clampX = x => Math.min(R - w / 2, Math.max(L + w / 2, x)), clampY = y => Math.min(Bt - h / 2, Math.max(Tp + h / 2, y));
+  const cand = [[hd.x, hd.top - gap - h / 2 - 24 / z, true], [hd.x + hd.rx + w / 2 + gap, hd.y - hd.ry * .3, false], [hd.x - hd.rx - w / 2 - gap, hd.y - hd.ry * .3, false], [R - w / 2, Tp + h / 2, false], [L + w / 2, Tp + h / 2, false], [R - w / 2, Bt - h / 2, false], [L + w / 2, Bt - h / 2, false]];
+  let pick2 = null;
+  for (const [x, y, tail] of cand) { const cx = clampX(x), cy = clampY(y); if (!hit(cx, cy)) { pick2 = [cx, cy, tail && Math.abs(cx - x) < 1 && Math.abs(cy - y) < 1]; break; } }
+  if (!pick2) { const [x, y] = cand[3]; pick2 = [clampX(x), clampY(y), false]; }
+  c.save(); c.translate(pick2[0], pick2[1]); c.scale(sc, sc); ZY.card(c, 0, 0, cd.text, cd.tone || 'dark', pop, pick2[2]); c.restore();
+}
 // ---- the general shot ---------------------------------------------------------------------------------------
 SHOT_LIBRARY.wsAct = {
   draw(c, t, d, T) {
@@ -72,7 +94,7 @@ SHOT_LIBRARY.wsAct = {
     if (S.mid) S.mid(c, cam, t);
     if (p.chart) layer(c, cam, 1, () => wsChart(c, p.chart, target(p.chart.x === undefined ? 'board' : p.chart.x, t), t, T, d));
     S.front(c, cam, t);
-    if (p.card) { const cd = p.card, bub = ZY.popIn(t, tSpec(cd.at, T, d)), cx = target(cd.x === undefined ? 'cast' : cd.x, t); if (bub > .01) layer(c, cam, 1, () => ZY.card(c, cx, FLR - (cd.up || 560), cd.text, cd.tone || 'dark', bub, !!cd.tail)); }
+    if (p.card) { const cd = p.card, pop = ZY.popIn(t, tSpec(cd.at, T, d)); if (pop > .01) layer(c, cam, 1, () => wsCard(c, cam, cd, pop, cast, place, target, t)); }
   },
   cues: () => []
 };

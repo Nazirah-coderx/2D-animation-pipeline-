@@ -90,12 +90,12 @@ function streetScene(tod) {
     // the red beacon on the tallest tower, live
     layer(c, cam, .18, () => { const bx = 3400 * .18 + 120; glow(c, bx, ly(.18, FLR - 1060), 70, '255,60,50', .5 * (.5 + .5 * Math.sin(t * 2.2))); });
     layer(c, cam, .34, () => wplate(k + 'c', stBox(.34, ly(.34, FLR - 1700), ly(.34, FLR - 200)), .5, g => atScale(g, 2.1, () => skylineLayer(g, .34, 53, 380, 820, 190, 330, ly(.34, FLR - 200) / 2.1, '#5f6f98', true, P)), hz(.38))(c));
-    layer(c, cam, .58, () => wplate(k + 'd', stBox(.58, ly(.58, FLR - 1900), ly(.58, FLR - 90)), .6, g => atScale(g, 2.1, () => {
-      spans(71, (ST.camMin * .58 - W) / 2.1, (ST.camMax * .58 + W * 1.8) / 2.1, 240, 380, 10).forEach(b => apartment(g, b.x, ly(.58, FLR - 90) / 2.1, b.w, rnd(520, 980, b.i), pick(BCOLS, b.i), P, b.i, { fire: hash(b.i + 2) > .55 }));
+    layer(c, cam, .58, () => wplate(k + 'd', stBox(.58, ly(.58, FLR - 1900), ly(.58, FLR - 90)), .6, g => atScale(g, 3.1, () => {
+      spans(71, (ST.camMin * .58 - W) / 3.1, (ST.camMax * .58 + W * 1.8) / 3.1, 240, 380, 10).forEach(b => apartment(g, b.x, ly(.58, FLR - 90) / 3.1, b.w, rnd(380, 600, b.i), pick(BCOLS, b.i), P, b.i, { fire: hash(b.i + 2) > .55 }));
     }), hz(.2))(c));
-    layer(c, cam, .82, () => wplate(k + 'e', stBox(.82, ly(.82, FLR - 1100), ly(.82, FLR - 36)), .8, g => atScale(g, 2.25, () => {
-      const base = ly(.82, FLR - 40) / 2.25; let x = (ST.camMin * .82 - W) / 2.25, i = 0;
-      while (x < (ST.camMax * .82 + W * 1.8) / 2.25) {
+    layer(c, cam, .82, () => wplate(k + 'e', stBox(.82, ly(.82, FLR - 1300), ly(.82, FLR - 36)), .8, g => atScale(g, 3.4, () => {
+      const base = ly(.82, FLR - 40) / 3.4; let x = (ST.camMin * .82 - W) / 3.4, i = 0;
+      while (x < (ST.camMax * .82 + W * 1.8) / 3.4) {
         const r = hash(i * 9.1);
         if (r < .68) { const w = rnd(300, 430, i * 4), s = SHOPS[Math.floor(hash(i * 5.3) * SHOPS.length) % SHOPS.length]; shopfront(g, x, base, w, s, P, i * 13); x += w + 6; }
         else if (r < .84) { const w = rnd(220, 300, i * 6); apartment(g, x, base, w, 330, pick(BCOLS, i), P, i * 9); wdoor(g, x + w / 2 - 34, base - 150, 68, 150, '#5a3f2e'); x += w + 6; }
