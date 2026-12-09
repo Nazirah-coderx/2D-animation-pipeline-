@@ -3,7 +3,7 @@
 // extras n1..n6), what they do, and where the camera goes (including close-ups and word-timed reveals).
 'use strict';
 {
-const WTC = 1.1, WV = k => 130 * k / (.55 * WTC);        // walk cycle seconds and the ground speed that matches the stride
+const WTC = .82, WV = k => 130 * k / (.55 * WTC);        // walk cycle seconds and the ground speed that matches the stride
 const WSCENES = {}, WROOMKINDS = ['living', 'kitchen', 'bedroom', 'lab', 'dorm'];
 const sc = (name, tod) => {
   const k = name + tod; if (WSCENES[k]) return WSCENES[k];

@@ -111,12 +111,12 @@ function drawChar(c, who, o = {}) {
   for (const L of legs) {
     items.push({ z: -.5 + (PL(L.ank)[2] + PL(L.hip)[2]) / 2 * .01, f: () => {
       const a = PL(L.hip), b = PL(L.knee), d0 = PL(L.ank), d = [b[0] + (d0[0] - b[0]) * .86, b[1] + (d0[1] - b[1]) * .86], poly = ribbon([a, b, d], [60, 56, 48]);
-      ddShape(c, poly, { base: TROUSER.base, shade: TROUSER.shade, depth: 12, rim: TROUSER.hi, rimW: 4, rimA: .35, lw: 3.2, seed: seed + L.s * 9, amp: .7, hatch: { color: '#000', gap: 8, alpha: .2, angle: -.8 } });
+      ddShape(c, poly, { base: C.pants || TROUSER.base, shade: C.pants ? mixHex(C.pants, '#000000', .4) : TROUSER.shade, depth: 12, rim: C.pants ? mixHex(C.pants, '#ffffff', .25) : TROUSER.hi, rimW: 4, rimA: .35, lw: 3.2, seed: seed + L.s * 9, amp: .7, hatch: { color: '#000', gap: 8, alpha: .2, angle: -.8 } });
       ddInk(c, [[b[0] - 10, b[1] - 4], [b[0] + 2, b[1] + 3], [b[0] + 12, b[1] - 3]], 1.8, '#000000', .5, seed + 4);       // knee crease
       ddInk(c, [[d[0] - 16, d[1] - 16], [d[0], d[1] - 12], [d[0] + 16, d[1] - 16]], 2, '#000000', .45, seed + 5);        // hem bunching at the ankle
       // shoe
       const sp3 = shoePts(L.ank, L.ft.yaw, L.ft.pitch), sil = ddHull(sp3.map(PL));
-      ddShape(c, sil, { base: SHOE.base, shade: SHOE.shade, depth: 7, lw: 3, seed: seed + 15 + L.s, amp: .5 });
+      ddShape(c, sil, { base: C.shoe || SHOE.base, shade: C.shoe ? mixHex(C.shoe, '#000000', .35) : SHOE.shade, depth: 7, lw: 3, seed: seed + 15 + L.s, amp: .5 });
       const sole = []; for (const z of [-22, 0, 30, 52, 57]) sole.push(PL(v3.add(L.ank, rot3([0, 11, z], L.ft))));
       ddInk(c, sole, 2.6, '#9b9399', .9, seed + 8);
       const lace = (z, w) => ddInk(c, [PL(v3.add(L.ank, rot3([-w, -14, z], L.ft))), PL(v3.add(L.ank, rot3([w, -14, z], L.ft)))], 2, '#8f8890', .8, seed + z);
@@ -134,15 +134,23 @@ function drawChar(c, who, o = {}) {
   items.push({ z: 1, f: () => {
     // hood bunched behind the neck (drawn before the torso when seen from the front)
     const hoodC = [0, T0 - 6, -22], hz = PU(hoodC)[2];
-    if (hz < 0) hoodBack(c, PU, C, hoodC, seed);
+    const OUT = C.outfit || 'hoodie';
+    if (hz < 0 && OUT === 'hoodie') hoodBack(c, PU, C, hoodC, seed);
     const sil = ddHull(tpts.map(PU));
     ddShape(c, sil, { base: C.hoodie, shade: C.hoodieShade, depth: 22, rim: C.hoodieHi, rimW: 7, rimA: .4, lw: 3.4, seed: seed + 30, amp: .9, hatch: { color: C.hoodieShade, gap: 9, alpha: .3, angle: -.8, ox: 0, oy: -300 } });
     // ribbed hem band
     const hy = BODY.hip[1] - 10 + 8 - hipDrop * .8 + dy;
     const hem1 = [], hem2 = []; for (let i = 0; i <= 18; i++) { const a = -Math.PI + i / 18 * TAU, nz = Math.cos(a); if (Math.cos(a - Math.atan2(PU([1, 0, 0])[2] * 0 + PU([0, 0, 1])[0], PU([0, 0, 1])[2]) * 0) < -2) continue; const x = Math.sin(a) * 58, z = Math.cos(a) * 34; if (PU([x, 0, z])[2] - PU([0, 0, 0])[2] > -2) { hem1.push(PU([x, hy + 22, z])); hem2.push(PU([x, hy, z])); } }
-    if (hem1.length > 2) { ddInk(c, hem1, 3, DD.ink, .9, seed + 31); ddInk(c, hem2, 2.2, C.hoodieShade, .9, seed + 32); for (let i = 0; i < hem1.length; i += 1) ddInk(c, [hem1[i], hem2[i]], 1.4, C.hoodieShade, .6, seed + i); }
+    if (hem1.length > 2 && (OUT === 'hoodie' || OUT === 'jacket')) { ddInk(c, hem1, 3, DD.ink, .9, seed + 31); ddInk(c, hem2, 2.2, C.hoodieShade, .9, seed + 32); for (let i = 0; i < hem1.length; i += 1) ddInk(c, [hem1[i], hem2[i]], 1.4, C.hoodieShade, .6, seed + i); }
     if (facing > .12) {
       const f = z => 1; const front = (x, y, z) => PU([x, y, torsoZ(y) + z]);
+      const py0 = hy - 62;
+      if (OUT !== 'hoodie') {
+        const F = front, ip = [F(0, T0 - 4, 3), F(0, hy + 4, 3)];
+        if (OUT === 'shirt') { ddInk(c, ip, 2.8, DD.ink, .9, seed + 60); for (let i = 0; i < 5; i++) { const q = F(0, T0 + 14 + i * 38, 4); fill(c, circle(q[0], q[1], 3.6), '#f4efe6', 1); } const pk2 = [F(18, py0 - 40, 2), F(52, py0 - 40, 2), F(52, py0 - 4, 2), F(35, py0 + 8, 2), F(18, py0 - 4, 2)]; ddShape(c, pk2, { base: C.hoodie, shade: C.hoodieShade, depth: 3, lw: 2.2, seed: seed + 62, amp: .4 }); }
+        else { ddInk(c, ip, 3.4, DD.ink, .95, seed + 60); ddInk(c, [F(2, T0 - 2, 4), F(2, hy, 4)], 1.4, C.trim || '#d8d2c8', .9, seed + 61); for (const sd of [-1, 1]) ddInk(c, [F(sd * 40, py0 - 20, 2), F(sd * 24, py0 + 44, 2)], 2.6, DD.ink, .85, seed + 63 + sd); if (C.stripe) for (const yy of [T0 + 8, T0 + 22]) ddInk(c, [F(-52, yy, 2), F(52, yy, 2)], 5, C.stripe, .95, seed + yy); }
+      }
+      if (OUT !== 'hoodie') { /* no kangaroo pocket */ } else {
       // kangaroo pocket
       const py = hy - 62, pk = [[-40, py + 10], [-34, py - 38], [34, py - 38], [40, py + 10], [30, py + 52], [-30, py + 52]].map(([x, y]) => front(x, y, 1));
       ddShape(c, pk.map((q, i) => i === 0 || i === 3 ? [q[0], q[1], 1] : q), { base: C.hoodie, shade: C.hoodieShade, depth: 7, lw: 2.8, seed: seed + 33, amp: .6, hatch: { color: C.hoodieShade, gap: 9, alpha: .25, angle: -.8, oy: -100 }, alpha: .95 });
@@ -152,14 +160,16 @@ function drawChar(c, who, o = {}) {
         const a = front(s * 14, T0 - 8, 3), b = front(s * 17, T0 + 40, 4), d = front(s * 15, T0 + 72 + s * 2, 4);
         ddInk(c, [a, b, d], 3.2, '#e9e3e6', 1, seed + s); ddInk(c, [a, b, d], 1.2, '#9d97a0', .8, seed + s + 4); ddInk(c, [[d[0], d[1] - 1], [d[0] + s * .6, d[1] + 11]], 5, '#2b2728', 1, seed + 3);
       }
+      }
     }
     // collar: the dark inside of the neckline
     const col = ring3(T0 - 10, 30, 19, 14).map(PU), cs = ddHull(col);
-    ddShape(c, cs, { base: mixHex(C.hoodieShade, '#000000', .35), lw: 2.6, seed: seed + 36, amp: .4 });
+    ddShape(c, cs, { base: C.under || mixHex(C.hoodieShade, '#000000', .35), lw: 2.6, seed: seed + 36, amp: .4 });
+    if (OUT !== 'hoodie' && facing > .12) { const Fq = (x, y, z) => PU([x, y, torsoZ(y) + z]), cc = C.collar || mixHex(C.hoodie, '#ffffff', .3); for (const sd of [-1, 1]) ddShape(c, [Fq(sd * 4, T0 - 12, 4), Fq(sd * 34, T0 - 16, 3), Fq(sd * 40, T0 + 18, 3), Fq(sd * 8, T0 + 34, 4)], { base: cc, shade: mixHex(cc, '#000000', .3), depth: 4, lw: 2.4, seed: seed + 70 + sd, amp: .3 }); }
     // neck
     const nk = ddHull([...ring3(T0 - 16, 15, 13, 10), ...ring3(T0 - 34, 14, 12, 10)].map(PU));
     ddShape(c, nk, { base: (C.skin || DSKIN).base, shade: (C.skin || DSKIN).shade, depth: 6, lw: 2.8, seed: seed + 37, amp: .4 });
-    if (hz >= 0) hoodBack(c, PU, C, hoodC, seed);
+    if (hz >= 0 && OUT === 'hoodie') hoodBack(c, PU, C, hoodC, seed);
   } });
   function torsoZ(y) { return y > -296 ? 35 : y > -346 ? 36 : 38; }
   // --- arms

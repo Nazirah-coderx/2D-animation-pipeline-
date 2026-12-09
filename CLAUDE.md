@@ -46,13 +46,14 @@ projection), `doodle-head.js` (head, hair, beanie, bun, 15 expressions in `EXPR`
 Files in `cutout/engine/`: `scene-kit.js` (layout `FLR/CK`, `aim`, `follow`, `wplate` cached plates, time-of-day `TOD`, props, `carSide`, `npc`),
 `scene-street.js` (`streetScene`), `scene-rooms.js` (`roomScene`: living, kitchen, bedroom, lab, dorm), `scene-road.js`
 (`roadScene` highway, `carScene` car-interior cutaway with scenery rushing past), `shots-world.js` (the shot `wsAct`).
+Walk cycle is 0.82 s (`WTC` in shots-world.js); ground speed follows it so feet do not slide.
 Worlds are stacks of depth layers (sky .03 ... wall .88, back props .96, floor 1, foreground 1.3), painted once into plates, with
 live traffic, window light shafts, lamp glows (night = multiply + glows). Portrait and landscape use the same code (`WL`).
 
 `wsAct` params: `scene` (street, living, kitchen, bedroom, lab, dorm, road, car), `tod` (day, golden, dusk, night, indoorWarm),
 `cast` list, `cam` keys `[time|word|'end', target, up, zoom, roll]`, optional `track` (camera follows walkers, `lead`, `lag`),
 `card {text, at, up, tone, x}`, `chart {...}`, `car {x0, v, riders}` (exterior driving).
-- Cast item: `who` blue|purple|gray or faceless extras `n1..n6`; place with `x` or `at` landmark (+`dx`); `sit`, `walk`, `dir`, `yaw`,
+- Cast item: `who` blue|purple|gray or faceless extras `n1..n6` (jackets and button shirts, never the trio's hoodies; outfits via `outfit`, `pants`, `shoe` in `NPCS`); place with `x` or `at` landmark (+`dx`); `sit`, `walk`, `dir`, `yaw`,
   `pose`, `ex` (`'smile'` or `['base',[wordOrSec,'expr']...]`), `talk`, `hp/hy/hr`, `k` (scale), `z` (draw order). Any mix is fine:
   one, two or all three of the trio, with or without extras. Use close-ups (zoom 1.5-2.3) often.
 - Camera targets: a number, `'cast'`, `'@i'` (cast member i), a scene landmark (sofa, table, bed, board, bench, window, door, car, driver...).

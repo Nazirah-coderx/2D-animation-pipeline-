@@ -20,12 +20,12 @@ const DCAST = {
 
 // faceless extras: the same rig as the trio but with no face, so they read as 'other people'
 const NPCS = {
-  n1: { hoodie: '#c9742f', hoodieShade: '#8f4a1a', hoodieHi: '#e8a060', hair: '#1c1311', hairHi: '#3d2e28', style: 'tousled', skin: { base: '#e3b08c', shade: '#c28a66' } },
-  n2: { hoodie: '#2f8a76', hoodieShade: '#1c5a4c', hoodieHi: '#5cc0aa', hair: '#6b3a22', hairHi: '#9a5a38', band: '#e8d8c0', style: 'bun', skin: { base: '#f4d4b8', shade: '#d9a888' } },
-  n3: { hoodie: '#c64a5a', hoodieShade: '#8a2a38', hoodieHi: '#ee8090', hair: '#161010', hairHi: '#3a2a28', cap: '#e8c04a', capHi: '#fff0a0', style: 'beanie', skin: { base: '#9a6a4a', shade: '#74482e' } },
-  n4: { hoodie: '#4a5668', hoodieShade: '#2a3342', hoodieHi: '#7c8aa2', hair: '#c9b48a', hairHi: '#eadcb8', style: 'tousled', skin: { base: '#fbe3cf', shade: '#e8bf9f' } },
-  n5: { hoodie: '#d8b44a', hoodieShade: '#9a7a22', hoodieHi: '#f4dc88', hair: '#2a1a14', hairHi: '#5a3a2a', band: '#c64a5a', style: 'bun', skin: { base: '#8a5a3c', shade: '#663c24' } },
-  n6: { hoodie: '#e8e2d4', hoodieShade: '#aaa296', hoodieHi: '#ffffff', hair: '#7a7a82', hairHi: '#b4b4bc', style: 'tousled', skin: { base: '#e8c4a4', shade: '#c9a080' } }
+  n1: { outfit: 'jacket', hoodie: '#8a7a4a', hoodieShade: '#5a4c2a', hoodieHi: '#b8a874', under: '#f2ede4', collar: '#6a5c36', trim: '#e8d8a8', pants: '#3a4a6a', shoe: '#7a5a3a', hair: '#1c1311', hairHi: '#3d2e28', style: 'tousled', skin: { base: '#e3b08c', shade: '#c28a66' } },
+  n2: { outfit: 'shirt', hoodie: '#d8e2ea', hoodieShade: '#9aaab8', hoodieHi: '#ffffff', under: '#f2ede4', collar: '#ffffff', pants: '#5a4a3a', shoe: '#2a2428', hair: '#6b3a22', hairHi: '#9a5a38', band: '#e8d8c0', style: 'bun', skin: { base: '#f4d4b8', shade: '#d9a888' } },
+  n3: { outfit: 'jacket', hoodie: '#c64a5a', hoodieShade: '#8a2a38', hoodieHi: '#ee8090', under: '#f4f0e6', collar: '#f4f0e6', stripe: '#f4f0e6', trim: '#f4f0e6', pants: '#2a2a34', shoe: '#e8e2d4', hair: '#161010', hairHi: '#3a2a28', cap: '#e8c04a', capHi: '#fff0a0', style: 'beanie', skin: { base: '#9a6a4a', shade: '#74482e' } },
+  n4: { outfit: 'jacket', hoodie: '#4a5668', hoodieShade: '#2a3342', hoodieHi: '#7c8aa2', under: '#d8504a', collar: '#2a3342', trim: '#aab4c4', pants: '#7a6a52', shoe: '#2a2428', hair: '#c9b48a', hairHi: '#eadcb8', style: 'tousled', skin: { base: '#fbe3cf', shade: '#e8bf9f' } },
+  n5: { outfit: 'shirt', hoodie: '#d8b44a', hoodieShade: '#9a7a22', hoodieHi: '#f4dc88', under: '#f4f0e6', collar: '#e8c85a', pants: '#2f3f5a', shoe: '#8a3a2a', hair: '#2a1a14', hairHi: '#5a3a2a', band: '#c64a5a', style: 'bun', skin: { base: '#8a5a3c', shade: '#663c24' } },
+  n6: { outfit: 'jacket', hoodie: '#3f6a5a', hoodieShade: '#244238', hoodieHi: '#6aa890', under: '#f2ede4', collar: '#2f5244', trim: '#c8e0d4', pants: '#8a8a94', shoe: '#f4f0e6', hair: '#7a7a82', hairHi: '#b4b4bc', style: 'tousled', skin: { base: '#e8c4a4', shade: '#c9a080' } }
 };
 for (const k in NPCS) DCAST[k] = { ...NPCS[k], faceless: true };
 const TROUSER = { base: '#2b2728', shade: '#171414', hi: '#4a4445' }, SHOE = { base: '#fbf8f8', shade: '#cfc8cc', sole: '#e9e3e6' };
