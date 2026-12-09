@@ -69,12 +69,12 @@
   [
    "a",
    null,
-   "ddStand"
+   "ddStroll"
   ],
   [
    "b",
    null,
-   "ddWalk",
+   "ddTalk",
    "dissolve"
   ]
  ]

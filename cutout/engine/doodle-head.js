@@ -192,7 +192,7 @@ function beanieHair(c, P, C, seed, back, front, yaw) {
   const vEdge = u => -.5 + .5 * (1 - Math.cos(u)) / 2;
   // hair: curls around the cuff edge, sideburns, nape
   const spots = [];
-  for (let i = 0; i < 17; i++) { const u = -1.55 + i * .194; spots.push([u, vEdge(u) + .1 + hash(seed + i) * .08, 12 + hash(seed + i * 3) * 3.5]); }
+  for (let i = 0; i < 17; i++) { const u = -1.55 + i * .194, fr = Math.abs(u) < 1.0; spots.push([u, vEdge(u) + (fr ? .035 : .1) + hash(seed + i) * (fr ? .03 : .08), fr ? 7.5 + hash(seed + i * 3) * 2.5 : 12 + hash(seed + i * 3) * 3.5]); }
   for (const s of [-1, 1]) for (let j = 0; j < 4; j++) spots.push([s * (1.62 + j * .02), .0 + j * .16, 10.5 - j * .5]);
   for (let i = 0; i < 24; i++) { const u = Math.PI + (i - 12) * .26; spots.push([u, vEdge(u) + .13 + (i % 2) * .14, 13]); }
   for (let i = 0; i < 6; i++) { const u = Math.PI + (i - 2.5) * .3; spots.push([u, .42 + (i % 2) * .08, 11]); }

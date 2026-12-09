@@ -1,0 +1,515 @@
+{
+ "id": "likinggap-doodle",
+ "format": "wide",
+ "title": "Why You Replay Conversations",
+ "youtube": {
+  "title": "Why You Replay a Conversation and Decide They Hated It",
+  "description": "You walk away from a conversation that went fine, replay one sentence, and decide the other person hated it. A well-known set of studies suggests that replay is a harsh witness. Here is what was found, what is the authors' explanation, and what is still unknown.\n\nMain source:\nBoothby, E. J., Cooney, G., Sandstrom, G. M., & Clark, M. S. (2018). The liking gap in conversations: Do people like us more than we think? Psychological Science, 29(11), 1742-1756. https://doi.org/10.1177/0956797618783714\n\nWhat the studies found: after conversations, people underestimated how much their partners liked them (strangers in lab studies, first-year students in dorm suites, and people at a workshop on talking to strangers). The gap was larger for shyer people. In one study, people's thoughts about how they came across were more negative than their thoughts about their partner. In the dorm study the gap was found at the first four surveys over the school year and was not significant at the last one.\n\nWhat is explanation, not proof: that self-critical thinking and different standards for ourselves cause the gap. The authors offer these as possibilities.\n\nLimits: the studies were run in the United States and Britain, sample sizes were modest, and the workshop study measured how interesting partners found each other, not liking."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 3.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "You talk with someone new for five minutes. [0.3] It goes fine. [0.3] But on the walk home, you replay one sentence, and decide they hated it. [0.4] Why does a good conversation feel like a mistake afterwards?"
+  },
+  {
+   "id": "study",
+   "text": "In twenty eighteen, researchers asked strangers to talk. [0.3] Afterwards, each person rated how much they liked the other, and how much they thought the other liked them. [0.4] The result was a gap. People guessed they were liked less than they really were. [0.3] The researchers called it the liking gap."
+  },
+  {
+   "id": "where",
+   "text": "It showed up with strangers in a lab. [0.2] With students sharing a dorm. [0.2] And at a workshop on talking to strangers, people made the same kind of mistake about how interesting they seemed. [0.4] Shy people had a bigger gap."
+  },
+  {
+   "id": "clue",
+   "text": "Here is one clue. [0.3] When people listed their thoughts after talking, the thoughts about how they came across were more negative than the thoughts about the other person. [0.4] The researchers suggest we are busy listening to our own harsh voice. [0.3] That is their explanation, not a proven law."
+  },
+  {
+   "id": "fade",
+   "text": "And it fades. [0.3] Among students in dorm suites, the gap lasted for months. [0.3] By the last survey, it was gone. [0.4] Time seems to close it, though the study cannot prove why."
+  },
+  {
+   "id": "limit",
+   "text": "One limit. [0.3] These studies were run in the United States and Britain, so we cannot say it holds everywhere."
+  },
+  {
+   "id": "lesson",
+   "text": "Still, the lesson is useful. [0.3] When the replay says they hated it, remember that you are one witness, and a harsh one. [0.3] In these studies, the other person's answer was kinder."
+  },
+  {
+   "id": "end",
+   "text": "So that conversation on the walk home? [0.3] Probably better than it feels."
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "ddTalk"
+  ],
+  [
+   "hook",
+   "walk",
+   "ddAlone",
+   {
+    "text": "WAS THAT|AWKWARD?",
+    "at": "replay"
+   },
+   "dissolve"
+  ],
+  [
+   "hook",
+   "decide",
+   "ddCard",
+   {
+    "who": [
+     "blue"
+    ],
+    "view": "headDown",
+    "cards": [
+     [
+      "decide",
+      "THEY HATED|IT.",
+      "dark",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "hook",
+   "Why",
+   "ddCard",
+   {
+    "who": [
+     "blue"
+    ],
+    "view": "lookUp",
+    "cards": [
+     [
+      "Why",
+      "WHY?",
+      "cool",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "study",
+   null,
+   "ddTalk",
+   "dip"
+  ],
+  [
+   "study",
+   "Afterwards",
+   "ddParted",
+   {
+    "blueAt": "rated",
+    "purpleAt": "thought"
+   },
+   "dissolve"
+  ],
+  [
+   "study",
+   "result",
+   "czGapBars",
+   {
+    "gapAt": "gap",
+    "label": "AFTER A CONVERSATION"
+   },
+   "dissolve"
+  ],
+  [
+   "study",
+   "called",
+   "ddCard",
+   {
+    "who": [
+     "blue",
+     "purple"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "called",
+      "THE LIKING|GAP",
+      "warm",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "where",
+   null,
+   "ddCard",
+   {
+    "who": [
+     "blue",
+     "purple"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "lab",
+      "STRANGERS|IN A LAB",
+      "cool",
+      960,
+      190
+     ]
+    ]
+   },
+   "dip"
+  ],
+  [
+   "where",
+   "dorm",
+   "ddCard",
+   {
+    "who": [
+     "blue",
+     "purple",
+     "gray"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "dorm",
+      "STUDENTS IN|DORM SUITES",
+      "cool",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "where",
+   "workshop",
+   "ddCard",
+   {
+    "who": [
+     "purple",
+     "gray"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "workshop",
+      "A TALKING|WORKSHOP",
+      "cool",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "where",
+   "Shy",
+   "ddCard",
+   {
+    "who": [
+     "gray"
+    ],
+    "view": "headDown",
+    "cards": [
+     [
+      "Shy",
+      "SHY PEOPLE:|BIGGER GAP",
+      "dark",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "clue",
+   null,
+   "ddCard",
+   {
+    "who": [
+     "blue"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "listed",
+      "THEIR THOUGHTS|AFTER TALKING",
+      "cool",
+      960,
+      190
+     ]
+    ]
+   },
+   "dip"
+  ],
+  [
+   "clue",
+   "came",
+   "ddCard",
+   {
+    "who": [
+     "blue"
+    ],
+    "view": "headDown",
+    "cards": [
+     [
+      "came",
+      "HOW I|CAME ACROSS",
+      "dark",
+      720,
+      190
+     ],
+     [
+      "other",
+      "HOW THEY|SEEMED",
+      "cool",
+      1200,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "clue",
+   "suggest",
+   "ddCard",
+   {
+    "who": [
+     "blue"
+    ],
+    "view": "headDown",
+    "cards": [
+     [
+      "harsh",
+      "OUR OWN|HARSH VOICE",
+      "dark",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "clue",
+   "explanation",
+   "ddCard",
+   {
+    "who": [
+     "blue",
+     "purple",
+     "gray"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "explanation",
+      "AN EXPLANATION,|NOT A PROVEN LAW",
+      "warm",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "fade",
+   null,
+   "czGapBars",
+   {
+    "gapAt": "gap",
+    "close": true,
+    "startAt": "lasted",
+    "doneAt": "gone",
+    "label": "DORM SUITES, MONTH BY MONTH"
+   },
+   "dip"
+  ],
+  [
+   "limit",
+   null,
+   "ddCard",
+   {
+    "who": [
+     "blue",
+     "purple",
+     "gray"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "United",
+      "UNITED STATES|AND BRITAIN",
+      "cool",
+      960,
+      190
+     ]
+    ]
+   },
+   "dip"
+  ],
+  [
+   "limit",
+   "cannot",
+   "ddCard",
+   {
+    "who": [
+     "blue",
+     "purple",
+     "gray"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "cannot",
+      "WE CANNOT SAY|IT HOLDS EVERYWHERE",
+      "warm",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "lesson",
+   null,
+   "ddStand2",
+   "dip"
+  ],
+  [
+   "lesson",
+   "replay",
+   "ddCard",
+   {
+    "who": [
+     "blue"
+    ],
+    "view": "headDown",
+    "cards": [
+     [
+      "replay",
+      "THE REPLAY SAYS|THEY HATED IT",
+      "dark",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "lesson",
+   "witness",
+   "ddCard",
+   {
+    "who": [
+     "blue"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "witness",
+      "ONE WITNESS.|A HARSH ONE.",
+      "warm",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "lesson",
+   "kinder",
+   "ddCard",
+   {
+    "who": [
+     "blue",
+     "purple"
+    ],
+    "view": "front",
+    "cards": [
+     [
+      "kinder",
+      "THEIR ANSWER:|KINDER",
+      "cool",
+      960,
+      190
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "end",
+   null,
+   "ddStroll",
+   "dip"
+  ]
+ ]
+}

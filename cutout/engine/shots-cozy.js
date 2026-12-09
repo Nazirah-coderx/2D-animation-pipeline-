@@ -270,4 +270,5 @@ SHOT_LIBRARY.czGapBars = {
   },
   cues: () => []
 };
+window.ZY = { street, busStop, card, popIn, dots };
 }

@@ -17,18 +17,33 @@ and the render runs on GitHub Actions (headless Chromium + ffmpeg), not on a loc
   the channel owner has watched it and said yes.
 - True stories: use only checked facts the owner lists. No invented details.
 
-### Cozy Trio sprite shots (2D, landscape only)
+### Cozy Trio doodle cast (2.5D, landscape only) - the current way to show the Cozy Trio
 
-The Cozy Trio (blue beanie, purple bun, gray hair) are flat sprites, not a rig. They are cut
-from the turnaround sheet by `cutout/tools/cut_cozy.py` into `cutout/art/cozy/` (21 PNGs named
-`<blue|purple|gray>_<front|back|sideR|sideL|threeQ|lookUp|headDown>.png`, plus `manifest.json`).
-`cutout/engine/shots-cozy.js` draws them: `sprite(c, who, view, x, y, opts)` and the shots
-`czStop`, `czTurn`, `czLookUp`, `czHeadDown`, `czWalk`. `story/cozytest.json` is a worked
-example. Movement is view-swapping, bobbing, hopping and a hop-and-rock walk; there are no
-moving limbs or expression changes. Shot positions assume the 1920x1080 floor line (930), so
-use `"format": "wide"`. Keep the three designs exactly as in `.claude/skills/blender-story-shorts/
-references/character_refs/`. Known flaws: sprites are about 400 px tall and drawn at 1.55x, so
-they are slightly soft; purple's hair edge has a few light flecks. Cleaner source art fixes both.
+The Cozy Trio (blue beanie, purple bun, gray curls) are hand-inked 2.5D doodle characters drawn
+by code, not sprites. Positions live in 3D, the drawing is flat ink and colour, so they turn,
+walk, sit and act from any angle. Files in `cutout/engine/`: `doodle-ink.js` (line boil, shading,
+projection), `doodle-head.js` (head, hair, beanie, bun, 15 expressions in `EXPR`, `exprAt`),
+`doodle-body.js` (hoodie, IK arms/legs, sneakers, walk/run/sit, `POSES`, `drawChar`),
+`shots-doodle.js` (shots `ddStop`, `ddCard`, `ddTalk`, `ddAlone`, `ddParted`, `ddStroll`,
+`ddStand2`, plus test sheets `ddHeads`, `ddFaces`, `ddStand`, `ddWalk`, `ddClose`, `ddPoses`,
+`ddSit`). Charts and cards come from `shots-cozy.js` (`czGapBars`, `window.ZY`).
+
+- `drawChar(c, who, {x, y, k, yaw, amt, phase, run, sit, crouch, pose, pose2, pm, hy, hp, hr,
+  ex, talk, arms, feet, seed})`. `yaw` 0 faces camera, +1.5 faces screen-right. Walk: `amt` 1,
+  `phase = t / 1.1`, ground speed `130 * k / (.55 * 1.1)` px/s so feet do not slide.
+- Expressions: `exprAt([[0,'neutral'],[3.2,'joy']], t, seed)` eases between presets and blinks.
+  Pose names: idle, pocket, point, pointUp, wave, shrug, think, chin, scratch, cheer, crossed,
+  hold, hips, open, face, lapHands.
+- Keep the three designs as in `.claude/skills/blender-story-shorts/references/character_refs/`.
+  Global names are prefixed `dd`/`D` so they do not clash with other engine files (`mix`, `ink`,
+  `shape`, `hull`, `SKIN`, `CAST` already exist elsewhere).
+- Worked example: `story/likinggap-doodle.json` (Life in Lines). Check with
+  `STORY=<id> node cutout/render.mjs stills <dir> t1 t2 ...`; a full local silent render takes
+  about 4x the video length. Story ids for the workflow must match `^[a-z0-9-]+$`.
+
+The older flat-sprite shots (`czStop`, `czWalk`, ... in `shots-cozy.js`, art in `cutout/art/cozy/`,
+`story/cozytest.json`, `story/likinggap.json`) are superseded by the doodle cast and kept only for
+reference.
 
 ## B. Blender story shorts (3D), the `blender-story-shorts` skill
 
