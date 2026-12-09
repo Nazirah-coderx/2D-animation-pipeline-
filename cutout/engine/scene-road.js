@@ -85,7 +85,7 @@ function carScene(tod) {
     c0(g);
   });
   const c0 = g => { };
-  const wheel = c => { c.save(); c.translate(XC + 205 * CS, FLR - 300 * CS); c.rotate(-.5); const p = []; for (let i = 0; i < 14; i++) { const a = i / 14 * TAU; p.push([Math.cos(a) * 20 * CS * .46, Math.sin(a) * 74 * CS]); } wpoly(c, p, { ...MAT('#2a2c3c', { depth: 3 }), lw: 3 }); c.restore(); };
+  const wheel = c => { c.save(); c.translate(XC + 225 * CS, FLR - 250 * CS); c.rotate(-.38); const p = []; for (let i = 0; i < 14; i++) { const a = i / 14 * TAU; p.push([Math.cos(a) * 9 * CS, Math.sin(a) * 52 * CS]); } wpoly(c, p, { ...MAT('#2a2c3c', { depth: 3 }), lw: 3 }); c.restore(); };
   const at = { driver: XC + 100 * CS, rear: XC - 300 * CS, rear2: XC - 150 * CS, front: XC + 100 * CS, wheel: XC + 205 * CS, all: XC };
   const camFx = (cam, t) => ({ ...cam, y: cam.y + Math.sin(t * 21) * 1.1 + Math.sin(t * 7.3) * 1.4, x: cam.x + Math.sin(t * 13) * .5 });
   const back = (c, cam, t) => {

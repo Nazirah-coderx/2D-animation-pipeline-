@@ -14,6 +14,23 @@ const SPX = WIDE ? 1 : .78;                               // portrait packs peop
 const SITY = () => FLR - 34 * CK;                         // y of a seated person's floor line (their hips meet the seat)
 // time spec -> seconds in the shot: number, a narrated word, or 'end'
 const tSpec = (v, T, d) => { if (v === 'end') return d; if (typeof v === 'number') return v; const r = T.at(v); return isFinite(r) ? Math.min(d, Math.max(0, r)) : d * .5; };
+
+// an animated bar chart standing in the world: groups of [label, a, b] (a = what you guess, b = what they felt)
+function wsChart(c, o, x, t, T, d) {
+  const w = o.w || 760, h = o.h || 440, y = FLR - (o.up || 560) - h / 2, t0 = tSpec(o.at === undefined ? 0 : o.at, T, d), G = o.groups || [];
+  const pop = ZY.popIn(t, t0); if (pop < .01) return;
+  c.save(); c.translate(x, y + (1 - Math.min(1, pop)) * 40); c.globalAlpha = Math.min(1, pop * 1.4); c.scale(.92 + .08 * Math.min(1, pop), .92 + .08 * Math.min(1, pop));
+  wrect(c, -w / 2, -h / 2, w, h, { ...MAT('#fbf8f0', { depth: 6 }), r: 26, lw: 3.4 });
+  c.fillStyle = '#2b2438'; c.font = '700 34px Poppins, Arial, sans-serif'; c.textAlign = 'center'; c.fillText(o.title || '', 0, -h / 2 + 52);
+  const gw = (w - 80) / G.length, base = h / 2 - 104, mx = o.max || 10;
+  G.forEach((g, i) => {
+    const gx = -w / 2 + 40 + gw * (i + .5), u = Math.min(1, Math.max(0, (t - t0 - (o.stagger || .5) * i - .2) / .9)), e = u * u * (3 - 2 * u);
+    [[g[1], '#6aa0ff', -1], [g[2], '#f4c542', 1]].forEach(([v, col, sd]) => { const bh = v / mx * (h - 220) * e; wrect(c, gx + sd * (gw * .08) - (sd < 0 ? gw * .3 : 0), base - bh, gw * .3, Math.max(2, bh), { ...MAT(col, { depth: 8 }), r: 8, lw: 3 }); });
+    c.fillStyle = '#4a4258'; c.font = '600 24px Poppins, Arial, sans-serif'; c.fillText(g[0], gx, base + 36);
+  });
+  if (o.legend !== false) { c.font = '600 22px Poppins, Arial, sans-serif'; c.textAlign = 'left'; wrect(c, -w / 2 + 40, h / 2 - 40, 22, 22, { ...MAT('#6aa0ff'), r: 5, lw: 2 }); c.fillStyle = '#4a4258'; c.fillText('What you guess', -w / 2 + 70, h / 2 - 22); wrect(c, 40, h / 2 - 40, 22, 22, { ...MAT('#f4c542'), r: 5, lw: 2 }); c.fillText('What they felt', 70, h / 2 - 22); }
+  c.restore();
+}
 // ---- the general shot ---------------------------------------------------------------------------------------
 SHOT_LIBRARY.wsAct = {
   draw(c, t, d, T) {
@@ -53,6 +70,7 @@ SHOT_LIBRARY.wsAct = {
       }
     });
     if (S.mid) S.mid(c, cam, t);
+    if (p.chart) layer(c, cam, 1, () => wsChart(c, p.chart, target(p.chart.x === undefined ? 'board' : p.chart.x, t), t, T, d));
     S.front(c, cam, t);
     if (p.card) { const cd = p.card, bub = ZY.popIn(t, tSpec(cd.at, T, d)), cx = target(cd.x === undefined ? 'cast' : cd.x, t); if (bub > .01) layer(c, cam, 1, () => ZY.card(c, cx, FLR - (cd.up || 560), cd.text, cd.tone || 'dark', bub, !!cd.tail)); }
   },

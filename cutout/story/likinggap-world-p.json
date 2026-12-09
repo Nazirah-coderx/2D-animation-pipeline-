@@ -1,0 +1,1466 @@
+{
+ "id": "likinggap-world-p",
+ "title": "Why a good conversation feels like a mistake (world test)",
+ "youtube": {
+  "title": "Why You Replay a Conversation and Decide They Hated It",
+  "description": "You walk away from a conversation that went fine, replay one sentence, and decide the other person hated it. A well-known set of studies suggests that replay is a harsh witness. Here is what was found, what is the authors' explanation, and what is still unknown.\n\nMain source:\nBoothby, E. J., Cooney, G., Sandstrom, G. M., & Clark, M. S. (2018). The liking gap in conversations: Do people like us more than we think? Psychological Science, 29(11), 1742-1756. https://doi.org/10.1177/0956797618783714\n\nWhat the studies found: after conversations, people underestimated how much their partners liked them (strangers in lab studies, first-year students in dorm suites, and people at a workshop on talking to strangers). The gap was larger for shyer people. In one study, people's thoughts about how they came across were more negative than their thoughts about their partner. In the dorm study the gap was found at the first four surveys over the school year and was not significant at the last one.\n\nWhat is explanation, not proof: that self-critical thinking and different standards for ourselves cause the gap. The authors offer these as possibilities.\n\nLimits: the studies were run in the United States and Britain, sample sizes were modest, and the workshop study measured how interesting partners found each other, not liking."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 3.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "You talk with someone new for five minutes. [0.3] It goes fine. [0.3] But on the walk home, you replay one sentence, and decide they hated it. [0.4] Why does a good conversation feel like a mistake afterwards?"
+  },
+  {
+   "id": "study",
+   "text": "In twenty eighteen, researchers asked strangers to talk. [0.3] Afterwards, each person rated how much they liked the other, and how much they thought the other liked them. [0.4] The result was a gap. People guessed they were liked less than they really were. [0.3] The researchers called it the liking gap."
+  },
+  {
+   "id": "where",
+   "text": "It showed up with strangers in a lab. [0.2] With students sharing a dorm. [0.2] And at a workshop on talking to strangers, people made the same kind of mistake about how interesting they seemed. [0.4] Shy people had a bigger gap."
+  },
+  {
+   "id": "clue",
+   "text": "Here is one clue. [0.3] When people listed their thoughts after talking, the thoughts about how they came across were more negative than the thoughts about the other person. [0.4] The researchers suggest we are busy listening to our own harsh voice. [0.3] That is their explanation, not a proven law."
+  },
+  {
+   "id": "fade",
+   "text": "And it fades. [0.3] Among students in dorm suites, the gap lasted for months. [0.3] By the last survey, it was gone. [0.4] Time seems to close it, though the study cannot prove why."
+  },
+  {
+   "id": "limit",
+   "text": "One limit. [0.3] These studies were run in the United States and Britain, so we cannot say it holds everywhere."
+  },
+  {
+   "id": "lesson",
+   "text": "Still, the lesson is useful. [0.3] When the replay says they hated it, remember that you are one witness, and a harsh one. [0.3] In these studies, the other person's answer was kinder."
+  },
+  {
+   "id": "end",
+   "text": "So that conversation on the walk home? [0.3] Probably better than it feels."
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.9,
+      "pose": "open",
+      "talk": 1,
+      "ex": [
+       "smile"
+      ],
+      "who": "blue"
+     },
+     {
+      "x": 1760,
+      "yaw": -0.9,
+      "pose": "hold",
+      "ex": "neutral",
+      "z": -1,
+      "who": "n1"
+     },
+     {
+      "x": 3000,
+      "walk": true,
+      "dir": -1,
+      "z": -2,
+      "who": "n4"
+     },
+     {
+      "x": -400,
+      "walk": true,
+      "dir": 1,
+      "z": -2,
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      1560,
+      300,
+      0.95
+     ],
+     [
+      "five",
+      1620,
+      330,
+      1.25
+     ],
+     [
+      "end",
+      1600,
+      350,
+      1.4
+     ]
+    ]
+   }
+  ],
+  [
+   "hook",
+   "walk",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 900,
+      "walk": true,
+      "ex": [
+       "worried"
+      ],
+      "hp": 0.1,
+      "who": "blue"
+     },
+     {
+      "x": 1700,
+      "walk": true,
+      "dir": -1,
+      "z": -1,
+      "who": "n3"
+     },
+     {
+      "x": 500,
+      "walk": true,
+      "dir": 1,
+      "z": -1,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      330,
+      1.0
+     ],
+     [
+      "replay",
+      "@0",
+      360,
+      1.35
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.6
+     ]
+    ],
+    "track": 0,
+    "lead": 120
+   },
+   "dissolve"
+  ],
+  [
+   "hook",
+   "decide",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1400,
+      "yaw": 0.5,
+      "ex": [
+       "worried",
+       [
+        "hated",
+        "sad"
+       ]
+      ],
+      "hp": 0.18,
+      "pose": "chin",
+      "z": 0,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      2.3
+     ]
+    ],
+    "card": {
+     "text": "THEY HATED|IT.",
+     "at": "decide",
+     "up": 640,
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "hook",
+   "Why",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 1.0,
+      "pose": "think",
+      "ex": [
+       "worried"
+      ],
+      "hp": 0.1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "window",
+      330,
+      1.0
+     ],
+     [
+      "Why",
+      "@0",
+      330,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      340,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "WHY?",
+     "at": "Why",
+     "up": 560,
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "study",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -240,
+      "yaw": 0.5,
+      "ex": "smile",
+      "pose": "open",
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "bench",
+      "dx": -30,
+      "yaw": -0.5,
+      "pose": "hold",
+      "ex": "neutral",
+      "who": "n2"
+     },
+     {
+      "at": "bench",
+      "dx": 210,
+      "yaw": -0.7,
+      "pose": "idle",
+      "who": "n3"
+     },
+     {
+      "at": "bench",
+      "dx": 420,
+      "yaw": -0.9,
+      "pose": "pocket",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      340,
+      0.95
+     ],
+     [
+      "twenty",
+      "bench",
+      320,
+      1.1
+     ],
+     [
+      "end",
+      "bench",
+      320,
+      1.35
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "study",
+   "Afterwards",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -110,
+      "yaw": 0.6,
+      "ex": "smile",
+      "pose": "open",
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 110,
+      "yaw": -0.6,
+      "ex": "neutral",
+      "pose": "hold",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "bench",
+      330,
+      1.2
+     ],
+     [
+      "each",
+      "@0",
+      360,
+      1.6
+     ],
+     [
+      "liked",
+      "@1",
+      360,
+      1.7
+     ],
+     [
+      "end",
+      "bench",
+      350,
+      1.5
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "study",
+   "result",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -420,
+      "yaw": 0.55,
+      "pose": "open",
+      "ex": "think",
+      "who": "gray"
+     },
+     {
+      "at": "board",
+      "dx": 480,
+      "yaw": -0.55,
+      "pose": "point",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      360,
+      0.95
+     ],
+     [
+      "result",
+      "board",
+      470,
+      1.1
+     ],
+     [
+      "gap",
+      "board",
+      470,
+      1.25
+     ]
+    ],
+    "chart": {
+     "x": "board",
+     "up": 540,
+     "w": 780,
+     "h": 470,
+     "at": "result",
+     "title": "How much people liked each other",
+     "groups": [
+      [
+       "Strangers",
+       6,
+       8.4
+      ]
+     ]
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "study",
+   "called",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "liking",
+        "joy"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      320,
+      1.1
+     ],
+     [
+      "called",
+      "board",
+      330,
+      1.5
+     ],
+     [
+      "end",
+      "board",
+      340,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "THE LIKING|GAP",
+     "at": "called",
+     "up": 700,
+     "tone": "warm",
+     "x": "board"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "where",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -180,
+      "yaw": 0.6,
+      "pose": "hold",
+      "who": "n2"
+     },
+     {
+      "at": "bench",
+      "dx": 40,
+      "yaw": -0.6,
+      "pose": "idle",
+      "who": "n5"
+     },
+     {
+      "at": "bench",
+      "dx": 260,
+      "yaw": -0.4,
+      "pose": "crossed",
+      "ex": "unsure",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "door",
+      330,
+      0.95
+     ],
+     [
+      "lab",
+      "bench",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "bench",
+      320,
+      1.2
+     ]
+    ],
+    "cx": 1900
+   },
+   "dissolve"
+  ],
+  [
+   "where",
+   "dorm",
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -190,
+      "sit": 1,
+      "yaw": 0.5,
+      "ex": "laugh",
+      "pose": "open",
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "ex": "neutral",
+      "pose": "hold",
+      "who": "n1"
+     },
+     {
+      "at": "sofa",
+      "dx": 190,
+      "sit": 1,
+      "yaw": -0.5,
+      "ex": "smile",
+      "pose": "crossed",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "window",
+      330,
+      0.95
+     ],
+     [
+      "dorm",
+      "sofa",
+      300,
+      1.1
+     ],
+     [
+      "end",
+      "sofa",
+      310,
+      1.3
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "where",
+   "workshop",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "who": "n6"
+     },
+     {
+      "at": "sofa",
+      "dx": -20,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "lapHands",
+      "who": "n3"
+     },
+     {
+      "at": "sofa",
+      "dx": 170,
+      "sit": 1,
+      "yaw": -0.4,
+      "pose": "hold",
+      "who": "n5"
+     },
+     {
+      "at": "tv",
+      "dx": 120,
+      "yaw": 0.9,
+      "pose": "open",
+      "talk": 1,
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "sofa",
+      320,
+      1.0
+     ],
+     [
+      "talking",
+      "sofa",
+      320,
+      1.2
+     ],
+     [
+      "end",
+      "tv",
+      320,
+      1.2
+     ]
+    ],
+    "cx": 1500
+   },
+   "dissolve"
+  ],
+  [
+   "where",
+   "Shy",
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -30,
+      "sit": 1,
+      "yaw": 0.6,
+      "pose": "lapHands",
+      "ex": [
+       "sad"
+      ],
+      "hp": 0.2,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "sofa",
+      320,
+      1.2
+     ],
+     [
+      "Shy",
+      "@0",
+      340,
+      1.9
+     ],
+     [
+      "end",
+      "@0",
+      350,
+      2.3
+     ]
+    ],
+    "card": {
+     "text": "SHY PEOPLE:|BIGGER GAP",
+     "at": "Shy",
+     "up": 560,
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "clue",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 900,
+      "walk": true,
+      "ex": [
+       "neutral"
+      ],
+      "pose": "chin",
+      "who": "purple"
+     },
+     {
+      "x": 2000,
+      "walk": true,
+      "dir": -1,
+      "z": -1,
+      "who": "n2"
+     },
+     {
+      "x": 1300,
+      "walk": true,
+      "dir": 1,
+      "z": -1,
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      330,
+      0.95
+     ],
+     [
+      "end",
+      "@0",
+      350,
+      1.25
+     ]
+    ],
+    "track": 0,
+    "lead": 100
+   },
+   "dissolve"
+  ],
+  [
+   "clue",
+   "came",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1400,
+      "yaw": 0.6,
+      "ex": [
+       "think"
+      ],
+      "pose": "chin",
+      "hp": 0.1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      2.2
+     ]
+    ],
+    "card": {
+     "text": "MORE NEGATIVE|THOUGHTS",
+     "at": "came",
+     "up": 560,
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "clue",
+   "suggest",
+   "wsAct",
+   {
+    "scene": "car",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "driver",
+      "sit": 1,
+      "k": 1.55,
+      "yaw": 1.45,
+      "pose": "hold",
+      "ex": [
+       "worried"
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "all",
+      330,
+      0.8
+     ],
+     [
+      "suggest",
+      "driver",
+      350,
+      1.6
+     ],
+     [
+      "end",
+      "driver",
+      360,
+      2.2
+     ]
+    ],
+    "card": {
+     "text": "A HARSH|VOICE",
+     "at": "suggest",
+     "up": 560,
+     "tone": "dark",
+     "x": "driver"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "clue",
+   "explanation",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "proven",
+        "smile"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 120,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "hold",
+      "ex": "think",
+      "z": -1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "counter",
+      320,
+      0.95
+     ],
+     [
+      "explanation",
+      "table",
+      310,
+      1.15
+     ],
+     [
+      "end",
+      "table",
+      320,
+      1.3
+     ]
+    ],
+    "card": {
+     "text": "AN EXPLANATION,|NOT A LAW",
+     "at": "explanation",
+     "up": 560,
+     "tone": "cool",
+     "x": "table"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "fade",
+   null,
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -190,
+      "sit": 1,
+      "yaw": 0.5,
+      "ex": "smile",
+      "pose": "hold",
+      "who": "blue"
+     },
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "ex": "joy",
+      "pose": "open",
+      "who": "purple"
+     },
+     {
+      "at": "sofa",
+      "dx": 190,
+      "sit": 1,
+      "yaw": -0.5,
+      "ex": "smile",
+      "pose": "hold",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "sofa",
+      420,
+      0.9
+     ],
+     [
+      "months",
+      "sofa",
+      470,
+      1.0
+     ],
+     [
+      "end",
+      "sofa",
+      470,
+      1.1
+     ]
+    ],
+    "chart": {
+     "x": "sofa",
+     "up": 560,
+     "w": 900,
+     "h": 470,
+     "at": "fades",
+     "stagger": 1.3,
+     "title": "The gap, month by month",
+     "groups": [
+      [
+       "Start",
+       5.2,
+       8.2
+      ],
+      [
+       "Months in",
+       6.3,
+       7.9
+      ],
+      [
+       "Last survey",
+       7.6,
+       7.7
+      ]
+     ]
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "limit",
+   null,
+   "wsAct",
+   {
+    "scene": "road",
+    "tod": "golden",
+    "cast": [],
+    "cam": [
+     [
+      0,
+      "car",
+      150,
+      0.85
+     ],
+     [
+      "end",
+      "car",
+      140,
+      1.05
+     ]
+    ],
+    "car": {
+     "x0": 900,
+     "v": 640,
+     "riders": [
+      [
+       "blue",
+       -30
+      ],
+      [
+       "purple",
+       10
+      ],
+      [
+       "gray",
+       60
+      ]
+     ],
+     "exs": [
+      "smile",
+      "smile",
+      "smile"
+     ]
+    },
+    "track": 0,
+    "lead": 160,
+    "lag": 0.3
+   },
+   "dissolve"
+  ],
+  [
+   "limit",
+   "cannot",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1400,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": [
+       "unsure"
+      ],
+      "who": "purple"
+     },
+     {
+      "x": 900,
+      "walk": true,
+      "dir": 1,
+      "z": -1,
+      "who": "n1"
+     },
+     {
+      "x": 1900,
+      "walk": true,
+      "dir": -1,
+      "z": -1,
+      "who": "n4"
+     },
+     {
+      "x": 1100,
+      "walk": true,
+      "dir": 1,
+      "z": -2,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      320,
+      1.0
+     ],
+     [
+      "end",
+      "@0",
+      340,
+      1.5
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "lesson",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -190,
+      "sit": 1,
+      "yaw": 0.5,
+      "ex": "smile",
+      "pose": "hold",
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "ex": "smile",
+      "pose": "open",
+      "who": "purple"
+     },
+     {
+      "at": "sofa",
+      "dx": 190,
+      "sit": 1,
+      "yaw": -0.5,
+      "ex": "think",
+      "pose": "crossed",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "tv",
+      320,
+      0.95
+     ],
+     [
+      "useful",
+      "sofa",
+      300,
+      1.1
+     ],
+     [
+      "end",
+      "sofa",
+      310,
+      1.3
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "lesson",
+   "replay",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 1.0,
+      "pose": "think",
+      "ex": [
+       "worried"
+      ],
+      "hp": 0.12,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      330,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      340,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "THEY HATED|IT.",
+     "at": "replay",
+     "up": 560,
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "lesson",
+   "witness",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -20,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "harsh",
+        "worried"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      2.2
+     ]
+    ],
+    "card": {
+     "text": "ONE WITNESS.|A HARSH ONE.",
+     "at": "witness",
+     "up": 680,
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "lesson",
+   "kinder",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -80,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "kinder",
+        "joy"
+       ]
+      ],
+      "who": "gray"
+     },
+     {
+      "at": "table",
+      "dx": 110,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "kinder",
+        "laugh"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      320,
+      1.2
+     ],
+     [
+      "kinder",
+      "table",
+      320,
+      1.5
+     ],
+     [
+      "end",
+      "table",
+      330,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "THEIR ANSWER|WAS KINDER",
+     "at": "kinder",
+     "up": 560,
+     "tone": "warm",
+     "x": "table"
+    }
+   },
+   "dissolve"
+  ],
+  [
+   "end",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 800,
+      "walk": true,
+      "ex": "smile",
+      "who": "blue"
+     },
+     {
+      "x": 1050,
+      "walk": true,
+      "ex": "joy",
+      "who": "purple"
+     },
+     {
+      "x": 1300,
+      "walk": true,
+      "ex": "smile",
+      "who": "gray"
+     },
+     {
+      "x": 2300,
+      "walk": true,
+      "dir": -1,
+      "z": -1,
+      "who": "n2"
+     },
+     {
+      "x": 600,
+      "walk": true,
+      "dir": 1,
+      "z": -1,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      0.9
+     ],
+     [
+      "Probably",
+      "cast",
+      330,
+      1.0
+     ],
+     [
+      "end",
+      "cast",
+      350,
+      1.5
+     ]
+    ],
+    "track": 0,
+    "lead": 60
+   },
+   "dissolve"
+  ]
+ ]
+}
