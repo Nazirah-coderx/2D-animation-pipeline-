@@ -141,6 +141,8 @@ function carSide(c, x, y, s, col, dir = 1, o = {}) {
   ddShape(c, body, { base: col, shade: wdark(col, .4), rim: wlight(col, .4), rimW: 5, rimA: .5, depth: 13, lw: 3.4, amp: .5, hatch: { color: wdark(col, .5), gap: 9, alpha: .2, angle: -.8 } });
   ddShape(c, [[-72, -98], [-44, -146], [4, -156], [4, -98]], { base: '#9fd0ea', shade: '#4a7a98', lw: 2.6, amp: .3, depth: 8 });
   ddShape(c, [[18, -98], [18, -156], [66, -154], [104, -112], [100, -98]], { base: '#9fd0ea', shade: '#4a7a98', lw: 2.6, amp: .3, depth: 8 });
+  if (o.riders) { c.save(); c.beginPath(); c.moveTo(-72, -98); c.lineTo(-44, -146); c.lineTo(4, -156); c.lineTo(66, -154); c.lineTo(104, -112); c.lineTo(100, -98); c.closePath(); c.clip();
+    o.riders.forEach(([who, x, yaw], i) => { c.save(); c.translate(x, -112); c.scale(.4, .4); const k0 = DD.k; DD.k = k0 / .4; drawHead(c, who, { yaw: yaw === undefined ? 1.2 : yaw, ex: EXPR[(o.exs || [])[i] || 'smile'], seed: i + 2, pitch: Math.sin((o.bob || 0) + i) * .04 }); DD.k = k0; c.restore(); }); c.restore(); }
   ddInk(c, [[8, -98], [8, -156]], 3, DD.ink, 1, 4);
   ddInk(c, [[-170, -62], [180, -60]], 2, wdark(col, .5), .6, 5);
   wrect(c, 176, -88, 22, 20, { base: '#fff3b8', shade: '#e2b54a', lw: 2.4, r: 5 }); wrect(c, -196, -88, 14, 22, { base: '#d03a34', shade: '#8a1e1e', lw: 2.4, r: 4 });

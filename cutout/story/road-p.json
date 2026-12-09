@@ -1,0 +1,286 @@
+{
+ "id": "road-p",
+ "title": "Doodle cast test",
+ "youtube": {
+  "title": "Doodle cast test",
+  "description": "Test render of the doodle characters. Do not publish."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 3.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "The three of them drove home along the highway."
+  },
+  {
+   "id": "b",
+   "text": "Inside the car nobody said a word."
+  },
+  {
+   "id": "c",
+   "text": "Then the road went dark and quiet."
+  },
+  {
+   "id": "d",
+   "text": "Walking home she kept replaying everything."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "road",
+    "tod": "golden",
+    "car": {
+     "x0": 900,
+     "v": 620,
+     "riders": [
+      [
+       "blue",
+       -30
+      ],
+      [
+       "purple",
+       10
+      ],
+      [
+       "gray",
+       60
+      ]
+     ],
+     "exs": [
+      "smile",
+      "joy",
+      "laugh"
+     ]
+    },
+    "cam": [
+     [
+      0,
+      "car",
+      150,
+      0.85
+     ],
+     [
+      "highway",
+      "car",
+      150,
+      0.85
+     ],
+     [
+      "end",
+      "car",
+      130,
+      1.1
+     ]
+    ],
+    "track": 0,
+    "lead": 160,
+    "lag": 0.3,
+    "cast": []
+   }
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "car",
+    "tod": "golden",
+    "cast": [
+     {
+      "who": "purple",
+      "at": "driver",
+      "sit": 1,
+      "k": 1.55,
+      "yaw": 1.45,
+      "pose": "hold",
+      "ex": "neutral"
+     },
+     {
+      "who": "blue",
+      "at": "rear",
+      "sit": 1,
+      "k": 1.55,
+      "yaw": 1.45,
+      "pose": "lapHands",
+      "ex": [
+       "worried"
+      ]
+     },
+     {
+      "who": "gray",
+      "at": "rear2",
+      "dx": 0,
+      "sit": 1,
+      "k": 1.55,
+      "yaw": 1.45,
+      "pose": "chin",
+      "ex": "think",
+      "z": -1
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "all",
+      330,
+      0.78
+     ],
+     [
+      "nobody",
+      "driver",
+      330,
+      0.95
+     ],
+     [
+      "end",
+      "rear",
+      300,
+      1.2
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "car",
+    "tod": "night",
+    "cast": [
+     {
+      "who": "purple",
+      "at": "driver",
+      "sit": 1,
+      "k": 1.55,
+      "yaw": 1.45,
+      "pose": "hold",
+      "ex": "worried"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "all",
+      330,
+      0.78
+     ],
+     [
+      "dark",
+      "driver",
+      360,
+      1.9
+     ],
+     [
+      "end",
+      "driver",
+      360,
+      2.2
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "night",
+    "cast": [
+     {
+      "who": "purple",
+      "x": 1000,
+      "walk": true,
+      "dir": 1,
+      "ex": "worried"
+     },
+     {
+      "who": "n1",
+      "x": 1800,
+      "walk": true,
+      "dir": -1,
+      "z": -1
+     },
+     {
+      "who": "n4",
+      "x": 1200,
+      "walk": true,
+      "dir": 1,
+      "z": -1
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      330,
+      1.0
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "track": 0,
+    "lead": 80
+   },
+   "dissolve"
+  ]
+ ]
+}

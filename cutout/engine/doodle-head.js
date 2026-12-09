@@ -17,6 +17,17 @@ const DCAST = {
     style: 'tousled'
   }
 };
+
+// faceless extras: the same rig as the trio but with no face, so they read as 'other people'
+const NPCS = {
+  n1: { hoodie: '#c9742f', hoodieShade: '#8f4a1a', hoodieHi: '#e8a060', hair: '#1c1311', hairHi: '#3d2e28', style: 'tousled', skin: { base: '#e3b08c', shade: '#c28a66' } },
+  n2: { hoodie: '#2f8a76', hoodieShade: '#1c5a4c', hoodieHi: '#5cc0aa', hair: '#6b3a22', hairHi: '#9a5a38', band: '#e8d8c0', style: 'bun', skin: { base: '#f4d4b8', shade: '#d9a888' } },
+  n3: { hoodie: '#c64a5a', hoodieShade: '#8a2a38', hoodieHi: '#ee8090', hair: '#161010', hairHi: '#3a2a28', cap: '#e8c04a', capHi: '#fff0a0', style: 'beanie', skin: { base: '#9a6a4a', shade: '#74482e' } },
+  n4: { hoodie: '#4a5668', hoodieShade: '#2a3342', hoodieHi: '#7c8aa2', hair: '#c9b48a', hairHi: '#eadcb8', style: 'tousled', skin: { base: '#fbe3cf', shade: '#e8bf9f' } },
+  n5: { hoodie: '#d8b44a', hoodieShade: '#9a7a22', hoodieHi: '#f4dc88', hair: '#2a1a14', hairHi: '#5a3a2a', band: '#c64a5a', style: 'bun', skin: { base: '#8a5a3c', shade: '#663c24' } },
+  n6: { hoodie: '#e8e2d4', hoodieShade: '#aaa296', hoodieHi: '#ffffff', hair: '#7a7a82', hairHi: '#b4b4bc', style: 'tousled', skin: { base: '#e8c4a4', shade: '#c9a080' } }
+};
+for (const k in NPCS) DCAST[k] = { ...NPCS[k], faceless: true };
 const TROUSER = { base: '#2b2728', shade: '#171414', hi: '#4a4445' }, SHOE = { base: '#fbf8f8', shade: '#cfc8cc', sole: '#e9e3e6' };
 
 const HEAD = { rx: 50, ry: 56, rz: 47 }; // head half-sizes: a normal, not oversized, head
@@ -164,14 +175,14 @@ const nzAt = (P, u, v) => P(hn(u, v))[2] - P([0, 0, 0])[2];
 // who: 'blue' | 'purple' | 'gray'. o: {yaw, pitch, roll, ex, talk, seed}
 // Draws with the head centre at the current origin. Returns nothing.
 function drawHead(c, who, o = {}) {
-  const C = DCAST[who], yaw = o.yaw || 0, P = cam3(yaw, o.pitch || 0, o.roll || 0), ex = o.ex || EXPR.neutral, seed = (o.seed || 0) + who.length * 13;
-  const skinO = { base: DSKIN.base, shade: DSKIN.shade, depth: 13, lw: 3.2, seed: seed + 1, amp: .5, drop: 0 };
+  const C = DCAST[who], SK = C.skin ? { ...DSKIN, ...C.skin } : DSKIN, yaw = o.yaw || 0, P = cam3(yaw, o.pitch || 0, o.roll || 0), ex = o.ex || EXPR.neutral, seed = (o.seed || 0) + who.length * 13;
+  const skinO = { base: SK.base, shade: SK.shade, depth: 13, lw: 3.2, seed: seed + 1, amp: .5, drop: 0 };
   const items = []; // {z, f}
   const front = [], back = [];
   // ----- ears
   for (const s of [-1, 1]) {
     const ctr = [s * HEAD.rx * .97, 7, -2], z = zOf(P, ctr);
-    (z < -2 ? back : front).push({ z, f: () => { const h = silo(P, ell3(ctr[0], ctr[1], ctr[2], 8, 14, 6, 8)); ddShape(c, h, { base: DSKIN.base, shade: DSKIN.shade, depth: 5, lw: 2.6, seed: seed + 11 + s }); const q = P(ctr); ddInk(c, [[q[0] - s * 1, q[1] - 5], [q[0] + s * 1.5, q[1]], [q[0] - s * 1, q[1] + 5]], 1.8, '#b98b6f', .8, seed + 3); } });
+    (z < -2 ? back : front).push({ z, f: () => { const h = silo(P, ell3(ctr[0], ctr[1], ctr[2], 8, 14, 6, 8)); ddShape(c, h, { base: SK.base, shade: SK.shade, depth: 5, lw: 2.6, seed: seed + 11 + s }); const q = P(ctr); ddInk(c, [[q[0] - s * 1, q[1] - 5], [q[0] + s * 1.5, q[1]], [q[0] - s * 1, q[1] + 5]], 1.8, '#b98b6f', .8, seed + 3); } });
   }
   // ----- hair & hat per style
   if (C.style === 'beanie') beanieHair(c, P, C, seed, back, front, yaw);
@@ -182,9 +193,9 @@ function drawHead(c, who, o = {}) {
   const headPts = []; for (let i = 0; i < 26; i++) for (let j = 1; j < 20; j++) headPts.push(hp(i / 26 * TAU, -Math.PI / 2 + j / 20 * Math.PI)); headPts.push(hp(0, -Math.PI / 2), hp(0, Math.PI / 2));
   const outline = silo(P, headPts);
   ddShape(c, outline, { ...skinO, inner: (c2) => { /* soft cheek/chin core shade */ } });
-  drawFace(c, P, ex, { seed, talk: o.talk || 0 });
+  if (!C.faceless) drawFace(c, P, ex, { seed, talk: o.talk || 0 });
   front.sort((a, b) => a.z - b.z).forEach(i => i.f());
-  drawBrows(c, P, ex);
+  if (!C.faceless) drawBrows(c, P, ex);
 }
 
 // ---- blue: dark curly hair under a black ribbed beanie with a pom-pom --------------------------

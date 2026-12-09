@@ -1,0 +1,348 @@
+{
+ "id": "rooms-p",
+ "title": "Doodle cast test",
+ "youtube": {
+  "title": "Doodle cast test",
+  "description": "Test render of the doodle characters. Do not publish."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 3.0
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "They sat on the sofa and the whole room went quiet."
+  },
+  {
+   "id": "b",
+   "text": "She ate breakfast alone while the kitchen hummed."
+  },
+  {
+   "id": "c",
+   "text": "He lay awake replaying every word of it."
+  },
+  {
+   "id": "d",
+   "text": "In the lab, strangers were rating each other."
+  },
+  {
+   "id": "e",
+   "text": "Back in the dorm the three of them laughed."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cx": 1400,
+    "cast": [
+     {
+      "who": "blue",
+      "at": "sofa",
+      "dx": -170,
+      "sit": 1,
+      "ex": [
+       "neutral",
+       [
+        "whole",
+        "worried"
+       ]
+      ],
+      "pose": "lapHands"
+     },
+     {
+      "who": "purple",
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "ex": "smile",
+      "pose": "hold",
+      "talk": 1
+     },
+     {
+      "who": "gray",
+      "at": "sofa",
+      "dx": 170,
+      "sit": 1,
+      "ex": "think",
+      "pose": "crossed"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "sofa",
+      280,
+      0.95
+     ],
+     [
+      "whole",
+      "sofa",
+      300,
+      1.35
+     ],
+     [
+      "end",
+      "sofa",
+      320,
+      1.5
+     ]
+    ]
+   }
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "who": "purple",
+      "at": "table",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": "neutral"
+     },
+     {
+      "who": "n1",
+      "x": 520,
+      "dx": 0,
+      "ex": "neutral",
+      "yaw": 0.6,
+      "pose": "idle",
+      "z": -1
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "counter",
+      300,
+      0.92
+     ],
+     [
+      "breakfast",
+      "table",
+      300,
+      1.0
+     ],
+     [
+      "end",
+      "table",
+      320,
+      1.5
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "who": "blue",
+      "at": "bed",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 1.0,
+      "pose": "think",
+      "ex": [
+       "worried"
+      ]
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "window",
+      320,
+      1.0
+     ],
+     [
+      "replaying",
+      "@0",
+      330,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      330,
+      1.9
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "who": "gray",
+      "at": "bench",
+      "dx": -200,
+      "ex": "think",
+      "yaw": 0.6,
+      "pose": "chin"
+     },
+     {
+      "who": "n2",
+      "at": "bench",
+      "dx": 0,
+      "yaw": -0.5,
+      "pose": "idle"
+     },
+     {
+      "who": "n3",
+      "at": "bench",
+      "dx": 200,
+      "yaw": -0.7,
+      "pose": "point"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      320,
+      0.95
+     ],
+     [
+      "strangers",
+      "bench",
+      300,
+      1.15
+     ],
+     [
+      "end",
+      "bench",
+      300,
+      1.3
+     ]
+    ]
+   },
+   "dissolve"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "golden",
+    "cast": [
+     {
+      "who": "blue",
+      "at": "sofa",
+      "dx": -170,
+      "sit": 1,
+      "ex": "laugh",
+      "pose": "open",
+      "talk": 1
+     },
+     {
+      "who": "purple",
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "ex": "joy",
+      "pose": "cheer"
+     },
+     {
+      "who": "gray",
+      "at": "sofa",
+      "dx": 170,
+      "sit": 1,
+      "ex": "laugh",
+      "pose": "hold"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "window",
+      320,
+      1.0
+     ],
+     [
+      "three",
+      "sofa",
+      300,
+      1.1
+     ],
+     [
+      "end",
+      "sofa",
+      300,
+      1.2
+     ]
+    ]
+   },
+   "dissolve"
+  ]
+ ]
+}

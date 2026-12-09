@@ -158,7 +158,7 @@ function drawChar(c, who, o = {}) {
     ddShape(c, cs, { base: mixHex(C.hoodieShade, '#000000', .35), lw: 2.6, seed: seed + 36, amp: .4 });
     // neck
     const nk = ddHull([...ring3(T0 - 16, 15, 13, 10), ...ring3(T0 - 34, 14, 12, 10)].map(PU));
-    ddShape(c, nk, { base: DSKIN.base, shade: DSKIN.shade, depth: 6, lw: 2.8, seed: seed + 37, amp: .4 });
+    ddShape(c, nk, { base: (C.skin || DSKIN).base, shade: (C.skin || DSKIN).shade, depth: 6, lw: 2.8, seed: seed + 37, amp: .4 });
     if (hz >= 0) hoodBack(c, PU, C, hoodC, seed);
   } });
   function torsoZ(y) { return y > -296 ? 35 : y > -346 ? 36 : 38; }
@@ -202,8 +202,8 @@ function arm(c, PU, C, S, E, W, s, seed) {
   const hx = hand[0], hy = hand[1], ang2 = Math.atan2(tip[1] - d[1], tip[0] - d[0]), ca = Math.cos(ang2), sa = Math.sin(ang2);
   const loc = (x, y) => [hx + x * ca - y * sa, hy + x * sa + y * ca];
   const pts = [loc(-11, -14), loc(5, -16), loc(18, -11), loc(22, 0), loc(18, 11), loc(5, 16), loc(-11, 14)];
-  ddShape(c, pts, { base: DSKIN.base, shade: DSKIN.shade, depth: 5, lw: 2.8, seed: seed + 54 + s, amp: .35 });
+  ddShape(c, pts, { base: (C.skin || DSKIN).base, shade: (C.skin || DSKIN).shade, depth: 5, lw: 2.8, seed: seed + 54 + s, amp: .35 });
   const th = [loc(-3, s * 10), loc(8, s * 19), loc(17, s * 16), loc(10, s * 8)];
-  ddShape(c, th, { base: DSKIN.base, shade: DSKIN.shade, depth: 3, lw: 2.4, seed: seed + 55 + s, amp: .3 });
+  ddShape(c, th, { base: (C.skin || DSKIN).base, shade: (C.skin || DSKIN).shade, depth: 3, lw: 2.4, seed: seed + 55 + s, amp: .3 });
   ddInk(c, [loc(6, -5), loc(15, -4)], 1.4, '#b98b6f', .8, seed + 56); ddInk(c, [loc(5, 1), loc(15, 2)], 1.4, '#b98b6f', .8, seed + 57);
 }
