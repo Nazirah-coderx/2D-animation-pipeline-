@@ -1,0 +1,805 @@
+{
+ "id": "reverse-psychology",
+ "title": "What Reverse Psychology Is",
+ "youtube": {
+  "title": "What Reverse Psychology Is",
+  "description": "Reverse psychology means pushing someone toward one choice by telling them the other. It is linked to psychological reactance: when people feel their freedom to choose is threatened, they may push back, sometimes by doing exactly what they were told not to.\n\nSources:\n- Brehm (1966), A Theory of Psychological Reactance (the origin of the idea). Reactance involves the processes activated when people are confronted with threats to their freedom (Steindl, Jonas, Sittenthaler, Traut-Mattausch & Greenberg, 2015, Zeitschrift fur Psychologie 223(4):205-214): https://pubmed.ncbi.nlm.nih.gov/27453805/\n- Overview of reactance, including that it tends to rise with the importance of the threatened freedom and with heavier pressure, and an example of a boomerang effect where threatened or censored messages led people to choose the forbidden option (Silvia, 2005): https://en.wikipedia.org/wiki/Reactance_(psychology)\n\nReverse psychology is not guaranteed to work. I found no data on how often it succeeds, and the video says so. The book example is an everyday illustration, not a study result. Using it to manipulate people is a poor way to treat them."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Tell a toddler not to touch something. [0.3] Suddenly, it's all they want."
+  },
+  {
+   "id": "b",
+   "text": "That's reverse psychology: pushing someone toward one choice by telling them the other."
+  },
+  {
+   "id": "c",
+   "text": "It's linked to reactance. [0.2] When people feel their freedom to choose is threatened, they push back, sometimes by doing exactly what they were told not to."
+  },
+  {
+   "id": "d",
+   "text": "The bossier the order, the stronger the urge."
+  },
+  {
+   "id": "e",
+   "text": "Say, I doubt you'd finish that book. [0.2] Now they're on chapter ten."
+  },
+  {
+   "id": "f",
+   "text": "It's not guaranteed, though, and people can spot the trick."
+  },
+  {
+   "id": "g",
+   "text": "Tell people what to do, and they push back. [0.3] Give them a choice, and they choose."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": -40,
+      "k": 0.62,
+      "yaw": 0.5,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "all",
+        "smug"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "counter",
+      "dx": 330,
+      "yaw": -0.6,
+      "pose": "point",
+      "talk": 1,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      300,
+      1.1
+     ],
+     [
+      "touch",
+      "cast",
+      320,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      320,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "DON'T TOUCH!",
+     "at": "touch",
+     "tone": "dark",
+     "x": "@1"
+    }
+   }
+  ],
+  [
+   "a",
+   "all",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 0,
+      "k": 0.9,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "smug",
+       [
+        "all",
+        "smug"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      360,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      360,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "NOW IT'S ALL|THEY WANT",
+     "at": "all",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "reverse",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "reverse",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "REVERSE|PSYCHOLOGY",
+     "at": "reverse",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "pushing",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -130,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": [
+       "smug",
+       [
+        "telling",
+        "smug"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 140,
+      "sit": 1,
+      "yaw": -0.4,
+      "pose": "hold",
+      "ex": "surprised",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "PUSH ONE WAY BY|SAYING THE OTHER",
+     "at": "pushing",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "reactance",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "reactance",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "REACTANCE",
+     "at": "reactance",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "freedom",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -80,
+      "yaw": 0.5,
+      "pose": "crossed",
+      "ex": [
+       "angry",
+       [
+        "freedom",
+        "angry"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 300,
+      "yaw": -0.6,
+      "pose": "point",
+      "talk": 1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "MY FREEDOM|TO CHOOSE!",
+     "at": "freedom",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "exactly",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "yaw": 0.1,
+      "pose": "hips",
+      "ex": [
+       "smug",
+       [
+        "exactly",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "DOES EXACTLY|WHAT YOU BANNED",
+     "at": "exactly",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -40,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "crossed",
+      "ex": [
+       "angry",
+       [
+        "urge",
+        "angry"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "desk",
+      "dx": 300,
+      "yaw": -0.6,
+      "pose": "point",
+      "talk": 1,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.05
+     ],
+     [
+      "urge",
+      "cast",
+      340,
+      1.35
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "BOSSIER ORDER =|STRONGER URGE",
+     "at": "bossier",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 140,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": [
+       "smug",
+       [
+        "doubt",
+        "smug"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": -130,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "finish",
+        "angry"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      330,
+      1.1
+     ],
+     [
+      "doubt",
+      "cast",
+      340,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "I DOUBT YOU'D|FINISH THAT BOOK",
+     "at": "doubt",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "chapter",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": [
+       "smug",
+       [
+        "chapter",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      330,
+      1.4
+     ],
+     [
+      "end",
+      "table",
+      340,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "CHAPTER TEN.",
+     "at": "chapter",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "shrug",
+      "ex": [
+       "smile",
+       [
+        "guaranteed",
+        "think"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "guaranteed",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "NOT GUARANTEED",
+     "at": "guaranteed",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": -130,
+      "yaw": 0.5,
+      "pose": "point",
+      "ex": [
+       "angry",
+       [
+        "push",
+        "angry"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "rail",
+      "dx": 140,
+      "yaw": -0.4,
+      "pose": "crossed",
+      "ex": "angry",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "push",
+      "cast",
+      340,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "TOLD WHAT TO DO:|PUSH BACK",
+     "at": "push",
+     "tone": "dark",
+     "x": "@1"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "choice",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": -130,
+      "yaw": 0.5,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "rail",
+      "dx": 140,
+      "yaw": -0.4,
+      "pose": "cheer",
+      "ex": [
+       "joy",
+       [
+        "choose",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "GIVEN A CHOICE:|THEY CHOOSE",
+     "at": "choice",
+     "tone": "warm",
+     "x": "@1"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
