@@ -572,7 +572,7 @@
   ],
   [
    "punch",
-   "reason",
+   null,
    "wsAct",
    {
     "scene": "park",
