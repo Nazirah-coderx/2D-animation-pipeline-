@@ -1,0 +1,657 @@
+{
+ "id": "hidden-psych-actions",
+ "title": "The Hidden Psychology Behind Everyday Actions",
+ "youtube": {
+  "title": "The Hidden Psychology Behind Everyday Actions",
+  "description": "Two everyday habits with surprising psychology: copying other people's posture without noticing (the chameleon effect) and liking things more the more often you meet them (mere exposure).\n\nSources:\n- Chartrand & Bargh (1999), The chameleon effect: the perception-behavior link and social interaction, Journal of Personality and Social Psychology 76(6):893-910. People nonconsciously mimic others' postures, mannerisms and facial expressions; in one experiment, being mimicked made interactions smoother and increased liking: https://pubmed.ncbi.nlm.nih.gov/10402679/\n- Zajonc (1968), Attitudinal effects of mere exposure (university report version, 1965): repeated exposure to a stimulus tends to enhance attitude toward it: https://cdn.isr.umich.edu/pubFiles/historicPublications/Theattitudinaleffects_2360_.PDF\n\nThe line about a coworker you suddenly like is a light joke built on mere exposure, not a claim that familiarity explains every attraction."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Ever copy someone's posture without noticing? Or like a song more each time it plays? [0.3] Neither is random."
+  },
+  {
+   "id": "cham",
+   "text": "Psychologists call the first the chameleon effect: we unconsciously mimic others. [0.2] In one experiment, being mimicked made people like their partner more."
+  },
+  {
+   "id": "mere",
+   "text": "The song? Mere exposure. [0.2] The more often we encounter something, the more we tend to like it."
+  },
+  {
+   "id": "cow",
+   "text": "That coworker you suddenly like? [0.2] Maybe you've just seen them a lot."
+  },
+  {
+   "id": "end",
+   "text": "Your brain is quietly steering. [0.3] You just think you're driving."
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -130,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 140,
+      "sit": 1,
+      "yaw": -0.4,
+      "pose": "lapHands",
+      "pose2": "chin",
+      "poseAt": "copy",
+      "ex": [
+       "neutral",
+       [
+        "copy",
+        "surprised"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      330,
+      1.1
+     ],
+     [
+      "copy",
+      "table",
+      330,
+      1.25
+     ],
+     [
+      "end",
+      "table",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "SAME POSTURE?",
+     "at": "copy",
+     "tone": "warm",
+     "x": "@1"
+    }
+   }
+  ],
+  [
+   "hook",
+   "song",
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.1,
+      "pose": "cheer",
+      "ex": [
+       "smile",
+       [
+        "song",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "sofa",
+      330,
+      1.3
+     ],
+     [
+      "end",
+      "sofa",
+      340,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "SONG #20|ON REPEAT",
+     "at": "song",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "hook",
+   "Neither",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "Neither",
+        "surprised"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "NOT RANDOM",
+     "at": "Neither",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "cham",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "chameleon",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "chameleon",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "CHAMELEON|EFFECT",
+     "at": "chameleon",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "cham",
+   "unconsciously",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": -60,
+      "yaw": 0.5,
+      "pose": "hips",
+      "ex": "neutral",
+      "who": "blue"
+     },
+     {
+      "at": "aisle",
+      "dx": 240,
+      "yaw": -0.5,
+      "pose": "hips",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "COPYING WITHOUT|KNOWING",
+     "at": "unconsciously",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "cham",
+   "mimicked",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -120,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 130,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "mimicked",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "bench",
+      330,
+      1.15
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.45
+     ]
+    ],
+    "card": {
+     "text": "MIMICKED =|LIKED MORE",
+     "at": "mimicked",
+     "tone": "warm",
+     "x": "@1"
+    }
+   },
+   "whip"
+  ],
+  [
+   "mere",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "Mere",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      330,
+      1.3
+     ],
+     [
+      "end",
+      "table",
+      340,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "MERE|EXPOSURE",
+     "at": "Mere",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "mere",
+   "often",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.1,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "often",
+        "smile"
+       ],
+       [
+        "like",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "seat",
+      330,
+      1.3
+     ],
+     [
+      "end",
+      "seat",
+      340,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "MORE OFTEN =|MORE LIKED",
+     "at": "often",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "cow",
+   "coworker",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "neutral",
+       [
+        "suddenly",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "cooler",
+      "dx": -100,
+      "yaw": 0.5,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.05
+     ],
+     [
+      "suddenly",
+      "@0",
+      340,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      340,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "NEW FAVOURITE|COWORKER?",
+     "at": "coworker",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "cow",
+   "seen",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "seen",
+        "laugh"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "cooler",
+      "dx": -100,
+      "yaw": 0.5,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      340,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "JUST SEEN|THEM A LOT",
+     "at": "seen",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "end",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.1,
+      "pose": "hold",
+      "ex": [
+       "smug",
+       [
+        "think",
+        "smug"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.25
+     ],
+     [
+      "think",
+      "@0",
+      430,
+      1.8
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "YOUR BRAIN|IS STEERING",
+     "at": "steering",
+     "tone": "dark",
+     "x": "@0"
+    }
+   }
+  ]
+ ]
+}
