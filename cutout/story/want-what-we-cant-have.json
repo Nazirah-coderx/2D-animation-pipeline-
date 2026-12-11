@@ -1,0 +1,692 @@
+{
+ "id": "want-what-we-cant-have",
+ "title": "Why People Sometimes Want Something More When They Are Told They Cannot Have It",
+ "youtube": {
+  "title": "Why People Sometimes Want Something More When They Are Told They Cannot Have It",
+  "description": "When something seems limited or off-limits, we often value it more. The video explains scarcity and a classic cookie-jar experiment, and mentions reactance as a possible part of the story.\n\nSources:\n- Worchel, Lee & Adewole (1975), Effects of supply and demand on ratings of object value, Journal of Personality and Social Psychology 32(5):906-914. People rated cookies from a jar of 2 as more desirable than cookies from a jar of 10; cookies whose supply dropped from abundant to scarce were rated higher than constantly scarce ones; taste ratings showed no effects. The authors suggest psychological reactance as a possible mechanism: https://uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf\n- Brehm (1966), A Theory of Psychological Reactance (threats to freedom).\n\nThe 'fully booked restaurant' is an everyday illustration, not a study result. One 1975 lab study does not prove every restriction makes things more wanted; it is a well-known demonstration, and later work varies in how strongly effects show up."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Your friend says that restaurant is fully booked. [0.3] Suddenly, it's the only place you want."
+  },
+  {
+   "id": "b",
+   "text": "Psychologists point to scarcity: when something seems limited, we tend to value it more."
+  },
+  {
+   "id": "c",
+   "text": "In a classic 1975 experiment, people rated cookies from a nearly empty jar as more desirable than the same cookies from a full one. [0.2] Not tastier, though. Just more wanted."
+  },
+  {
+   "id": "d",
+   "text": "Cookies that went from plenty to few were rated even higher."
+  },
+  {
+   "id": "e",
+   "text": "Researchers also suggest reactance may play a part: being told no can feel like a threat to your freedom to choose."
+  },
+  {
+   "id": "f",
+   "text": "So pause before chasing. [0.2] Ask: do I want it, or just want what's hard to get?"
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -420,
+      "yaw": 0.5,
+      "pose": "idle",
+      "ex": [
+       "worried",
+       [
+        "restaurant",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": -220,
+      "yaw": 0.5,
+      "pose": "idle",
+      "ex": "unsure",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 100,
+      "yaw": -0.6,
+      "pose": "crossed",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.0
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.3
+     ]
+    ],
+    "card": {
+     "text": "FULLY BOOKED",
+     "at": "fully",
+     "tone": "dark",
+     "x": "@2"
+    }
+   }
+  ],
+  [
+   "a",
+   "only",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -300,
+      "yaw": 0.2,
+      "pose": "hips",
+      "ex": [
+       "sad",
+       [
+        "only",
+        "smug"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "MUST EAT|HERE.",
+     "at": "only",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "scarcity",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "scarcity",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "SCARCITY",
+     "at": "scarcity",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "limited",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "produce",
+      "dx": -120,
+      "yaw": 0.4,
+      "pose": "cheer",
+      "ex": "joy",
+      "who": "purple"
+     },
+     {
+      "at": "produce",
+      "dx": 140,
+      "yaw": -0.4,
+      "pose": "point",
+      "ex": [
+       "surprised",
+       [
+        "value",
+        "angry"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "ONLY 2 LEFT!",
+     "at": "limited",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "classic",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "blue"
+     },
+     {
+      "at": "desks",
+      "dx": -400,
+      "yaw": 0.6,
+      "pose": "point",
+      "talk": 1,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "1975 COOKIE|JAR STUDY",
+     "at": "classic",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "nearly",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "nearly",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "JAR OF 2:|MORE DESIRABLE",
+     "at": "nearly",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "tastier",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "think",
+       [
+        "tastier",
+        "smug"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "NOT TASTIER,|JUST MORE WANTED",
+     "at": "tastier",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": -120,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": [
+       "joy",
+       [
+        "plenty",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "counter",
+      "dx": 260,
+      "yaw": -0.6,
+      "pose": "hold",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "plenty",
+      "cast",
+      340,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "PLENTY, THEN FEW:|WANTED MORE",
+     "at": "plenty",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "reactance",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      330,
+      1.3
+     ],
+     [
+      "end",
+      "table",
+      340,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "REACTANCE?",
+     "at": "reactance",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "freedom",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -80,
+      "yaw": 0.5,
+      "pose": "crossed",
+      "ex": [
+       "angry",
+       [
+        "freedom",
+        "angry"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 300,
+      "yaw": -0.6,
+      "pose": "point",
+      "talk": 1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "NO FEELS LIKE|A LOST CHOICE",
+     "at": "freedom",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.1,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "pause",
+        "think"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "PAUSE BEFORE|CHASING",
+     "at": "pause",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "hard",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": [
+       "think",
+       [
+        "hard",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "WANT IT,|OR JUST HARD TO GET?",
+     "at": "hard",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
