@@ -62,6 +62,11 @@ live traffic, window light shafts, lamp glows (night = multiply + glows). Portra
 - Check with `STORY=<id> SCALE=.5 node cutout/render.mjs stills <dir> t1 t2 ...`; make a wide story (`"format":"wide"`) and a portrait copy.
 - Worked example: `story/likinggap-world.json` (landscape) and `likinggap-world-p.json` (portrait).
 
+More locations (`scene-more.js`, same `wsAct` shot, use these instead of repeating street/living/kitchen):
+- Rooms: `cafe` {counter 700, table 1900, window 3000, door 3700, menu}, `restaurant` {booth 900, table 2100, bar 3000, kitchen 3600, window 1500}, `office` {desk 800, printer 1300, cooler 1700, board 2500, window 3300, door 100}, `classroom` {teacher 700, board 1300, desks 2500, window 3300, door 100}, `library` {shelves 800, table 1900, desk 2800, window 3200, door 3800}, `gym` {mirror 1000, bench 1900, treadmill 2400, rack 3300, door 3900}, `subway` (moving tunnel lights; seat 1000, pole 1700, door 2300, window 3200), `market` {fridge 400, aisle 1000, produce 2200, checkout 3200, door 3900}.
+- Outdoor (default tod `day`): `park` {bench 1500, fountain 2600, bench2 3500, tree 500, lamp 3000}, `beach` {palm 600, umbrella 1400, towel 1850, sea 2400, umbrella2 3300}, `rooftop` {tank 500, rail 1500, bench 2000, ac 2550, door 3400}.
+- Add a new room by adding a `WROOMS` entry (data: wall colour/pattern brick|panel|stripe|tile|plain, floor wood|tile|carpet|checker, items `[kind, x, back|mid|fg|wall|floor, opts]`) and, if needed, props in `WPROP`/`WALLP`. Vary the location from shot to shot and from script to script.
+
 The older flat-sprite shots (`czStop`, `czWalk`, ... in `shots-cozy.js`, art in `cutout/art/cozy/`,
 `story/cozytest.json`, `story/likinggap.json`) are superseded by the doodle cast and kept only for
 reference.

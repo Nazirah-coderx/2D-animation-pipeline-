@@ -4,10 +4,10 @@
 'use strict';
 {
 const WTC = .82, WV = k => 130 * k / (.55 * WTC);        // walk cycle seconds and the ground speed that matches the stride
-const WSCENES = {}, WROOMKINDS = ['living', 'kitchen', 'bedroom', 'lab', 'dorm'];
+const WSCENES = {}, WROOMKINDS = Object.keys(WROOMS);
 const sc = (name, tod) => {
   const k = name + tod; if (WSCENES[k]) return WSCENES[k];
-  return WSCENES[k] = name === 'street' ? streetScene(tod) : WROOMKINDS.includes(name) ? roomScene(name, tod) : name === 'road' ? roadScene(tod) : name === 'car' ? carScene(tod) : streetScene(tod);
+  return WSCENES[k] = name === 'street' ? streetScene(tod) : WROOMKINDS.includes(name) ? roomScene(name, tod) : OUTKINDS.includes(name) ? outdoorScene(name, tod) : name === 'road' ? roadScene(tod) : name === 'car' ? carScene(tod) : streetScene(tod);
 };
 function carDraw(c, o, t, tod) { const x = o.x0 + (o.v || 520) * t, s = o.s || 1.8, y = FLR + (o.y === undefined ? 190 : o.y); c.save(); carSide(c, x, y, s * CK / .92, o.col || '#d8504a', 1, { lights: tod === 'night' || tod === 'dusk', spin: t * 30 * ((o.v || 520) / 520), riders: o.riders, exs: o.exs, bob: t * 2 }); c.restore(); }
 const SPX = WIDE ? 1 : .78;                               // portrait packs people closer
@@ -56,7 +56,7 @@ function wsCard(c, cam, cd, pop, cast, place, target, t) {
 // ---- the general shot ---------------------------------------------------------------------------------------
 SHOT_LIBRARY.wsAct = {
   draw(c, t, d, T) {
-    const p = T.p, S = sc(p.scene || 'street', p.tod || (WROOMKINDS.includes(p.scene) ? 'indoorWarm' : 'dusk')), at = S.at || {};
+    const p = T.p, S = sc(p.scene || 'street', p.tod || (WROOMKINDS.includes(p.scene) ? 'indoorWarm' : OUTKINDS.includes(p.scene) ? 'day' : 'dusk')), at = S.at || {};
     // where is each person at time tt (walkers move, others stay)
     const place = (m, tt) => {
       const sit = m.sit ? 1 : 0, bx = m.x !== undefined ? m.x : (at[m.at] !== undefined ? at[m.at] : p.cx || 1400) + (m.dx || 0) * SPX;

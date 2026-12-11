@@ -107,6 +107,7 @@ function wallPlate(g, R, k) {
   g.fillStyle = R.wall; g.fillRect(WRM.x0, y0, WRM.x1 - WRM.x0, y1 - y0);
   if (R.pat === 'stripe') { g.fillStyle = wlight(R.wall, .22); for (let x = WRM.x0; x < WRM.x1; x += 90) g.fillRect(x, y0, 44, y1 - y0); }
   if (R.pat === 'tile') { g.strokeStyle = wdark(R.wall, .18); g.lineWidth = 2; g.globalAlpha = .5; for (let x = WRM.x0; x < WRM.x1; x += 70) { g.beginPath(); g.moveTo(x, FLR - 760); g.lineTo(x, y1); g.stroke(); } for (let y = FLR - 760; y < y1; y += 70) { g.beginPath(); g.moveTo(WRM.x0, y); g.lineTo(WRM.x1, y); g.stroke(); } g.globalAlpha = 1; }
+  if (typeof morePattern === 'function') morePattern(g, R, y0, y1);
   // lower wainscot + skirting + soft shadow where wall meets floor
   const wain = rmY() - 150 * CK; g.fillStyle = wdark(R.wall, .1); g.fillRect(WRM.x0, wain, WRM.x1 - WRM.x0, y1 - wain); wline(g, [[WRM.x0, wain], [WRM.x1, wain]], 3, wdark(R.wall, .5), .7);
   WRR(g, WRM.x0, y1 - 44 * CK, WRM.x1 - WRM.x0, 44 * CK, wlight(R.wall, .6), { r: 0 });
@@ -119,6 +120,7 @@ function floorPlate(g, R, k) {
   if (R.floor === 'wood') { for (let y = y0; y < y1; y += 46) { g.beginPath(); g.moveTo(WRM.x0, y); g.lineTo(WRM.x1, y); g.stroke(); const row = Math.floor((y - y0) / 46); for (let x = WRM.x0 + (row % 2) * 120 + hash(row) * 60; x < WRM.x1; x += 260) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 46); g.stroke(); } } }
   else if (R.floor === 'tile') { for (let y = y0; y < y1; y += 78) { g.beginPath(); g.moveTo(WRM.x0, y); g.lineTo(WRM.x1, y); g.stroke(); } for (let x = WRM.x0; x < WRM.x1; x += 120) { g.beginPath(); g.moveTo(x, y0); g.lineTo(x, y1); g.stroke(); } }
   else { g.globalAlpha = .12; for (let i = 0; i < 700; i++) fill(g, circle(WRM.x0 + hash(i) * (WRM.x1 - WRM.x0), y0 + hash(i + 1) * (y1 - y0), 1 + hash(i + 2) * 3), '#ffffff'); }
+  if (typeof moreFloor === 'function') moreFloor(g, R, y0, y1);
   g.globalAlpha = 1; g.fillStyle = vgrad(g, y0, y0 + 90, [[0, 'rgba(10,6,20,.3)'], [1, 'rgba(10,6,20,0)']]); g.fillRect(WRM.x0, y0, WRM.x1 - WRM.x0, 90);
   for (const [kind, x, lay, o] of R.items) if (lay === 'floor') rmUnit(g, x, FLR - 40 * CK, 1, () => WPROP[kind](g, o));
 }
@@ -136,7 +138,11 @@ function roomScene(kind, tod) {
     if (!night) layer(c, cam, 1, () => { const wx = R.at.window; if (wx === undefined) return; c.save(); c.globalCompositeOperation = 'lighter'; const a = .1 + .03 * Math.sin(t * .6);
       const gr = c.createLinearGradient(wx, yWall - 300, wx - 300, FLR + 200); gr.addColorStop(0, `rgba(255,236,190,${a * 2})`); gr.addColorStop(1, 'rgba(255,236,190,0)'); c.fillStyle = gr; c.beginPath(); c.moveTo(wx - 170, yWall - 330); c.lineTo(wx + 170, yWall - 330); c.lineTo(wx + 70 - 480, FLR + 240); c.lineTo(wx - 170 - 440, FLR + 240); c.fill(); c.restore(); });
   };
-  const mid = (c, cam, t) => layer(c, cam, 1, () => wplate(key + 'm', [WRM.x0, FLR - 1000, WRM.x1, FLR + 80], .6, g => propPlate(g, R, 'mid', FLR - 6 * CK), tintO)(c));
+  const live = (c, cam, t) => { if (R.live !== 'subway') return; layer(c, cam, .88, () => { const s = yWall - ly(.88, yWall), by = yWall + 30 - 30 * CK - s;
+    for (const [kind, x, lay, o] of R.items) if (kind === 'subwin') { const w = o.w, h = o.h, top = by - (o.up * CK) - h * CK, hh = h * CK, ww = w * CK, x0 = x - ww / 2; c.save(); c.beginPath(); c.rect(x0, top, ww, hh); c.clip();
+      c.fillStyle = '#0e1424'; c.fillRect(x0, top, ww, hh); for (let i = 0; i < 8; i++) { const lx = x0 + ((((i * 190 - t * 1100) % 1500) + 1500) % 1500) - 200; c.fillStyle = 'rgba(255,230,160,.85)'; c.fillRect(lx, top + hh * .28, 110, 10); c.fillStyle = 'rgba(255,230,160,.25)'; c.fillRect(lx - 80, top + hh * .28 - 2, 300, 14); }
+      for (let i = 0; i < 5; i++) { const lx = x0 + ((((i * 330 - t * 640) % 1500) + 1500) % 1500) - 200; c.fillStyle = 'rgba(90,120,200,.55)'; c.fillRect(lx, top + hh * .65, 60, 6); } c.restore(); } }); };
+  const mid = (c, cam, t) => { live(c, cam, t); layer(c, cam, 1, () => wplate(key + 'm', [WRM.x0, FLR - 1000, WRM.x1, FLR + 80], .6, g => propPlate(g, R, 'mid', FLR - 6 * CK), tintO)(c)); };
   const front = (c, cam, t) => {
     layer(c, cam, 1.28, () => wplate(key + 'g', [WRM.x0 * 1.3, ly(1.28, FLR - 1200), WRM.x1 * 1.3, ly(1.28, FLR + 700)], .5, g => { for (const [kind, x, l, o] of R.items) if (l === 'fg') rmUnit(g, x * 1.28, ly(1.28, FLR + 560), 1.4, () => WPROP[kind](g, o)); }, [['#10081c', .3], ...tintO])(c));
     if (night) layer(c, cam, 1, () => { c.save(); c.globalCompositeOperation = 'multiply'; c.fillStyle = '#6a78b4'; c.fillRect(cam.x - W * 2, cam.y - H * 2, W * 4, H * 4); c.restore();
