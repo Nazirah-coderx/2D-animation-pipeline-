@@ -1,0 +1,740 @@
+{
+ "id": "why-people-behave",
+ "title": "Why People Behave the Way They Do",
+ "youtube": {
+  "title": "Why People Behave the Way They Do",
+  "description": "Past experiences, emotions, insecurities and beliefs all shape how people act. Before you label someone, ask what happened to them, not what's wrong with them.\n\nThe examples in the video (a criticized child, a tired person, a bragger, someone who expects people to leave) are illustrations of common ideas, not diagnoses, and nobody's behaviour has a single cause. Explaining behaviour does not excuse harm.\n\nSources:\n- Gilbert & Malone (1995), The Correspondence Bias, Psychological Bulletin 117(1):21-38 (the tendency to infer people's enduring dispositions from behaviour that the situation can fully explain; also called the fundamental attribution error): https://scholar.harvard.edu/files/danielgilbert/files/gilbert__malone_correspondence_bias.pdf\n\nOnly the opening claim ('we blame personality and forget the situation') is drawn from research. The four causes are general, widely taught ideas, not findings from a specific study I verified."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Someone snaps at you, and you think: rude person. [0.3] Research shows we blame personality and forget the situation."
+  },
+  {
+   "id": "past",
+   "text": "Behaviour has roots. [0.2] A kid who was always criticized may grow into an adult who hates feedback."
+  },
+  {
+   "id": "emo",
+   "text": "Emotions drive it too. [0.2] Scared or exhausted people often sound angry."
+  },
+  {
+   "id": "ins",
+   "text": "Insecurity gets loud. [0.2] The constant bragger may simply fear not being enough."
+  },
+  {
+   "id": "bel",
+   "text": "Beliefs steer the rest. [0.2] Think everyone leaves eventually? You'll push people away first."
+  },
+  {
+   "id": "end",
+   "text": "It doesn't excuse bad behaviour. [0.3] But it explains it. [0.3] Ask: what happened to them, not what's wrong with them?"
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": [
+       "surprised",
+       [
+        "rude",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "desk",
+      "dx": 250,
+      "yaw": -0.7,
+      "pose": "point",
+      "ex": "angry",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.05
+     ],
+     [
+      "rude",
+      "cast",
+      340,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "WHAT A|RUDE PERSON",
+     "at": "rude",
+     "tone": "dark",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "hook",
+   "Research",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "forget",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "forget",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "BLAME THE PERSON,|FORGET THE SITUATION",
+     "at": "Research",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "past",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": -60,
+      "sit": 1,
+      "k": 0.72,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": [
+       "sad",
+       [
+        "criticized",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "desks",
+      "dx": -400,
+      "yaw": 0.6,
+      "pose": "point",
+      "talk": 1,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      300,
+      1.1
+     ],
+     [
+      "criticized",
+      "cast",
+      320,
+      1.45
+     ],
+     [
+      "end",
+      "cast",
+      320,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "ALWAYS|CRITICIZED",
+     "at": "criticized",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "past",
+   "grow",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -120,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "crossed",
+      "ex": [
+       "angry",
+       [
+        "feedback",
+        "angry"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 150,
+      "sit": 1,
+      "yaw": -0.4,
+      "pose": "open",
+      "talk": 1,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.15
+     ],
+     [
+      "end",
+      "@0",
+      340,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "HATES|FEEDBACK",
+     "at": "grow",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "emo",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.1,
+      "pose": "hold",
+      "ex": [
+       "sleepy",
+       [
+        "sound",
+        "angry"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "seat",
+      330,
+      1.3
+     ],
+     [
+      "end",
+      "seat",
+      340,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "SCARED.|EXHAUSTED.",
+     "at": "Scared",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "ins",
+   null,
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": 100,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": [
+       "smug",
+       [
+        "bragger",
+        "laugh"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "mirror",
+      "dx": -200,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": "unsure",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "@0",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "LOUD",
+     "at": "Insecurity",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "ins",
+   "fear",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": 0,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": [
+       "worried",
+       [
+        "fear",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "AFRAID OF|NOT ENOUGH",
+     "at": "fear",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "bel",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 100,
+      "yaw": -0.6,
+      "pose": "crossed",
+      "ex": [
+       "sad",
+       [
+        "leaves",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "rail",
+      "dx": -200,
+      "yaw": 0.7,
+      "pose": "open",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.05
+     ],
+     [
+      "leaves",
+      "cast",
+      340,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "EVERYONE|LEAVES",
+     "at": "leaves",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "bel",
+   "push",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 60,
+      "yaw": -0.8,
+      "pose": "point",
+      "ex": [
+       "angry",
+       [
+        "push",
+        "angry"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "rail",
+      "dx": -220,
+      "yaw": 0.7,
+      "pose": "shrug",
+      "ex": "surprised",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.15
+     ],
+     [
+      "end",
+      "@0",
+      340,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "PUSH THEM|AWAY FIRST",
+     "at": "push",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "end",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 140,
+      "sit": 1,
+      "yaw": -0.4,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "explains",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "table",
+      "dx": -130,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "explains",
+      "cast",
+      340,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "EXPLAINS,|NOT EXCUSES",
+     "at": "explains",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "end",
+   "happened",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -120,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     },
+     {
+      "at": "bench",
+      "dx": 130,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "bench",
+      330,
+      1.15
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "WHAT HAPPENED|TO THEM?",
+     "at": "happened",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "end",
+   "wrong",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": [
+       "think",
+       [
+        "wrong",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "NOT WHAT'S WRONG|WITH THEM",
+     "at": "wrong",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
