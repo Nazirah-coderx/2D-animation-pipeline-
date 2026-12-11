@@ -1,0 +1,598 @@
+{
+ "id": "nice-not-liked-2",
+ "title": "Why Some People Act Nice But Don't Actually Like You",
+ "youtube": {
+  "title": "Why Some People Act Nice But Don't Actually Like You",
+  "description": "Someone smiles at you every day, yet you never get the invite. A short, funny look at why polite behavior is not proof of liking, and what to watch instead.\n\nSources:\n- Ekman (1993), Facial Expression and Emotion, American Psychologist (display rules: culture-specific prescriptions about who can show which emotions, to whom, and when): https://sanlab.psych.ucla.edu/wp-content/uploads/sites/31/2016/03/Ekman-American_Psychologist_1993.pdf\n- Krumhuber & Manstead (2009), Can Duchenne smiles be feigned? Emotion 9(6): https://orca.cardiff.ac.uk/id/eprint/11589/\n\nThe advice to watch actions over faces is a common-sense takeaway, not a tested rule."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Someone smiles at you daily. [0.2] Compliments your sweater. [0.2] Laughs at your jokes. [0.3] Yet you were never invited to the party."
+  },
+  {
+   "id": "rules",
+   "text": "Psychologists call them display rules: social rules about which feelings to show, and when. [0.3] Politeness often wins."
+  },
+  {
+   "id": "smile",
+   "text": "And a smile proves little. [0.3] One study found people can produce the eye crinkling smile on request."
+  },
+  {
+   "id": "watch",
+   "text": "So watch actions, not faces. [0.3] Do they make plans? [0.2] Do they show up?"
+  },
+  {
+   "id": "end",
+   "text": "Because being nice is free. [0.3] Showing up costs a Saturday."
+  }
+ ],
+ "shots": [
+  [
+   "hook",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 300,
+      "yaw": -0.9,
+      "pose": "wave",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": -80,
+      "yaw": 0.9,
+      "pose": "idle",
+      "ex": [
+       "smile",
+       [
+        "Yet",
+        "unsure"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "x": 2300,
+      "walk": true,
+      "dir": -1,
+      "z": -1,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.0
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.3
+     ]
+    ]
+   }
+  ],
+  [
+   "hook",
+   "Compliments",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 330,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "hp": -0.04,
+      "who": "purple"
+     },
+     {
+      "at": "counter",
+      "dx": 40,
+      "yaw": 0.4,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "NICE|SWEATER!",
+     "at": "Compliments",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "hook",
+   "never",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "laugh",
+      "who": "gray"
+     },
+     {
+      "at": "table",
+      "dx": 150,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     },
+     {
+      "at": "booth",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "who": "n3"
+     },
+     {
+      "at": "bar",
+      "dx": 100,
+      "yaw": -0.7,
+      "pose": "idle",
+      "ex": [
+       "smile",
+       [
+        "invited",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      320,
+      1.0
+     ],
+     [
+      "Yet",
+      "table",
+      320,
+      1.1
+     ],
+     [
+      "invited",
+      "bar",
+      320,
+      1.25
+     ],
+     [
+      "end",
+      "bar",
+      340,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "NO INVITE.",
+     "at": "invited",
+     "tone": "dark",
+     "x": "@3"
+    }
+   },
+   "whip"
+  ],
+  [
+   "rules",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "display",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "display",
+      "board",
+      350,
+      1.35
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "DISPLAY|RULES",
+     "at": "display",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "rules",
+   "Politeness",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -20,
+      "sit": 1,
+      "yaw": 0.1,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "Politeness",
+        "smug"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "cooler",
+      "dx": -60,
+      "yaw": 0.5,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "desk",
+      320,
+      1.5
+     ],
+     [
+      "end",
+      "desk",
+      330,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "POLITE MODE:|ON",
+     "at": "Politeness",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "smile",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "lapHands",
+      "ex": [
+       "smile",
+       [
+        "produce",
+        "smug"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      320,
+      1.4
+     ],
+     [
+      "proves",
+      "@0",
+      340,
+      1.9
+     ],
+     [
+      "end",
+      "@0",
+      340,
+      2.3
+     ]
+    ],
+    "card": {
+     "text": "SMILES PROVE|LITTLE",
+     "at": "proves",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "watch",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "who": "blue",
+      "at": "seat",
+      "dx": -60,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": [
+       "unsure",
+       [
+        "make",
+        "unsure"
+       ]
+      ]
+     },
+     {
+      "who": "purple",
+      "at": "seat",
+      "dx": 190,
+      "yaw": -0.8,
+      "pose": "wave",
+      "ex": "smile"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "seat",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "seat",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "ANY PLANS?",
+     "at": "make",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "watch",
+   "show",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -420,
+      "yaw": 0.6,
+      "pose": "wave",
+      "ex": "joy",
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "bench",
+      "dx": 100,
+      "yaw": -0.4,
+      "pose": "cheer",
+      "ex": "laugh",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "bench",
+      330,
+      0.95
+     ],
+     [
+      "show",
+      "cast",
+      330,
+      1.2
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "SHOWS UP",
+     "at": "show",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "end",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1400,
+      "walk": true,
+      "ex": "smile",
+      "who": "blue"
+     },
+     {
+      "x": 1650,
+      "walk": true,
+      "ex": "joy",
+      "who": "gray"
+     },
+     {
+      "x": 4100,
+      "walk": true,
+      "dir": -1,
+      "pose": "wave",
+      "ex": "smile",
+      "z": -1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.0
+     ],
+     [
+      "Showing",
+      "cast",
+      330,
+      1.0
+     ],
+     [
+      "end",
+      "cast",
+      350,
+      1.45
+     ]
+    ],
+    "track": 0,
+    "lead": 60,
+    "card": {
+     "text": "SHOWING UP|COSTS A SATURDAY",
+     "at": "Showing",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
