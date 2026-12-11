@@ -1,0 +1,546 @@
+{
+ "id": "real-behaviour",
+ "title": "Understanding People's Real Behavior",
+ "youtube": {
+  "title": "Understanding People's Real Behavior",
+  "description": "What people say and what they do can differ, and repeated behaviour is usually more telling than promises.\n\nSources:\n- LaPiere (1934), Attitudes vs. Actions, Social Forces 13(2):230-237. In the 1930s LaPiere travelled with a Chinese couple to 251 hotels and restaurants; they were turned away once. Six months later, of the 128 establishments that answered his mailed question, 92% said they would not accept Chinese guests. The study is famous but has real limits (it relied on LaPiere's own observations, and the setup was informal): https://en.wikipedia.org/wiki/Richard_LaPiere\n- Ouellette & Wood (1998), Habit and intention in everyday life: the multiple processes by which past behavior predicts future behavior, Psychological Bulletin. Well-practiced behaviour in stable contexts tends to repeat through habit; otherwise intentions matter more: https://core.ac.uk/display/109434763\n\nThe 'always late friend' is an everyday illustration, not a study result. Past behaviour predicts future behaviour on average, not for every person every time."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Words are cheap. [0.2] In a famous 1930s study, nearly every hotel and restaurant served a Chinese couple. [0.2] Later, most owners who replied said they wouldn't."
+  },
+  {
+   "id": "b",
+   "text": "Saying and doing can differ. [0.2] That study had limits, but the lesson holds."
+  },
+  {
+   "id": "c",
+   "text": "Habits are predictable. [0.2] Behaviour repeated in the same setting tends to repeat. The friend who's always late will likely be late again."
+  },
+  {
+   "id": "d",
+   "text": "So weigh promises less, and records more. [0.3] Intentions are a mood. Behaviour is a pattern."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.1,
+      "pose": "open",
+      "ex": [
+       "smug",
+       [
+        "famous",
+        "neutral"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "desk",
+      330,
+      1.5
+     ],
+     [
+      "end",
+      "desk",
+      340,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "WORDS ARE CHEAP",
+     "at": "Words",
+     "tone": "dark",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "nearly",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -380,
+      "yaw": 0.5,
+      "pose": "wave",
+      "ex": "smile",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": -160,
+      "yaw": 0.5,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 140,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.0
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.3
+     ]
+    ],
+    "card": {
+     "text": "NEARLY EVERY PLACE|SERVED THEM",
+     "at": "nearly",
+     "tone": "warm",
+     "x": "@1"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "replied",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "hold",
+      "who": "n1"
+     },
+     {
+      "at": "desk",
+      "dx": 300,
+      "yaw": -0.6,
+      "pose": "think",
+      "ex": "worried",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "LATER, BY MAIL:|MOST SAID NO",
+     "at": "replied",
+     "tone": "dark",
+     "x": "@1"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "differ",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "differ",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "SAYING vs|DOING",
+     "at": "Saying",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "limits",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": [
+       "smile",
+       [
+        "lesson",
+        "joy"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      330,
+      1.3
+     ],
+     [
+      "end",
+      "table",
+      340,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "OLD STUDY,|REAL LIMITS",
+     "at": "limits",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "who": "purple",
+      "x": 1000,
+      "walk": true,
+      "ex": "smile"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.3
+     ]
+    ],
+    "track": 0,
+    "lead": 80,
+    "card": {
+     "text": "SAME SETTING,|SAME HABIT",
+     "at": "Habits",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "late",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": [
+       "unsure",
+       [
+        "likely",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "sofa",
+      "dx": 330,
+      "yaw": -0.8,
+      "pose": "wave",
+      "ex": [
+       "joy",
+       [
+        "late",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.0
+     ],
+     [
+      "likely",
+      "cast",
+      340,
+      1.25
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "ALWAYS LATE?|PROBABLY AGAIN",
+     "at": "likely",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 140,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": [
+       "smug",
+       [
+        "promises",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": -130,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "unsure",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      330,
+      1.1
+     ],
+     [
+      "promises",
+      "cast",
+      340,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "PROMISES",
+     "at": "promises",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "Behaviour",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.1,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "Behaviour",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "BEHAVIOUR IS|A PATTERN",
+     "at": "Behaviour",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
