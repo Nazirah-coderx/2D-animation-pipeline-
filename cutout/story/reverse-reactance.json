@@ -1,0 +1,884 @@
+{
+ "id": "reverse-reactance",
+ "title": "How Reverse Psychology Triggers Psychological Reactance",
+ "youtube": {
+  "title": "How Reverse Psychology Triggers Psychological Reactance",
+  "description": "Why does a 'wet paint' sign make you want to touch the wall? Psychological reactance: when we feel our freedom to choose is being limited, we want it back, and reverse psychology tries to use that.\n\nSources:\n- Brehm (1966), A Theory of Psychological Reactance (origin of the idea). Steindl, Jonas, Sittenthaler, Traut-Mattausch & Greenberg (2015), Understanding Psychological Reactance: New Developments and Findings, Zeitschrift fur Psychologie 223(4):205-214 (reactance as the processes activated by threats to freedom): https://pubmed.ncbi.nlm.nih.gov/27453805/\n- Overview of reactance (via Wikipedia, citing Silvia 2005 and Miller et al. 2007): reactance tends to be stronger when the threatened freedom is important to the person and when pressure is heavy; the 'boomerang effect' means banning or threatening a behaviour can increase it; trait reactance differs between people; low-controlling language and emphasising choice tend to reduce it: https://en.wikipedia.org/wiki/Reactance_(psychology)\n\nThe wet paint sign, the roommate's leftovers and the 'do not lean' sign are jokes and everyday illustrations, not study results. Reverse psychology is not guaranteed to work, and I found no data on how often it does."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Why does a wet paint sign make you want to touch the wall?"
+  },
+  {
+   "id": "b",
+   "text": "It's called reactance. [0.2] When you feel someone is limiting your freedom to choose, you want that freedom back."
+  },
+  {
+   "id": "c",
+   "text": "The fastest way to get it back? Do exactly what you were told not to. [0.2] That's why reverse psychology can work."
+  },
+  {
+   "id": "d",
+   "text": "It hits harder when the freedom matters to you, or the order sounds bossy."
+  },
+  {
+   "id": "e",
+   "text": "Roommate: don't touch my leftovers. [0.3] Your stomach: challenge accepted."
+  },
+  {
+   "id": "f",
+   "text": "Nobody has ever respected a do not lean sign. [0.2] It's practically an invitation."
+  },
+  {
+   "id": "g",
+   "text": "It isn't guaranteed, and people differ. [0.2] But offering choices beats giving orders."
+  },
+  {
+   "id": "h",
+   "text": "Orders create rebels. [0.3] Options create cooperation."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": [
+       "neutral",
+       [
+        "touch",
+        "smug"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "touch",
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "WET PAINT|DO NOT TOUCH",
+     "at": "wet",
+     "tone": "warm",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "touch",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": [
+       "smug",
+       [
+        "touch",
+        "laugh"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.8
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.2
+     ]
+    ],
+    "card": {
+     "text": "(TOUCHES IT.)",
+     "at": "touch",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "called",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "called",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "REACTANCE",
+     "at": "called",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "limiting",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -130,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "crossed",
+      "ex": [
+       "angry",
+       [
+        "limiting",
+        "angry"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 150,
+      "sit": 1,
+      "yaw": -0.4,
+      "pose": "point",
+      "talk": 1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "FREEDOM|LIMITED",
+     "at": "limiting",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "want",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -130,
+      "sit": 1,
+      "yaw": 0.1,
+      "pose": "open",
+      "ex": [
+       "angry",
+       [
+        "want",
+        "angry"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      350,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      350,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "GIVE IT|BACK!",
+     "at": "want",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "fastest",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hips",
+      "ex": [
+       "smug",
+       [
+        "exactly",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.3
+     ],
+     [
+      "exactly",
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "DOES EXACTLY|WHAT WAS BANNED",
+     "at": "exactly",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "reverse",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": -130,
+      "yaw": 0.5,
+      "pose": "open",
+      "ex": [
+       "smug",
+       [
+        "work",
+        "smug"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "rail",
+      "dx": 140,
+      "yaw": -0.4,
+      "pose": "crossed",
+      "ex": "unsure",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.35
+     ]
+    ],
+    "card": {
+     "text": "REVERSE|PSYCHOLOGY",
+     "at": "reverse",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -40,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "crossed",
+      "ex": [
+       "angry",
+       [
+        "bossy",
+        "angry"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "desk",
+      "dx": 300,
+      "yaw": -0.6,
+      "pose": "point",
+      "talk": 1,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.05
+     ],
+     [
+      "matters",
+      "cast",
+      340,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "BOSSY ORDER =|BIGGER PUSHBACK",
+     "at": "bossy",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "fridge",
+      "dx": 300,
+      "yaw": -0.7,
+      "pose": "point",
+      "ex": "angry",
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "fridge",
+      "dx": -40,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": [
+       "smug",
+       [
+        "challenge",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "DON'T TOUCH|MY LEFTOVERS",
+     "at": "touch",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "challenge",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "fridge",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": [
+       "smug",
+       [
+        "challenge",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "CHALLENGE|ACCEPTED",
+     "at": "challenge",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.1,
+      "pose": "hold",
+      "ex": [
+       "smug",
+       [
+        "practically",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "pole",
+      "dx": 100,
+      "yaw": -0.5,
+      "pose": "crossed",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "seat",
+      330,
+      1.2
+     ],
+     [
+      "practically",
+      "seat",
+      340,
+      1.5
+     ],
+     [
+      "end",
+      "seat",
+      340,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "DO NOT LEAN",
+     "at": "respected",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "shrug",
+      "ex": [
+       "smile",
+       [
+        "guaranteed",
+        "think"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "guaranteed",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "NOT GUARANTEED",
+     "at": "guaranteed",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "offering",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 140,
+      "sit": 1,
+      "yaw": -0.4,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "offering",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "table",
+      "dx": -130,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "OFFER CHOICES",
+     "at": "offering",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.1,
+      "pose": "crossed",
+      "ex": [
+       "angry",
+       [
+        "rebels",
+        "angry"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "rebels",
+      "@0",
+      430,
+      1.8
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "ORDERS =|REBELS",
+     "at": "rebels",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "Options",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": -140,
+      "yaw": 0.5,
+      "pose": "cheer",
+      "ex": "joy",
+      "who": "blue"
+     },
+     {
+      "at": "towel",
+      "dx": 140,
+      "yaw": -0.4,
+      "pose": "cheer",
+      "ex": "laugh",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      330,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      340,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "OPTIONS =|COOPERATION",
+     "at": "Options",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
