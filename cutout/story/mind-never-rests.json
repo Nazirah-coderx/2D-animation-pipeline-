@@ -1,0 +1,572 @@
+{
+ "id": "mind-never-rests",
+ "title": "Why Your Mind Never Seems to Rest Anymore",
+ "youtube": {
+  "title": "Why Your Mind Never Seems to Rest Anymore",
+  "description": "You're exhausted, lying in bed, and your brain opens fourteen tabs. Why a resting body doesn't mean a resting mind, and one small thing that may help.\n\nSources:\n- Killingsworth & Gilbert (2010), A wandering mind is an unhappy mind, Science 330:932. An iPhone app asked 2,250 volunteers at random moments what they were doing and thinking; minds wandered about 46.9% of the time, and mind-wandering was linked to lower happiness (the authors' time-lag analysis suggested it tended to come before unhappiness): https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/\n- Masicampo & Baumeister (2011), Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals, Journal of Personality and Social Psychology 101(4):667-683. Making a specific plan for an unfinished goal freed up mental resources for other pursuits: https://www.psychologytoday.com/us/blog/dont-delay/201111/the-power-of-a-plan (summary; the paper's abstract is on PubMed 21688924)\n\nThe fourteen tabs line and the bedroom scene are an everyday illustration, not a study result. A mind that never rests can also be a sign of anxiety, stress or sleep problems; if it is affecting your life, talking to a doctor or therapist is worthwhile. This video is general information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You're lying in bed, exhausted. [0.3] And your brain just opened fourteen tabs."
+  },
+  {
+   "id": "b",
+   "text": "Your body rests. Your mind doesn't. [0.2] In a big phone-app study, people's minds wandered about 47 percent of the time."
+  },
+  {
+   "id": "c",
+   "text": "Worries, to-do lists, what-ifs about next year. [0.2] Unfinished tasks keep tugging at your attention."
+  },
+  {
+   "id": "d",
+   "text": "The fix isn't forcing silence. [0.2] In one set of studies, making a specific plan freed up mental space."
+  },
+  {
+   "id": "e",
+   "text": "So write the plan, not the worry. [0.3] Your mind isn't broken. It's just closing tabs."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "face",
+      "ex": [
+       "sleepy",
+       [
+        "opened",
+        "sleepy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.2
+     ],
+     [
+      "lying",
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "BODY:|RESTING.",
+     "at": "lying",
+     "tone": "cool",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "opened",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": [
+       "surprised",
+       [
+        "opened",
+        "surprised"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.8
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.2
+     ]
+    ],
+    "card": {
+     "text": "BRAIN: 14|TABS OPEN",
+     "at": "opened",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "wandered",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "wandered",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "MINDS WANDER|~47% OF THE TIME",
+     "at": "wandered",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "worried",
+       [
+        "what-ifs",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "WORRIES",
+     "at": "Worries",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "what-ifs",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.1,
+      "pose": "chin",
+      "ex": [
+       "unsure",
+       [
+        "next",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "WHAT IF...?",
+     "at": "what-ifs",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "Unfinished",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "face",
+      "ex": [
+       "worried",
+       [
+        "tugging",
+        "sleepy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "UNFINISHED|TASKS",
+     "at": "Unfinished",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "specific",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "smile",
+       [
+        "specific",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "specific",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "MAKE A|SPECIFIC PLAN",
+     "at": "specific",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "freed",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": [
+       "worried",
+       [
+        "freed",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "table",
+      330,
+      1.3
+     ],
+     [
+      "end",
+      "table",
+      340,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "MENTAL SPACE|FREED",
+     "at": "freed",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "broken",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "write",
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "WRITE THE PLAN,|NOT THE WORRY",
+     "at": "write",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "closing",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "lapHands",
+      "ex": [
+       "smile",
+       [
+        "closing",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "JUST CLOSING|TABS",
+     "at": "closing",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
