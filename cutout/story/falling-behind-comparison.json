@@ -1,0 +1,698 @@
+{
+ "id": "falling-behind-comparison",
+ "title": "Why You Sometimes Feel Like You're Falling Behind in Life",
+ "youtube": {
+  "title": "Why You Sometimes Feel Like You're Falling Behind in Life",
+  "description": "Someone's promoted, someone's engaged, someone's in Bali, and you're eating cereal for dinner. How comparing yourself to other people's highlights, especially on social media, can make you feel behind.\n\nSources:\n- Vogel, Rose, Roberts & Eckles (2014), Social comparison, social media, and self-esteem, Psychology of Popular Media Culture. Study 1 (correlational): people who used Facebook most often had lower trait self-esteem, a link explained by greater exposure to upward social comparisons. Study 2 (experiment): viewing a profile with upward cues (an active social network and healthy habits) lowered state self-esteem compared with downward cues (abstract on Ovid): https://www.ovid.com/journals/ppmc/fulltext/10.1037/ppm0000047~social-comparison-social-media-and-self-esteem\n- Wang, Wang, Gaskin & Hawk (2017), Frontiers in Psychology 8:771. Among 696 Chinese young adults, passive social-media use was linked to more upward comparison, lower self-esteem and lower well-being. The study was cross-sectional (no proof of cause), the effects were small, and the sample is not representative of all users: https://pmc.ncbi.nlm.nih.gov/articles/PMC5425586\n\nThe phone scene, the cereal joke and the 'highlight reel' line are everyday illustrations and common-sense framing, not study results; neither study measured how curated posts are. Scrolling does not affect everyone the same way. If feeling behind is constant or comes with low mood, talking to a doctor or therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You open your phone. [0.3] Someone's promoted. Someone's engaged. Someone's in Bali. [0.3] And you're eating cereal for dinner."
+  },
+  {
+   "id": "b",
+   "text": "Feeling behind isn't laziness. [0.2] It's comparison, and social media serves it up all day."
+  },
+  {
+   "id": "c",
+   "text": "In one study, people who used Facebook most often had lower self-esteem. [0.2] Seeing more upward comparisons helped explain the link."
+  },
+  {
+   "id": "d",
+   "text": "In an experiment, a profile with an active social life and healthy habits made people feel worse about themselves."
+  },
+  {
+   "id": "e",
+   "text": "But it's a highlight reel. [0.2] Nobody posts the cereal."
+  },
+  {
+   "id": "f",
+   "text": "Researchers caution these effects are often small, and mostly correlational."
+  },
+  {
+   "id": "g",
+   "text": "So you may not be behind. [0.3] You may just be watching everyone else's highlights."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "engaged",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "Bali",
+      "@0",
+      400,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "PROMOTED.|ENGAGED.|BALI.",
+     "at": "promoted",
+     "tone": "cool",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "cereal",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "lapHands",
+      "ex": "sad",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "DINNER:|CEREAL",
+     "at": "cereal",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "chin",
+      "ex": [
+       "sad",
+       [
+        "comparison",
+        "think"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "NOT LAZINESS",
+     "at": "laziness",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "comparison",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "worried",
+       [
+        "all",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "COMPARISON,|ALL DAY",
+     "at": "comparison",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "self-esteem",
+        "think"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "often",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "HEAVY USERS:|LOWER SELF-ESTEEM",
+     "at": "often",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "Seeing",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "worried",
+       [
+        "explain",
+        "sad"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "UPWARD|COMPARISONS",
+     "at": "comparisons",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "unsure",
+       [
+        "healthy",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "mirror",
+      "dx": 0,
+      "yaw": -0.4,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "ACTIVE SOCIAL LIFE|HEALTHY HABITS",
+     "at": "active",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "worse",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": [
+       "sad",
+       [
+        "worse",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "FELT WORSE|ABOUT THEMSELVES",
+     "at": "worse",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": [
+       "smile",
+       [
+        "highlight",
+        "smug"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "HIGHLIGHT REEL",
+     "at": "highlight",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "Nobody",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "NOBODY POSTS|THE CEREAL",
+     "at": "cereal",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "think",
+       [
+        "small",
+        "smile"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "OFTEN SMALL.|MOSTLY CORRELATIONAL.",
+     "at": "small",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "behind",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "MAYBE NOT|BEHIND",
+     "at": "behind",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "highlights",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "JUST WATCHING|THEIR HIGHLIGHTS",
+     "at": "highlights",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
