@@ -1,0 +1,674 @@
+{
+ "id": "lose-interest-in-things",
+ "title": "Why You Suddenly Lose Interest in Something You Once Loved",
+ "youtube": {
+  "title": "Why You Suddenly Lose Interest in Something You Once Loved",
+  "description": "The guitar. The gym. The game. You used to love it, and now you feel nothing. Why enjoyment can fade, and what to do about it.\n\nSources:\n- Lyubomirsky, Hedonic adaptation to positive and negative experiences (book chapter, c. 2011). Hedonic adaptation is the fading of the joy from good events over time; it happens to constant or repeated stimuli, while varied, novel and surprising experiences resist it because they keep attention: https://sonjalyubomirsky.com/wp-content/uploads/2024/03/Lyubomirsky-2011.pdf\n- NIMH, Depression: lists loss of interest or pleasure in hobbies and activities as a common sign of depression; a diagnosis requires symptoms most of the day, nearly every day, for at least 2 weeks, and the page advises talking to a health care provider if signs persist: https://www.nimh.nih.gov/health/publications/depression\n\nThe hobby examples are everyday illustrations. Exhaustion, shifting priorities and changing interests are common explanations for fading motivation, but the video does not cite a specific study for them, and the cause varies from person to person. I left out the 'rewards kill interest' (overjustification) idea because later research on it is contested. Losing interest in most things for two weeks or more can be a sign of depression, so please talk to a doctor or therapist; in the US you can call or text 988 if you are struggling. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You used to love it. [0.3] The guitar. The gym. The game. [0.3] Now you open it and feel nothing."
+  },
+  {
+   "id": "b",
+   "text": "Repeating the same thing can fade its spark. [0.2] Psychologists call it hedonic adaptation."
+  },
+  {
+   "id": "c",
+   "text": "Varied, surprising experiences resist it. [0.2] The same routine on repeat doesn't."
+  },
+  {
+   "id": "d",
+   "text": "Exhaustion, shifting priorities and changing interests can dull it too."
+  },
+  {
+   "id": "e",
+   "text": "But if you've lost interest in most things for two weeks or more, talk to a doctor."
+  },
+  {
+   "id": "f",
+   "text": "Otherwise, shake up the routine. [0.2] Or let it go. Old loves are allowed to end."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "joy",
+       [
+        "guitar",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "guitar",
+      "@0",
+      400,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "YOU USED|TO LOVE IT",
+     "at": "love",
+     "tone": "warm",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "gym",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "lapHands",
+      "ex": [
+       "smile",
+       [
+        "game",
+        "neutral"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "THE GYM",
+     "at": "gym",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "nothing",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "sad",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "NOW:|NOTHING",
+     "at": "feel",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "sleepy",
+       [
+        "spark",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "SAME THING,|AGAIN",
+     "at": "Repeating",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "hedonic",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "hedonic",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "hedonic",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "HEDONIC|ADAPTATION",
+     "at": "hedonic",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "umbrella",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": [
+       "joy",
+       [
+        "routine",
+        "smile"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "VARIED +|SURPRISING",
+     "at": "Varied",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "routine",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "sleepy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "ROUTINE|ON REPEAT",
+     "at": "routine",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "sleepy",
+       [
+        "priorities",
+        "unsure"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "EXHAUSTION",
+     "at": "Exhaustion",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "changing",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "PRIORITIES SHIFT|INTERESTS CHANGE",
+     "at": "changing",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "worried",
+       [
+        "weeks",
+        "think"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "MOST THINGS,|2+ WEEKS?",
+     "at": "most",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "talk",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "TALK TO|A DOCTOR",
+     "at": "talk",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "let",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "SHAKE UP|THE ROUTINE",
+     "at": "Otherwise",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "Old",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "OLD LOVES ARE|ALLOWED TO END",
+     "at": "Old",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
