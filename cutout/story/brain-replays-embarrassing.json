@@ -1,0 +1,629 @@
+{
+ "id": "brain-replays-embarrassing",
+ "title": "Why Your Brain Replays Embarrassing Moments From Years Ago",
+ "youtube": {
+  "title": "Why Your Brain Replays Embarrassing Moments From Years Ago",
+  "description": "You said something awkward in 2016 and your brain still hits replay. Why embarrassing memories keep coming back, even when nobody else remembers them.\n\nSources:\n- Gilovich, Medvec & Savitsky (2000), The spotlight effect in social judgment, Journal of Personality and Social Psychology. People who wore an embarrassing Barry Manilow T-shirt overestimated how many observers would remember it; the authors call this the spotlight effect. In a later version, people who had settled into the shirt for 15 minutes assumed less notice (summary): https://www.psychologytoday.com/us/blog/between-you-and-me/201311/have-you-fallen-prey-to-the-spotlight-effect\n- Ayduk & Kross (2010), From a distance: Implications of spontaneous self-distancing for adaptive self-reflection, Journal of Personality and Social Psychology 98(5). People who naturally recalled painful memories like an observer (fly on the wall) reported less emotional upset and fewer intrusive thoughts. These findings are mostly correlational, from students and couples: https://pmc.ncbi.nlm.nih.gov/articles/PMC2881638\n\nThe cafe, classroom and office scenes are everyday illustrations, not study results. Why a specific memory comes back at a specific moment is not fully settled; the video only claims what these studies support. If replaying memories is distressing or constant, talking to a therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "It's 2 AM. [0.3] Your brain just replayed calling your teacher mom. In 2014."
+  },
+  {
+   "id": "b",
+   "text": "Nobody else remembers it. [0.2] Not one person."
+  },
+  {
+   "id": "c",
+   "text": "That's the spotlight effect. [0.2] People in an embarrassing shirt overestimated how many would remember it."
+  },
+  {
+   "id": "d",
+   "text": "You feel like the star. [0.2] Everyone else was busy starring in their own life."
+  },
+  {
+   "id": "e",
+   "text": "Replaying it through your own eyes keeps it fresh. [0.2] Watching like a fly on the wall means less upset."
+  },
+  {
+   "id": "f",
+   "text": "So zoom out. [0.3] You're the only one still watching."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "face",
+      "ex": [
+       "sleepy",
+       [
+        "replayed",
+        "surprised"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.2
+     ],
+     [
+      "replayed",
+      "@0",
+      400,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "2:00 AM",
+     "at": "2",
+     "tone": "dark",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "mom",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": "surprised",
+      "who": "blue"
+     },
+     {
+      "at": "desks",
+      "dx": -300,
+      "yaw": -0.5,
+      "who": "n2"
+     },
+     {
+      "at": "desks",
+      "dx": 100,
+      "yaw": -0.6,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "\"MOM?!\"",
+     "at": "mom",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": [
+       "worried",
+       [
+        "remembers",
+        "unsure"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "NOBODY ELSE|REMEMBERS",
+     "at": "Nobody",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "spotlight",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "spotlight",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "THE SPOTLIGHT|EFFECT",
+     "at": "spotlight",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "shirt",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "shrug",
+      "ex": "unsure",
+      "who": "blue"
+     },
+     {
+      "at": "counter",
+      "dx": 0,
+      "yaw": 0.4,
+      "who": "n4"
+     },
+     {
+      "at": "window",
+      "dx": 0,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "\"EVERYONE SAW|MY SHIRT\"",
+     "at": "shirt",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "lapHands",
+      "ex": [
+       "smug",
+       [
+        "busy",
+        "smile"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "fountain",
+      "dx": 0,
+      "walk": true,
+      "dir": 1,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "MAIN CHARACTER?",
+     "at": "star",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "busy",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "face",
+      "ex": [
+       "worried",
+       [
+        "busy",
+        "think"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "THEY WERE BUSY|WITH THEIR OWN LIFE",
+     "at": "busy",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "chin",
+      "ex": [
+       "sad",
+       [
+        "Replaying",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "REPLAY: MY EYES|FEELING: FRESH",
+     "at": "Replaying",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "fly",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.1,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "fly",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "FLY ON THE WALL|= LESS UPSET",
+     "at": "fly",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "lapHands",
+      "ex": [
+       "smile",
+       [
+        "zoom",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "ZOOM OUT",
+     "at": "zoom",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "only",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": [
+       "laugh",
+       [
+        "only",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "YOU'RE THE ONLY|ONE WATCHING",
+     "at": "only",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
