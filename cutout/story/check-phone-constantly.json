@@ -61,11 +61,11 @@
   },
   {
    "id": "b",
-   "text": "Researchers studying phone habits found most checks are quick, under thirty seconds, and set off by cues like boredom."
+   "text": "Most phone checks are quick, under thirty seconds, and set off by cues like boredom."
   },
   {
    "id": "c",
-   "text": "Then there's unpredictability. [0.2] Most notifications are nothing, but one might be great. [0.2] That maybe keeps you looking."
+   "text": "Then there's unpredictability. [0.2] Most notifications are nothing, but one might be great."
   },
   {
    "id": "d",
@@ -225,7 +225,7 @@
   ],
   [
    "b",
-   "boredom",
+   "cues",
    "wsAct",
    {
     "scene": "classroom",
@@ -237,10 +237,7 @@
       "sit": 1,
       "yaw": 0.3,
       "pose": "chin",
-      "ex": [
-       "sleepy",
-       "sleepy"
-      ],
+      "ex": "sleepy",
       "who": "blue"
      },
      {
@@ -337,7 +334,7 @@
       "ex": [
        "surprised",
        [
-        "maybe",
+        "great",
         "joy"
        ]
       ],
