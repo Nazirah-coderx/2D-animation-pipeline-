@@ -1,0 +1,558 @@
+{
+ "id": "check-phone-constantly",
+ "title": "Why You Feel the Need to Check Your Phone Every Few Minutes",
+ "youtube": {
+  "title": "Why You Feel the Need to Check Your Phone Every Few Minutes",
+  "description": "You checked your phone. Nothing. So you checked it again. Why anticipation, habit and unpredictable notifications keep us checking.\n\nSources:\n- Oulasvirta, Rattenbury, Ma & Raita (2011/2012), Habits make smartphone use more pervasive, Personal and Ubiquitous Computing. Found 'checking habits': repeated short looks (typically under 30 seconds) tied to triggers such as boredom or commuting; the authors frame these as automatic habits. Details here are from an Aalto University press release (sample size not given): https://www.sciencedaily.com/releases/2011/07/110725101222.htm\n- Harvard SITN (2018), Dopamine, Smartphones & You: summarises research that dopamine neurons respond to reward prediction errors and that anticipation can itself be rewarding, and argues unpredictable rewards encourage habitual checking. The article is a science-communication piece and its phone-specific conclusions are inferences from general reward and gambling research, not studies of phone checking: https://sites.harvard.edu/sitn/2018/05/01/dopamine-smartphones-battle-time\n\nThe 'thirty seconds later' gag and the maybe-great notification are everyday illustrations. How far slot-machine-style reward ideas apply to phones is still debated, and the video says so. Phone checking is not by itself a diagnosis; if it's affecting your sleep, work or mood, a doctor or therapist can help. General information."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You just checked your phone. [0.3] Nothing. [0.2] So you checked it again. [0.3] Thirty seconds later."
+  },
+  {
+   "id": "b",
+   "text": "Researchers studying phone habits found most checks are quick, under thirty seconds, and set off by cues like boredom."
+  },
+  {
+   "id": "c",
+   "text": "Then there's unpredictability. [0.2] Most notifications are nothing, but one might be great. [0.2] That maybe keeps you looking."
+  },
+  {
+   "id": "d",
+   "text": "Reward research suggests anticipation can feel rewarding, a bit like a slot machine. [0.2] How far that applies to phones is still debated."
+  },
+  {
+   "id": "e",
+   "text": "Your thumb isn't looking for news. [0.3] It's looking for the maybe."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "Nothing",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "Nothing",
+      "@0",
+      400,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "NOTHING.",
+     "at": "Nothing",
+     "tone": "dark",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "again",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "surprised",
+       [
+        "later",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "CHECKS AGAIN|30 SECONDS LATER",
+     "at": "later",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "quick",
+        "unsure"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "CHECKS: UNDER|30 SECONDS",
+     "at": "quick",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "boredom",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "sleepy",
+       "sleepy"
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": -0.2,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "TRIGGER:|BOREDOM",
+     "at": "boredom",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "unsure",
+       [
+        "might",
+        "surprised"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "MOSTLY NOTHING",
+     "at": "nothing",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "might",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": [
+       "surprised",
+       [
+        "maybe",
+        "joy"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "BUT ONE MIGHT|BE GREAT",
+     "at": "might",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "slot",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "anticipation",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "ANTICIPATION|CAN FEEL REWARDING",
+     "at": "anticipation",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "debated",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": [
+       "unsure",
+       [
+        "debated",
+        "think"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "STILL DEBATED",
+     "at": "debated",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "maybe",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "NOT LOOKING|FOR NEWS",
+     "at": "news",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "maybe",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "IT'S LOOKING|FOR THE MAYBE",
+     "at": "maybe",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
