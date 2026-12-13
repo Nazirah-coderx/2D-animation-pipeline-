@@ -1,0 +1,784 @@
+{
+ "id": "embarrassed-nobody-remembers",
+ "title": "Why You Feel Embarrassed About Things Nobody Else Remembers",
+ "youtube": {
+  "title": "Why You Feel Embarrassed About Things Nobody Else Remembers",
+  "description": "You tripped on a treadmill in 2019 and still cringe. Nobody else remembers. The spotlight effect explains why we overestimate how much other people notice our awkward moments.\n\nSources:\n- Gilovich, Medvec & Savitsky (2000), The spotlight effect in social judgment, Journal of Personality and Social Psychology. A student wearing an embarrassing Barry Manilow T-shirt estimated about half the room would notice it; a Psychology Today summary reports 50% estimated versus 23% who did. In follow-ups, people who waited 15 minutes gave lower estimates. The summary credits Epley & Gilovich with an anchoring-and-adjustment explanation: https://www.psychologytoday.com/us/blog/decisions-that-matter/202206/stuck-in-your-own-spotlight-misery\n- Savitsky & Gilovich (2003), the illusion of transparency in public speaking: speakers rated their own anxiety more harshly than observers did (summary): https://en.wikipedia.org/wiki/Illusion_of_transparency\n- Moon, Critcher & Gan (2020), The Overblown Implications Effect: people overweigh how much failures and successes shape what observers think of them, strongest in people high in public self-consciousness (Wharton summary of eight experiments): https://knowledge.wharton.upenn.edu/article/stop-worrying-others-think-us/\n\nThe treadmill, classroom and restaurant scenes are everyday illustrations, not study results, and the 'cameo' line is a joke. The percentages come from a secondary summary rather than the original paper. If embarrassment or social worry is intense or constant, a therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You tripped on a treadmill in 2019. [0.3] You still cringe. [0.2] Nobody else remembers."
+  },
+  {
+   "id": "b",
+   "text": "Psychologists call it the spotlight effect. [0.2] In a famous study, a student wore an embarrassing Barry Manilow shirt into a room."
+  },
+  {
+   "id": "c",
+   "text": "He guessed about half the people would notice. [0.2] Under a quarter actually did."
+  },
+  {
+   "id": "d",
+   "text": "Why? [0.2] Researchers think we anchor on our own experience, and don't adjust enough for everyone else's."
+  },
+  {
+   "id": "e",
+   "text": "Nerves work the same way. [0.2] In speech studies, speakers rated their own anxiety higher than the audience did."
+  },
+  {
+   "id": "f",
+   "text": "Everyone else was busy being the star of their own day. [0.3] Your blunder? A cameo."
+  },
+  {
+   "id": "g",
+   "text": "So next time you cringe, remember. [0.2] The audience already left."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "treadmill",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": [
+       "surprised",
+       [
+        "cringe",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.3
+     ],
+     [
+      "2019",
+      "@0",
+      430,
+      1.8
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "TREADMILL FAIL|2019",
+     "at": "tripped",
+     "tone": "warm",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "cringe",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "face",
+      "ex": [
+       "sad",
+       [
+        "remembers",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "STILL CRINGING",
+     "at": "cringe",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "spotlight",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "spotlight",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "THE SPOTLIGHT|EFFECT",
+     "at": "spotlight",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "student",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": "smug",
+      "who": "purple"
+     },
+     {
+      "at": "desks",
+      "dx": -380,
+      "yaw": -0.5,
+      "who": "n2"
+     },
+     {
+      "at": "desks",
+      "dx": -250,
+      "yaw": -0.6,
+      "who": "n3"
+     },
+     {
+      "at": "desks",
+      "dx": -130,
+      "yaw": -0.6,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "THE MANILOW|SHIRT",
+     "at": "Manilow",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "unsure",
+       [
+        "Under",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "desks",
+      "dx": -250,
+      "yaw": -0.5,
+      "who": "n2"
+     },
+     {
+      "at": "desks",
+      "dx": -60,
+      "yaw": -0.6,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "HE GUESSED:|~HALF",
+     "at": "half",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "Under",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "smile",
+       [
+        "actually",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "ACTUALLY NOTICED:|UNDER A QUARTER",
+     "at": "quarter",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "anchor",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "WHY?",
+     "at": "Why",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "anchor",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "booth",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "worried",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "ANCHORED ON|MY OWN VIEW",
+     "at": "anchor",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": [
+       "worried",
+       [
+        "speech",
+        "unsure"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "cooler",
+      "dx": 0,
+      "yaw": -0.6,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "NERVES WORK|THE SAME WAY",
+     "at": "Nerves",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "speakers",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": [
+       "worried",
+       [
+        "speakers",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "desks",
+      "dx": -250,
+      "yaw": -0.5,
+      "who": "n2"
+     },
+     {
+      "at": "desks",
+      "dx": -60,
+      "yaw": -0.6,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "SPEAKERS RATED|ANXIETY HIGHER",
+     "at": "higher",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": -0.2,
+      "pose": "lapHands",
+      "ex": "smile",
+      "who": "gray"
+     },
+     {
+      "at": "fountain",
+      "dx": 0,
+      "walk": true,
+      "dir": 1,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "EVERYONE:|STAR OF THEIR DAY",
+     "at": "star",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "cameo",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "YOUR BLUNDER:|A CAMEO",
+     "at": "cameo",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "remember",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "SO NEXT TIME|YOU CRINGE...",
+     "at": "cringe",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "audience",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "THE AUDIENCE|ALREADY LEFT",
+     "at": "left",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
