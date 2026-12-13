@@ -1,0 +1,831 @@
+{
+ "id": "avoid-people-you-like",
+ "title": "Why You Sometimes Avoid People You Actually Want to Talk To",
+ "youtube": {
+  "title": "Why You Sometimes Avoid People You Actually Want to Talk To",
+  "description": "You spot someone you really want to talk to, and suddenly your phone is fascinating. Why nerves, fear of rejection and overthinking can push us to avoid the people we want to connect with.\n\nSources:\n- Epley & Schroeder (2014), Mistakenly seeking solitude, Journal of Experimental Psychology: General. Commuters told to talk to a stranger reported a more positive trip than those told to sit in silence, although people who only imagined it predicted the opposite; the authors point to pluralistic ignorance, with people overestimating how many strangers would rebuff them, and none of the people told to chat were rebuffed. Caveats: mostly urban US samples and single conversations (summary): https://bps.org.uk/research-digest/were-happier-when-we-chat-strangers-our-instinct-ignore-them\n- Berenson, Gyurak, Ayduk, Downey et al. (2009), Rejection sensitivity and disruption of attention by social threat cues, Journal of Research in Personality. Defines rejection sensitivity as the disposition to anxiously expect, readily perceive, and intensely react to rejection; the attention findings in that paper were mixed: https://pmc.ncbi.nlm.nih.gov/articles/PMC2771869\n\nThe cafe, office and market scenes and the overthinking lines ('what if I'm boring?') are everyday illustrations, not study results. The video does not diagnose anyone: avoiding people can have many causes. If this avoidance is intense or is getting in the way of your life, social anxiety is one possibility worth talking to a therapist or doctor about. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You spot them across the room. [0.3] Someone you really want to talk to. [0.2] Suddenly, your phone is fascinating."
+  },
+  {
+   "id": "b",
+   "text": "That's not coldness. [0.2] Nerves and fear of rejection can make a simple hello feel risky."
+  },
+  {
+   "id": "c",
+   "text": "Researchers describe rejection sensitivity as anxiously expecting rejection, and reacting intensely to it."
+  },
+  {
+   "id": "d",
+   "text": "Then overthinking joins in. [0.3] What if I'm boring? What if they're busy? [0.2] By the time you've rehearsed it, they're gone."
+  },
+  {
+   "id": "e",
+   "text": "In one study, commuters told to chat with strangers enjoyed it more than people sitting in silence."
+  },
+  {
+   "id": "f",
+   "text": "People predicted the opposite, and overestimated how many would rebuff them. [0.2] Nobody was."
+  },
+  {
+   "id": "g",
+   "text": "So the fear is louder than the risk. [0.3] Say hi. A clumsy hello beats a perfect silence."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "joy",
+       [
+        "Someone",
+        "unsure"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "counter",
+      "dx": 0,
+      "yaw": -0.4,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "Someone",
+      "@0",
+      390,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      390,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "THEY'RE RIGHT THERE",
+     "at": "spot",
+     "tone": "warm",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "phone",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "face",
+      "ex": "worried",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "PHONE:|VERY INTERESTING",
+     "at": "phone",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "chin",
+      "ex": [
+       "sad",
+       [
+        "Nerves",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "NOT COLDNESS",
+     "at": "coldness",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "Nerves",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "cooler",
+      "dx": 0,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": [
+       "worried",
+       [
+        "hello",
+        "unsure"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "printer",
+      "dx": 0,
+      "yaw": -0.5,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "\"HELLO\" = RISKY?",
+     "at": "hello",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "anxiously",
+        "think"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "anxiously",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "REJECTION|SENSITIVITY",
+     "at": "sensitivity",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "reacting",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": [
+       "worried",
+       [
+        "reacting",
+        "sad"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "EXPECT IT.|REACT HARD.",
+     "at": "reacting",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "worried",
+       [
+        "boring",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "OVERTHINKING",
+     "at": "joins",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "boring",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": [
+       "unsure",
+       [
+        "busy",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "produce",
+      "dx": -100,
+      "yaw": 0.5,
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "WHAT IF I'M BORING?|WHAT IF THEY'RE BUSY?",
+     "at": "boring",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "rehearsed",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "sad",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "...THEY'RE GONE",
+     "at": "gone",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "pole",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "chat",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "door",
+      "dx": -100,
+      "yaw": -0.5,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "COMMUTERS TOLD|TO CHAT",
+     "at": "commuters",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "enjoyed",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "booth",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": [
+       "joy",
+       [
+        "enjoyed",
+        "laugh"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "booth",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.7,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "CHATTED:|ENJOYED IT MORE",
+     "at": "enjoyed",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "smile",
+       [
+        "opposite",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "THEY PREDICTED|THE OPPOSITE",
+     "at": "opposite",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "Nobody",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": -0.2,
+      "pose": "shrug",
+      "ex": [
+       "surprised",
+       [
+        "Nobody",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "fountain",
+      "dx": 0,
+      "yaw": -0.5,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "REBUFFED:|NOBODY",
+     "at": "Nobody",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "louder",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "FEAR > RISK",
+     "at": "louder",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "Say",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "wave",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 300,
+      "sit": 1,
+      "yaw": -0.6,
+      "pose": "wave",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "A CLUMSY HELLO|BEATS PERFECT SILENCE",
+     "at": "clumsy",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
