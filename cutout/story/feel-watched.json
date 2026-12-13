@@ -1,0 +1,666 @@
+{
+ "id": "feel-watched",
+ "title": "Why You Sometimes Feel Like Someone Is Watching You",
+ "youtube": {
+  "title": "Why You Sometimes Feel Like Someone Is Watching You",
+  "description": "The back of your neck prickles and you're sure someone is staring. Why the brain sometimes says 'you're being watched', even when nobody is.\n\nSources:\n- Mareschal, Calder & Clifford (2013), Humans have an expectation that gaze is directed toward them, Current Biology. When eyes were hard to see, observers were more likely to judge that someone was looking at them, even when they weren't; the authors suggest the brain fills gaps with an assumption that gaze is directed at you (summary): https://www.mrc-cbu.cam.ac.uk/blog/2013/05/are-people-really-staring-at-you/\n- Discover Magazine (2016), Ever feel like you're being watched?: reports skeptic Robert Baker's tests, in which volunteers stared at through a one-way mirror did not reliably sense it, and notes the first cue probably comes from peripheral vision such as head and body position. The article says there is no firm explanation yet: https://discovermagazine.com/mind/ever-feel-like-youre-being-watched\n- Dempsey-Jones (The Conversation, Oxford): gaze can be reliably detected only close to the centre of vision, in uncertain situations people overestimate being watched, and memory bias may explain many experiences: https://www.ndcn.ox.ac.uk/news/a-sixth-sense-how-we-can-tell-that-eyes-are-watching-us\n\nThe bus stop, library and office scenes are everyday illustrations. Why this happens is not fully settled; the 'smoke alarm' idea and the memory point are proposed explanations, not proven. If the feeling is constant or frightening, or you think you are really being followed, talk to someone you trust or a professional. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You're alone at the bus stop. [0.3] The back of your neck prickles. Someone's watching you. Right?"
+  },
+  {
+   "id": "b",
+   "text": "Maybe not. [0.2] Your brain scans the edges of your vision, and may catch a head turn before you notice."
+  },
+  {
+   "id": "c",
+   "text": "In one study, when eyes were hard to see, people guessed someone was looking at them more often, even when they weren't."
+  },
+  {
+   "id": "d",
+   "text": "Why? [0.2] Researchers suggest that assuming you're watched is the safer default."
+  },
+  {
+   "id": "e",
+   "text": "You turn, find nobody, and forget it. [0.3] But the one time someone was looking, you remember."
+  },
+  {
+   "id": "f",
+   "text": "So that prickle is usually a smoke alarm. [0.3] Sensitive, not psychic."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1200,
+      "yaw": 0.6,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "prickles",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.3
+     ],
+     [
+      "prickles",
+      "@0",
+      430,
+      1.8
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "ALONE.|ALLEGEDLY.",
+     "at": "alone",
+     "tone": "dark",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "watching",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1200,
+      "yaw": -0.5,
+      "pose": "face",
+      "ex": [
+       "worried",
+       [
+        "watching",
+        "unsure"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.9
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.2
+     ]
+    ],
+    "card": {
+     "text": "SOMEONE'S|WATCHING?",
+     "at": "watching",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "unsure",
+       [
+        "Maybe",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "shelves",
+      "dx": 150,
+      "yaw": -0.6,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "MAYBE NOT",
+     "at": "Maybe",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "scans",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "edges",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "edges",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "BRAIN SCANS|THE EDGES",
+     "at": "scans",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "unsure",
+       [
+        "guessed",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "EYES HARD TO SEE?|\"THEY'RE LOOKING\"",
+     "at": "study",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "guessed",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "hold",
+      "ex": [
+       "worried",
+       [
+        "guessed",
+        "unsure"
+       ]
+      ],
+      "who": "gray"
+     },
+     {
+      "at": "window",
+      "dx": 0,
+      "yaw": 0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "MORE \"WATCHED\"|GUESSES",
+     "at": "guessed",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "safer",
+        "smile"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "WHY?",
+     "at": "Researchers",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "safer",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.4,
+      "pose": "point",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "aisle",
+      "dx": -250,
+      "yaw": 0.5,
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "FALSE ALARM|BEATS MISSED THREAT",
+     "at": "safer",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": [
+       "unsure",
+       [
+        "forget",
+        "smile"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "TURN.|NOBODY.",
+     "at": "nobody",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "remember",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": -0.2,
+      "pose": "face",
+      "ex": [
+       "surprised",
+       [
+        "remember",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "fountain",
+      "dx": 0,
+      "yaw": -0.6,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "...YOU REMEMBER|THE ONE HIT",
+     "at": "remember",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "alarm",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "SMOKE ALARM",
+     "at": "smoke",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "psychic",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "SENSITIVE,|NOT PSYCHIC",
+     "at": "Sensitive",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
