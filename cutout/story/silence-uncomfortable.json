@@ -1,0 +1,780 @@
+{
+ "id": "silence-uncomfortable",
+ "title": "Why Silence Can Feel So Uncomfortable",
+ "youtube": {
+  "title": "Why Silence Can Feel So Uncomfortable",
+  "description": "Someone finishes talking. Nobody speaks. Three seconds feel like three hours. Why brief silences in conversation can feel so uncomfortable.\n\nSources:\n- Koudenburg, Postmes & Gordijn (2011), Disrupting the flow: How brief silences in group conversations affect social needs, Journal of Experimental Social Psychology. In one experiment, 102 students read a scenario in which silence followed a slightly controversial remark; in another, viewers watched a 6-minute video of three people talking, with or without a 4-second silence. Silence led to more feelings of rejection and less self-assurance, even though video viewers did not notice the silence (press release from the University of Groningen; the study used scenarios and a short video, not live conversations): https://www.rug.nl/news/2011/01/009_stiltes?lang=en\n- Koudenburg (2014), Mindwise blog, summarising Koudenburg, Postmes & Gordijn (2011; 2013a, 2013b): when a delay was blamed on a bad internet connection, people still felt less belonging than in a smooth conversation, and people strongly motivated to belong shifted their opinions toward the group after a silence (blog summary, not the original papers): https://www.rug.nl/gmw/research/psychology/mindwise/mindwise-blog/it-has-been-smooth-talking-to-you\n\nThe 'three seconds feel like three hours' line and the everyday scenes are exaggeration and illustration, not study results. The 'a pause is often just thinking' closing line and the advice to let silence breathe are common-sense suggestions, not findings. Not everyone finds silence uncomfortable; comfort with silence varies between people and cultures. General information, not a diagnosis."
+ },
+ "voice": "am_liam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Someone finishes talking. [0.3] Nobody speaks. [0.3] Three seconds feel like three hours."
+  },
+  {
+   "id": "b",
+   "text": "Why does a pause feel so loud? [0.2] Conversation has a rhythm, and we expect it to flow."
+  },
+  {
+   "id": "c",
+   "text": "In one study, viewers watched three people chat. [0.2] A four-second silence made them feel more rejected, though they didn't notice it."
+  },
+  {
+   "id": "d",
+   "text": "Silence is also ambiguous. [0.2] Are they bored? Disagreeing? Judging me? [0.2] With no clues, your mind fills in the blanks."
+  },
+  {
+   "id": "e",
+   "text": "Even blamed on a bad internet connection, delays left people feeling less connected."
+  },
+  {
+   "id": "f",
+   "text": "People who strongly want to belong even shifted their opinions toward the group after a silence."
+  },
+  {
+   "id": "g",
+   "text": "But a pause is often just thinking. [0.3] Try letting one breathe."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -230,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "Nobody",
+        "worried"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "lapHands",
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "Nobody",
+      "cast",
+      420,
+      1.6
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "...",
+     "at": "Nobody",
+     "tone": "dark",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "Three",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -230,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "face",
+      "ex": "worried",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "lapHands",
+      "ex": "unsure",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "3 SECONDS =|3 HOURS",
+     "at": "hours",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -230,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": "unsure",
+      "who": "gray"
+     },
+     {
+      "at": "table",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "lapHands",
+      "ex": "neutral",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "A PAUSE FEELS|SO LOUD",
+     "at": "loud",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "rhythm",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "flow",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "rhythm",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "CONVERSATION|HAS RHYTHM",
+     "at": "rhythm",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -230,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "sofa",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "4-SECOND|SILENCE",
+     "at": "chat",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "rejected",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "sad",
+       [
+        "notice",
+        "unsure"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "MORE REJECTED,|LESS SURE",
+     "at": "rejected",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "cooler",
+      "dx": -100,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": [
+       "unsure",
+       [
+        "Disagreeing?",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "cooler",
+      "dx": 150,
+      "yaw": -0.5,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "BORED?|DISAGREEING?|JUDGING ME?",
+     "at": "bored",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "clues",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "worried",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "MIND FILLS|THE BLANKS",
+     "at": "blanks",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "unsure",
+       [
+        "bad",
+        "sad"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "BLAMED ON|BAD WI-FI...",
+     "at": "blamed",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "connected",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "umbrella",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": "sad",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "...STILL LESS|CONNECTED",
+     "at": "connected",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -230,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": "unsure",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "WANT TO BELONG?",
+     "at": "belong",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "shifted",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "unsure",
+       [
+        "opinions",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "OPINIONS SHIFT|TOWARD THE GROUP",
+     "at": "shifted",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": -230,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "thinking",
+        "smile"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "rail",
+      "dx": 260,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "A PAUSE =|JUST THINKING",
+     "at": "pause",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "letting",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": -230,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     },
+     {
+      "at": "rail",
+      "dx": 260,
+      "yaw": -0.5,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "LET IT|BREATHE",
+     "at": "breathe",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
