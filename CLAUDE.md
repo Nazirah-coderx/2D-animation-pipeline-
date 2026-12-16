@@ -11,7 +11,7 @@ and the render runs on GitHub Actions (headless Chromium + ffmpeg), not on a loc
 - Read `cutout/PRODUCTION.md` (pipeline, steps, rules) and `cutout/STORY_STYLE.md` (how a
   script is told) before writing a story.
 - A story is `cutout/story/<id>.json`. Every shot name must exist in `SHOT_LIBRARY`.
-- Narration (Kokoro, voice `am_adam`) is recorded by the "Make video" workflow, which reads
+- Narration (Kokoro, voice `am_liam`) is recorded by the "Make video" workflow, which reads
   `cutout/make.txt` (`<story id> narrate` or `<story id> render`).
 - Never publish a test render. Add a story id to `cutout/queue.json` "approved" only after
   the channel owner has watched it and said yes.
