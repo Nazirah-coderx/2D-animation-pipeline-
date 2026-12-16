@@ -1,0 +1,749 @@
+{
+ "id": "thinking-about-near-stranger",
+ "title": "Why You Keep Thinking About Someone You Barely Know",
+ "youtube": {
+  "title": "Why You Keep Thinking About Someone You Barely Know",
+  "description": "You spoke for four minutes and replayed it forty times. Why uncertainty, curiosity and unfinished interactions can keep someone in your head, and what research does and doesn't support.\n\nSources:\n- Whitchurch, Wilson & Gilbert (2011), 'He loves me, he loves me not...': Uncertainty can increase romantic attraction, Psychological Science. University of Virginia women believed men would rate their Facebook profiles; they were most attracted to, and thought about more, the men whose feelings about them were uncertain, compared with men who liked them or were lukewarm. Caveats: fictional online setup, small single-university sample of women, and the authors' dating-advice reading is extrapolation (summary by the Association for Psychological Science): https://www.psychologicalscience.org/news/were-only-human/he-loves-me-he-loves-me-not-the-thrill-of-uncertainty.html\n- Horsham et al. (2025), replication Registered Report of Norton, Frost & Ariely (2007) 'less is more' effect, Royal Society Open Science 12(4):250441. With 801 US college students the original idea that knowing more about someone lowers liking was not supported (r = -0.027); people did expect to like others more with more information: https://pmc.ncbi.nlm.nih.gov/articles/PMC12040451\n- Masicampo & Baumeister (2011), Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals, Journal of Personality and Social Psychology: unfinished goals keep intruding on thoughts, and making a specific plan frees up mental resources (summary): https://www.psychologytoday.com/us/blog/dont-delay/201111/the-power-of-a-plan\n\nThe 'four minutes / forty times' opening is a joke and an illustration. Filling gaps with the best-case version of someone is a popular explanation, but the video says the famous study behind it did not replicate. Whether open loops from social encounters behave like unfinished goals is an inference, not a tested result, and the 'reach out or let it end' advice is common sense. If thoughts about a person feel obsessive or distressing, a therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_liam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You spoke for four minutes. [0.3] Now you've replayed it forty times. [0.2] Why is a near-stranger living in your head?"
+  },
+  {
+   "id": "b",
+   "text": "One reason is uncertainty. [0.2] In one study, women thought about men more, and liked them more, when they didn't know if the men liked them back."
+  },
+  {
+   "id": "c",
+   "text": "Curiosity helps too. [0.2] Gaps invite your mind to fill them in. [0.2] You imagine the best version."
+  },
+  {
+   "id": "d",
+   "text": "That idea, the less-is-more effect, was famous. [0.2] A 2025 replication didn't find it."
+  },
+  {
+   "id": "e",
+   "text": "Unfinished interactions may nag too. [0.2] Research suggests open goals keep returning to mind, until you make a plan."
+  },
+  {
+   "id": "f",
+   "text": "So the pull isn't proof of a connection. [0.3] Often it's just an open loop. [0.2] Close it: reach out, or let the story end."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": -200,
+      "yaw": 0.5,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "counter",
+      "dx": 240,
+      "yaw": -0.5,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      1.3
+     ],
+     [
+      "replayed",
+      "cast",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "4 MINUTES",
+     "at": "minutes",
+     "tone": "warm",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "replayed",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "sleepy",
+       [
+        "forty",
+        "surprised"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "REPLAYED|40 TIMES",
+     "at": "forty",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "near-stranger",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "chin",
+      "ex": [
+       "unsure",
+       [
+        "head?",
+        "think"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "A NEAR-STRANGER|IN YOUR HEAD",
+     "at": "near-stranger",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "uncertainty",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "uncertainty",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "UNCERTAINTY",
+     "at": "uncertainty",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "women",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "unsure",
+       [
+        "liked",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "UNSURE = THOUGHT|ABOUT MORE",
+     "at": "more",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "back",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "worried",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "DO THEY LIKE ME|BACK?",
+     "at": "back",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "think",
+       [
+        "Gaps",
+        "smile"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "CURIOSITY",
+     "at": "Curiosity",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "imagine",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "best",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "IMAGINING THE|BEST VERSION",
+     "at": "imagine",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "think",
+       [
+        "famous",
+        "smile"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "\"LESS IS MORE\"|EFFECT",
+     "at": "famous",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "replication",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "shrug",
+      "ex": [
+       "unsure",
+       [
+        "replication",
+        "worried"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.2
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "2025 REPLICATION:|NOT FOUND",
+     "at": "replication",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "worried",
+       [
+        "nag",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "UNFINISHED|INTERACTIONS",
+     "at": "Unfinished",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "plan",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "think",
+       [
+        "plan",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "OPEN GOALS|COME BACK",
+     "at": "goals",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "smile",
+       [
+        "loop",
+        "think"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "NOT PROOF.|JUST AN OPEN LOOP",
+     "at": "proof",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "Close",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "wave",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "rail",
+      "dx": 140,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "REACH OUT,|OR LET IT END",
+     "at": "reach",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
