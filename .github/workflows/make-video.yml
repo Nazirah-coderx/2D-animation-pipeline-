@@ -39,7 +39,7 @@ jobs:
       - name: Install voice
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.6.0" --index-url https://download.pytorch.org/whl/cpu
           pip install -q kokoro huggingface_hub soundfile numpy
           for i in 1 2 3 4 5; do pip install -q "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" && break || sleep 5; done
       - run: python cutout/tts.py "cutout/story/$STORY.json" "cutout/audio/$STORY"
