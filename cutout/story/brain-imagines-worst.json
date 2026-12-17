@@ -1,0 +1,597 @@
+{
+ "id": "brain-imagines-worst",
+ "title": "Why Your Brain Always Imagines the Worst Possible Scenario",
+ "youtube": {
+  "title": "Why Your Brain Always Imagines the Worst Possible Scenario",
+  "description": "Your text got no reply, and within ninety seconds your brain has directed a disaster movie. Why the mind jumps to the worst case.\n\nSources:\n- Baumeister, Bratslavsky, Finkenauer & Vohs (2001), Bad is stronger than good, Review of General Psychology 5(4):323-370. A review concluding that bad events, emotions and feedback have more impact than good ones and that bad information is processed more thoroughly; the authors found hardly any exceptions: https://experts.umn.edu/en/publications/bad-is-stronger-than-good/\n- Einstein (2014), Extension of the transdiagnostic model to focus on intolerance of uncertainty, Clinical Psychology: Science and Practice 21(3):280-300. Proposes that when facing uncertainty people form a mental preview of a bad outcome, and that people high in intolerance of uncertainty get stuck in that arousal. This is a proposed model; much of the supporting evidence is correlational and some studies were very small: https://pmc.ncbi.nlm.nih.gov/articles/PMC4204511\n\nThe disaster-movie story, the 'phone on three percent' joke and the smoke-alarm comparison are comedy and metaphor, not study results. Everyone imagines bad outcomes sometimes; if worst-case thinking is constant or hard to control, a therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_liam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Your text got no reply. [0.3] Within ninety seconds, your brain has directed a disaster movie."
+  },
+  {
+   "id": "b",
+   "text": "Angry. Moving countries. Replaced by a better friend. [0.3] Reality: phone on three percent."
+  },
+  {
+   "id": "c",
+   "text": "Why? [0.2] Bad news grabs more attention than good news. [0.2] Your brain is a smoke alarm, not a camera."
+  },
+  {
+   "id": "d",
+   "text": "And missing information feels threatening, so your brain fills the blank with drama."
+  },
+  {
+   "id": "e",
+   "text": "So ask for the boring explanation first. [0.3] Silence is rarely a plot twist. It's usually a dead battery."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "neutral",
+       [
+        "ninety",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.3
+     ],
+     [
+      "ninety",
+      "@0",
+      400,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "DELIVERED.|NO REPLY.",
+     "at": "reply",
+     "tone": "dark",
+     "x": "@0"
+    }
+   }
+  ],
+  [
+   "a",
+   "directed",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "open",
+      "ex": [
+       "surprised",
+       [
+        "movie",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "NOW SHOWING:|DISASTER MOVIE",
+     "at": "directed",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "angry",
+       [
+        "Moving",
+        "worried"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "\"THEY'RE ANGRY\"",
+     "at": "Angry",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "Replaced",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "crossed",
+      "ex": "sad",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 240,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "REPLACED BY A|BETTER FRIEND",
+     "at": "Replaced",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "Reality",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "sleepy",
+       [
+        "percent",
+        "neutral"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "PHONE: 3%",
+     "at": "Reality",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "alarm",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "attention",
+      "board",
+      350,
+      1.4
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "BAD NEWS GRABS|MORE ATTENTION",
+     "at": "attention",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "smoke",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "surprised",
+       [
+        "camera",
+        "smile"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "SMOKE ALARM,|NOT A CAMERA",
+     "at": "smoke",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "worried",
+       [
+        "drama",
+        "surprised"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "BLANK =|THREATENING",
+     "at": "threatening",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "drama",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "cheer",
+      "ex": "surprised",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "BLANK FILLED|WITH DRAMA",
+     "at": "drama",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": [
+       "smile",
+       [
+        "boring",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "BORING EXPLANATION|FIRST",
+     "at": "boring",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "usually",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "USUALLY:|A DEAD BATTERY",
+     "at": "usually",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
