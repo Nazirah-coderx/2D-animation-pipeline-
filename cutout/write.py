@@ -281,7 +281,7 @@ def main(request_file):
         seen.add(beat_id)
         beats.append({"id": beat_id, "text": " ".join(b["text"].split())})
     story = {"id": story_id, "title": draft["title"].strip(), "kind": req["type"], "request": stamp,
-             "writer": model, "voice": "am_liam", "pace": PACE, "beats": beats}
+             "writer": model, "voice": "am_adam", "pace": PACE, "beats": beats}
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(story, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     note = "  CHECK EVERY FACT before using it." if req["type"] == "true" else ""

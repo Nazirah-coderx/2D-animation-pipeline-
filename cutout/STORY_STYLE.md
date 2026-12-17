@@ -3,7 +3,7 @@
 Taken from the owner's reference Short (252 words, 73 s) on 29 Nov 2026.
 
 ## Delivery
-- Voice `am_liam`. `pace.rate` 4.35 syllables a second, pauses included.
+- Voice `am_adam`. `pace.rate` 4.35 syllables a second, pauses included.
 - Breaths, not silences: about 0.3 s between sentences, nothing longer than 0.5 s.
 - The first word lands almost at once (`lead` 0.12).
 
