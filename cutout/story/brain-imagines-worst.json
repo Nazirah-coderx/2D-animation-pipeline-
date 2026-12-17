@@ -61,7 +61,7 @@
   },
   {
    "id": "b",
-   "text": "Angry. Moving countries. Replaced by a better friend. [0.3] Reality: phone on three percent."
+   "text": "They're angry, moving countries, replaced by a better friend. [0.3] Reality: phone on three percent."
   },
   {
    "id": "c",
@@ -123,7 +123,7 @@
     ],
     "card": {
      "text": "DELIVERED.|NO REPLY.",
-     "at": "reply",
+     "at": "text",
      "tone": "dark",
      "x": "@0"
     }
@@ -146,7 +146,7 @@
       "ex": [
        "surprised",
        [
-        "movie",
+        "brain",
         "worried"
        ]
       ],
@@ -216,7 +216,7 @@
     ],
     "card": {
      "text": "\"THEY'RE ANGRY\"",
-     "at": "Angry",
+     "at": "countries",
      "tone": "dark",
      "x": "@0"
     }
@@ -288,7 +288,7 @@
       "ex": [
        "sleepy",
        [
-        "percent",
+        "phone",
         "neutral"
        ]
       ],
@@ -388,7 +388,7 @@
       "ex": [
        "surprised",
        [
-        "camera",
+        "not",
         "smile"
        ]
       ],
@@ -435,7 +435,7 @@
       "ex": [
        "worried",
        [
-        "drama",
+        "blank",
         "surprised"
        ]
       ],
@@ -467,7 +467,7 @@
   ],
   [
    "d",
-   "drama",
+   "fills",
    "wsAct",
    {
     "scene": "rooftop",
@@ -498,7 +498,7 @@
     ],
     "card": {
      "text": "BLANK FILLED|WITH DRAMA",
-     "at": "drama",
+     "at": "fills",
      "tone": "dark",
      "x": "@0"
     }
