@@ -1,0 +1,838 @@
+{
+ "id": "forget-when-watched",
+ "title": "Why You Suddenly Forget Everything When Someone Watches You",
+ "youtube": {
+  "title": "Why You Suddenly Forget Everything When Someone Watches You",
+  "description": "Why you can make tea perfectly until somebody watches, and what psychology says is going on.\n\nSources:\n- Zajonc (1965), Social facilitation, Science 149(3681):269-274. Proposed that the presence of others raises arousal, which strengthens well-learned responses: it tends to help simple or well-practised tasks and hurt complex or unfamiliar ones. Later work is mixed, and researchers still debate whether mere presence or fear of evaluation is the cause: https://en.wikipedia.org/wiki/Social_facilitation\n- Beilock & Carr (2001), On the fragility of skilled performance: What governs choking under pressure?, Journal of Experimental Psychology: General 130(4):701-725. Reported in the APA Monitor: under pressure people become more self-conscious and try to control their actions, which disrupts well-practised performance. In the golf-putting study described there, novices trained to putt while being videotaped held up under pressure, while normally trained and distracted groups got worse: https://www.apa.org/monitor/feb02/athletes\n\nI could read only summaries of these papers, not the originals. The tea, the kettle and the centipede are comedy and metaphor, not study results. If performance anxiety feels overwhelming, a therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You're making tea like a champion. [0.3] Smooth, confident, basically a professional. [0.3] Then someone walks in and just watches."
+  },
+  {
+   "id": "b",
+   "text": "And suddenly your brain says: [0.2] kettle? What is a kettle? [0.3] Your hands forget how hands work, and you pour the tea next to the cup."
+  },
+  {
+   "id": "c",
+   "text": "Nothing about the task changed. [0.2] Only the audience did. [0.3] Psychologists have studied this for decades, starting with a 1965 paper on how other people's presence changes our performance."
+  },
+  {
+   "id": "d",
+   "text": "The classic idea: an audience raises your arousal. [0.2] That tends to help simple, well-practised things, and wreck the tricky or unfamiliar ones. [0.3] Researchers still argue about exactly why."
+  },
+  {
+   "id": "e",
+   "text": "Then there's choking. [0.2] Experiments on golfers suggest that under pressure, people start monitoring each step of something they normally do on autopilot. [0.3] It's like thinking about how you walk down the stairs. [0.2] Suddenly you can't."
+  },
+  {
+   "id": "f",
+   "text": "It's like a centipede being asked which leg goes first. [0.3] Self-consciousness turns autopilot into live commentary, and commentary is slow."
+  },
+  {
+   "id": "g",
+   "text": "So when someone watches, try this: [0.2] don't narrate your steps, just do the thing. [0.3] Nobody is grading your tea. [0.2] Except you."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "TEA LEVEL:|PROFESSIONAL",
+     "at": "tea",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "walks",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": -150,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "just",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "counter",
+      "dx": 280,
+      "yaw": -0.5,
+      "pose": "crossed",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.1
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "SOMEONE IS|WATCHING",
+     "at": "just",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "kettle",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "BRAIN: ERROR 404|KETTLE NOT FOUND",
+     "at": "brain",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "forget",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "HANDS: HOW DO|HANDS WORK?",
+     "at": "forget",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "pour",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      400,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      400,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "TEA: NEXT|TO THE CUP",
+     "at": "next",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "shrug",
+      "ex": "neutral",
+      "who": "gray"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "SAME TASK.|NEW AUDIENCE",
+     "at": "audience",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "decades",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "paper",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "1965: PEOPLE|CHANGE PERFORMANCE",
+     "at": "paper",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "think",
+      "ex": "alarm",
+      "who": "blue"
+     },
+     {
+      "at": "desk",
+      "dx": 260,
+      "yaw": -0.5,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "AUDIENCE =|MORE AROUSAL",
+     "at": "raises",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "simple",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "wreck",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "SIMPLE: HELPED|TRICKY: WRECKED",
+     "at": "wreck",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "argue",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "think",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "STILL DEBATED",
+     "at": "exactly",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "GOLFERS UNDER|PRESSURE",
+     "at": "golfers",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "monitoring",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "step",
+        "alarm"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "WATCHING|EVERY STEP",
+     "at": "step",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "walk",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "stairs",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "THINKING ABOUT|WALKING",
+     "at": "walk",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "WHICH LEG|GOES FIRST?",
+     "at": "leg",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "autopilot",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "sleepy",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "AUTOPILOT: LIVE|COMMENTARY",
+     "at": "turns",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "DON'T NARRATE|YOUR STEPS",
+     "at": "narrate",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "grading",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "NOBODY IS|GRADING TEA",
+     "at": "grading",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
