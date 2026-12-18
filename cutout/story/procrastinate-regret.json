@@ -1,0 +1,1002 @@
+{
+ "id": "procrastinate-regret",
+ "title": "Why You Procrastinate Even When You Know You'll Regret It",
+ "youtube": {
+  "title": "Why You Procrastinate Even When You Know You'll Regret It",
+  "description": "You have one important task, so naturally you've cleaned the kitchen, reorganised your desktop and researched staplers. Why we procrastinate even when we know we'll regret it.\n\nSources:\n- Sirois & Pychyl (2013), Procrastination and the Priority of Short-Term Mood Regulation: Consequences for Future Self, Social and Personality Psychology Compass 7(2):115-127. A review arguing that procrastination has a great deal to do with short-term mood repair and emotion regulation, especially when a task feels aversive, and that the costs of delay fall on the later self. It is a theoretical review, not a new experiment (abstract only): https://eprints.whiterose.ac.uk/id/eprint/91793/\n- Steel (2007), The nature of procrastination: A meta-analytic and theoretical review, Psychological Bulletin 133(1):65-94. Meta-analysis of 691 correlations; task aversiveness, task delay, low self-efficacy and impulsiveness were strong, consistent predictors, in line with Temporal Motivation Theory (expectancy theory plus hyperbolic discounting) (abstract summary only): https://prism.ucalgary.ca/handle/1880/47914\n\nThe staplers, the start-up joke and the cat videos are comedy. \"Make the first step small\" is a common-sense tip, not a finding from these papers. If procrastination is hurting your work or wellbeing, a counsellor or therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You have one important task. [0.3] Instead, you've cleaned the kitchen, reorganised your desktop, and researched the history of staplers. [0.2] But you'll start in five minutes."
+  },
+  {
+   "id": "b",
+   "text": "Five minutes pass. [0.2] New promise: five more minutes. [0.3] You're running a start-up with excellent branding and no product. [0.2] Meanwhile, the oven has never been so clean."
+  },
+  {
+   "id": "c",
+   "text": "Here's the uncomfortable part. [0.2] Researchers Sirois and Pychyl argue procrastination is less about time management and more about mood repair. [0.3] The task feels unpleasant, so you dodge the feeling."
+  },
+  {
+   "id": "d",
+   "text": "Dodging works instantly. [0.2] The relief is immediate, and the bill goes to future you. [0.3] Present you gets a snack. Future you gets the deadline."
+  },
+  {
+   "id": "e",
+   "text": "A big meta-analysis of 691 correlations found strong predictors: unpleasant tasks, rewards far in the future, low confidence, and impulsiveness. [0.3] Translation: a faraway reward loses to a funny video right now."
+  },
+  {
+   "id": "f",
+   "text": "Psychologists describe this with a simple idea: [0.2] the closer a reward is, the more it counts. [0.3] Deadlines are far away. Cat videos are right here."
+  },
+  {
+   "id": "g",
+   "text": "Okay, enough guilt. [0.2] So make the first step small and boring. [0.2] Two minutes. Terrible draft. [0.3] It's a tip, not a cure, but it's cheaper than another snack."
+  },
+  {
+   "id": "h",
+   "text": "Start now. [0.3] Or in five minutes. [0.2] We both know how that goes."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "TASK: IMPORTANT|STATUS: IGNORED",
+     "at": "important",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "reorganised",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "DESKTOP:|REORGANISED",
+     "at": "desktop",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "researched",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "HISTORY OF|STAPLERS",
+     "at": "history",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "five",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "START IN|5 MINUTES",
+     "at": "five",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "sleepy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "more",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "NEW PROMISE:|5 MORE MINUTES",
+     "at": "promise",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "running",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "START-UP:|NO PRODUCT",
+     "at": "branding",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "oven",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "OVEN: SPOTLESS",
+     "at": "never",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "Sirois",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "SIROIS &|PYCHYL",
+     "at": "Sirois",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "mood",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "hips",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "MOOD REPAIR,|NOT TIME MANAGEMENT",
+     "at": "management",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "dodge",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "DODGE THE|FEELING",
+     "at": "unpleasant",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "joy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "RELIEF: INSTANT",
+     "at": "works",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "bill",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "face",
+      "ex": "sad",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "shrug",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "BILL GOES TO|FUTURE YOU",
+     "at": "bill",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "think",
+      "ex": "neutral",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "691 CORRELATIONS|REVIEWED",
+     "at": "correlations",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "confidence",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "sleepy",
+       [
+        "confidence",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "PREDICTOR:|LOW CONFIDENCE",
+     "at": "confidence",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "funny",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": "laugh",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "FUNNY VIDEO|BEATS FAR REWARD",
+     "at": "funny",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "CLOSER REWARD =|MORE POWER",
+     "at": "closer",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "videos",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "laugh",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "CAT VIDEOS:|RIGHT HERE",
+     "at": "videos",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "SMALL, BORING|FIRST STEP",
+     "at": "first",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "cure",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "A TIP,|NOT A CURE",
+     "at": "cure",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "five",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "FIVE MINUTES.|OBVIOUSLY.",
+     "at": "five",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
