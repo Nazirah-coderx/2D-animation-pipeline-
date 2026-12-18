@@ -12,7 +12,7 @@ const Film = (() => {
     if (!hit) throw new Error(`word "${spec}" not found in beat ${beatId}`);
     return hit.s + (+m[2] || 0);
   }
-  const context = shot => ({ p: shot.p, at: spec => wordTime(shot.beatId, spec) - shot.start });
+  const context = shot => ({ p: shot.p, index: shot.index, enter: shot.enter, at: spec => wordTime(shot.beatId, spec) - shot.start });
   function buildShots() {
     shots = story.shots.map(([beatId, word, name, ...rest], i) => {
       const def = SHOT_LIBRARY[name];
@@ -27,7 +27,7 @@ const Film = (() => {
       s.index = i; s.dir = i % 2 ? -1 : 1;
       s.cues = s.def.cues ? s.def.cues(context(s), s.end - s.start) : [];
       // loud strikes move the camera
-      s.hits = s.def.endCard ? [] : s.cues.filter(([n, , gain]) => /^(hit|crash|thunder|thud)$/.test(n) && gain >= .18).map(([, at, gain]) => [at, gain]);
+      s.hits = s.def.endCard ? [] : s.cues.filter(([n, , gain]) => /^(hit|crash|thunder|thud|duum|bassdrop)$/.test(n) && gain >= .18).map(([, at, gain]) => [at, gain]);
     });
   }
   function buildCaptions() {

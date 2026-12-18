@@ -71,6 +71,15 @@ The older flat-sprite shots (`czStop`, `czWalk`, ... in `shots-cozy.js`, art in 
 `story/cozytest.json`, `story/likinggap.json`) are superseded by the doodle cast and kept only for
 reference.
 
+### Sound design (automatic plus hand-placed) - important to the owner
+`cutout/sound.py` mixes voice, music and effects; `wsAct` (shots-world.js `cues`) writes the cues. Automatic: a whoosh on every
+cut, footsteps for walkers, pop/tick/thud when a card lands (by tone), and cartoon reactions on expression changes (alarm = gasp +
+sting, sad = bwomp, laugh = boing, joy = sparkle). Hand-placed per shot: `"sfx":[[name, wordOrSeconds, gain, pan, length]]` with
+duum (big DUUUMM, shakes the camera), bassdrop, boomsus, rise, swell, sting, scratch, wah, bwomp, slidewhistle, rimshot, boing, bonk,
+gulp, clink, key, knock, zap, squeak, gasp, heart, tick, ding, sparkle, creak. Use dramatic hits (duum, bassdrop, boomsus) for
+surprises and funny ones (boing, wah, rimshot, slidewhistle) for jokes. Music: `ambient.chords` pad, optional `ambient.groove` (bpm) for
+a comedy bed. Music and effects sit on their own limited bus under the narrator (about 13 dB below speech), so they never cover it.
+
 ## B. Blender story shorts (3D), the `blender-story-shorts` skill
 
 Lives in `.claude/skills/blender-story-shorts/` (a project skill, loaded automatically by

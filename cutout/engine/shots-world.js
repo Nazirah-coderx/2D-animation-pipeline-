@@ -96,8 +96,38 @@ SHOT_LIBRARY.wsAct = {
     S.front(c, cam, t);
     if (p.card) { const cd = p.card, pop = ZY.popIn(t, tSpec(cd.at, T, d)); if (pop > .01) layer(c, cam, 1, () => wsCard(c, cam, cd, pop, cast, place, target, t)); }
   },
-  // sound effects: p.sfx = [[effect, wordOrSeconds, gain, pan, length], ...] (see EFFECTS in sound.py)
-  cues: (T, d) => (T.p.sfx || []).map(([n, w, g, pan, len]) => [n, tSpec(w, T, d), g === undefined ? .3 : g, pan || 0, len || 0])
+  // Sound design. Everything the viewer sees makes a sound, automatically (switch off with sfxAuto:false):
+  //   a whoosh on every cut, footsteps for walkers, a pop/tick/thud when a card lands (by its tone),
+  //   and a cartoon reaction whenever an expression changes (gasp+sting, joy sparkle, sad bwomp, laugh boing).
+  // p.sfx = [[effect, wordOrSeconds, gain, pan, length], ...] adds hand-placed hits (duum, bassdrop, boomsus,
+  // sting, scratch, wah, rimshot, slidewhistle, zap, knock, key, squeak ...; see EFFECTS in sound.py).
+  cues: (T, d) => {
+    const p = T.p, out = [], cast = p.cast || [];
+    if (p.sfxAuto !== false) {
+      if (T.index > 0) out.push(['whoosh', .02, .16, 0, .5]);
+      cast.forEach((m, i) => { if (m.walk) for (let s = .15 + i * .05; s < d - .1; s += WTC / 2) out.push(['step', s, .1, 0]); });
+      const react = (n, at, pan) => {
+        if (n === 'alarm') out.push(['gasp', at, .3, pan], ['sting', at + .02, .22, pan]);
+        else if (n === 'sad') out.push(['bwomp', at, .3, pan]);
+        else if (n === 'joy' || n === 'smile') out.push(['sparkle', at, .14, pan]);
+        else if (n === 'laugh') out.push(['boing', at, .3, pan]);
+        else if (n === 'think') out.push(['tick', at, .2, pan]);
+      };
+      cast.forEach((m, i) => {
+        const ex = m.ex, pan = cast.length > 1 ? (i ? .35 : -.35) : 0;
+        if (Array.isArray(ex)) ex.slice(1).forEach(([w, n]) => react(n, tSpec(w, T, d), pan));
+        else if (ex && ex !== 'neutral' && T.index > 0) react(ex, .3, pan);
+      });
+      if (p.card) {
+        const at = tSpec(p.card.at, T, d), tone = p.card.tone || 'dark';
+        if (tone === 'dark') out.push(['pop', at, .16], ['thud', at, .26]);
+        else if (tone === 'cool') out.push(['pop', at, .2], ['tick', at + .05, .2]);
+        else out.push(['pop', at, .26]);
+      }
+    }
+    for (const [n, w, g, pan, len] of (p.sfx || [])) out.push([n, tSpec(w, T, d), g === undefined ? .3 : g, pan || 0, len || 0]);
+    return out;
+  }
 };
 const smooth01 = u => { u = Math.min(1, Math.max(0, u)); return u * u * (3 - 2 * u); };
 // the original test shot (walking trio on the street)

@@ -372,7 +372,113 @@ def tick(_=0):
     return norm(filt(noise(len(t)), "bandpass", [1800, 5200]) * np.exp(-t * 120))
 
 
-EFFECTS = {f.__name__: f for f in (pour, crackle, birds, thunder, hit, thud, whoosh, step, splash, wood, creak, crash, clunk, shimmer, rise, heart, wash, drip, scratch, pop, ding, clink, boing, bonk, gulp, wah, sting, tick)}
+# --- cinematic hits, cartoon voices and foley --------------------------------------
+def duum(_=0):
+    """The big 'DUUUMM': a sub sweep, a body thump, a noise slam and a long dark tail."""
+    n = int(3.2 * SR)
+    t = np.arange(n) / SR
+    sub = np.sin(2 * np.pi * np.cumsum(46 + 70 * np.exp(-t * 7)) / SR) * np.exp(-t * 1.25)
+    body = np.sin(2 * np.pi * np.cumsum(92 + 90 * np.exp(-t * 9)) / SR) * np.exp(-t * 3.2)
+    slam = filt(noise(n), "bandpass", [90, 1800]) * np.exp(-t * 14)
+    tail = filt(noise(n), "lowpass", 240) * np.exp(-t * 1.5) * .35
+    return norm(sub * 1.0 + body * .7 + slam * .55 + tail) * np.minimum(1, t / .004)
+
+
+def bassdrop(_=0):
+    t = np.arange(int(1.8 * SR)) / SR
+    f = 28 + 140 * np.exp(-t * 3.2)
+    return norm(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 1.5)) * np.minimum(1, t / .01)
+
+
+def boomsus(_=0):
+    """Suspense boom: a slow swell that lands on a low hit."""
+    n = int(2.6 * SR)
+    t = np.arange(n) / SR
+    swell = filt(noise(n), "lowpass", 420, 3) * (t / 1.1).clip(0, 1) ** 2.2 * (t < 1.1)
+    k = int(1.1 * SR)
+    land = np.zeros(n)
+    h = hit(freq=52, dur=1.5)
+    land[k:k + len(h)] += h[: n - k]
+    return norm(norm(swell) * .55 + land)
+
+
+def swell(length):
+    t = np.arange(int(length * SR)) / SR
+    return norm(filt(noise(len(t)), "highpass", 1800)) * (t / length) ** 3 * np.minimum(1, (length - t) / .02 + .0)
+
+
+def slidewhistle(length=.7):
+    t = np.arange(int(length * SR)) / SR
+    f = 420 + 1500 * (t / length) ** 1.3
+    return norm(np.sin(2 * np.pi * np.cumsum(f * (1 + .01 * np.sin(2 * np.pi * 9 * t))) / SR)) * np.sin(np.pi * np.clip(t / length, 0, 1)) ** .5 * np.minimum(1, t / .01)
+
+
+def bwomp(_=0):
+    out = []
+    for f0, dur in ((196, .22), (147, .5)):
+        t = np.arange(int(dur * SR)) / SR
+        saw = 2 * ((np.cumsum(f0 * (1 - .12 * t / dur)) / SR) % 1) - 1
+        out.append(filt(saw, "lowpass", 900) * np.minimum(1, t / .015) * np.exp(-np.clip(t - dur * .55, 0, None) * 9))
+    return norm(np.concatenate(out))
+
+
+def squeak(_=0):
+    t = np.arange(int(.2 * SR)) / SR
+    return norm(np.sin(2 * np.pi * np.cumsum(1700 + 900 * t / .2 + 80 * np.sin(2 * np.pi * 30 * t)) / SR) * np.sin(np.pi * t / .2) ** .6)
+
+
+def gasp(_=0):
+    t = np.arange(int(.42 * SR)) / SR
+    env = np.sin(np.pi * np.clip(t / .42, 0, 1)) ** 1.6 * (1 + .4 * (t / .42))
+    return norm(filt(noise(len(t)), "bandpass", [700, 3400]) * env)
+
+
+def key(_=0):
+    t = np.arange(int(.09 * SR)) / SR
+    return norm(filt(noise(len(t)), "bandpass", [2200, 6500]) * np.exp(-t * 90) + .5 * np.sin(2 * np.pi * 900 * t) * np.exp(-t * 120))
+
+
+def knock(_=0):
+    x = np.zeros(int(.8 * SR))
+    for at in (0, .18, .36):
+        w = wood()
+        i = int(at * SR)
+        x[i:i + len(w)] += w * .9
+    return norm(x)
+
+
+def rimshot(_=0):
+    x = np.zeros(int(1.6 * SR))
+    for at, kind in ((0, "k"), (.22, "s"), (.44, "c")):
+        n = int(1.0 * SR) if kind == "c" else int(.25 * SR)
+        t = np.arange(n) / SR
+        if kind == "k":
+            h = np.sin(2 * np.pi * np.cumsum(120 * np.exp(-t * 18) + 45) / SR) * np.exp(-t * 14)
+        elif kind == "s":
+            h = filt(noise(n), "bandpass", [1200, 6000]) * np.exp(-t * 24) + np.sin(2 * np.pi * 190 * t) * np.exp(-t * 30) * .6
+        else:
+            h = filt(noise(n), "highpass", 4500) * np.exp(-t * 4.5)
+        i = int(at * SR)
+        x[i:i + n] += norm(h) * (.7 if kind == "c" else 1)
+    return norm(x)
+
+
+def zap(_=0):
+    t = np.arange(int(.35 * SR)) / SR
+    saw = 2 * ((np.cumsum(2400 * np.exp(-t * 11) + 180) / SR) % 1) - 1
+    return norm(filt(saw, "lowpass", 5000)) * np.exp(-t * 7)
+
+
+def sparkle(_=0):
+    x = np.zeros(int(1.6 * SR))
+    for k, m in enumerate((84, 88, 91, 96)):
+        c = chime(m, 1.2)
+        i = int(k * .07 * SR)
+        x[i:i + len(c)] += c * (1 - k * .15)
+    return norm(x)
+
+
+EFFECTS = {f.__name__: f for f in (pour, crackle, birds, thunder, hit, thud, whoosh, step, splash, wood, creak, crash, clunk, shimmer, rise, heart, wash, drip, scratch, pop, ding, clink, boing, bonk, gulp, wah, sting, tick, duum, bassdrop, boomsus, swell, slidewhistle, bwomp, squeak, gasp, key, knock, rimshot, zap, sparkle)}
 sfx = np.zeros((N, 2))
 for shot in info["shots"]:
     for name, at, gain, pan, length in shot["cues"]:
@@ -397,9 +503,11 @@ voice *= .13 / (np.sqrt(np.mean(voice[speech] ** 2)) + 1e-9)
 voice = compress(voice, .17, 2.2)  # level control only: no clipping or saturation on the narrator
 voice_st = np.stack([voice, voice], 1)  # dry and centred: no room or echo on the narrator
 env = np.clip(filt(np.abs(voice), "lowpass", 2.2, 1), 0, None)
-duck = 1 - .32 * np.clip(env / (np.percentile(env, 75) + 1e-9), 0, 1)
+duck = 1 - .5 * np.clip(env / (np.percentile(env, 75) + 1e-9), 0, 1)
 bed = (music + nature) * duck[:, None]
-mix = bed + sfx * (.65 + .35 * duck[:, None]) + voice_st
+# music and effects are limited on their own bus first, so a big hit never makes the limiter pump the narrator
+bus = limit(bed + sfx * (.65 + .35 * duck[:, None]), .55)
+mix = bus + voice_st
 fade = np.clip((DUR - T) / 1.4, 0, 1) * np.clip(T / .3, 0, 1)
 mix *= fade[:, None]
 out.parent.mkdir(parents=True, exist_ok=True)
