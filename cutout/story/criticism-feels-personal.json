@@ -1,0 +1,788 @@
+{
+ "id": "criticism-feels-personal",
+ "title": "Why Constructive Criticism Sometimes Feels Like a Personal Attack",
+ "youtube": {
+  "title": "Why Constructive Criticism Sometimes Feels Like a Personal Attack",
+  "description": "Why a note about a slide can feel like a trial of your whole personality, and what psychology says about it.\n\nSources:\n- Kluger & DeNisi (1996), The effects of feedback interventions on performance: a historical review, a meta-analysis, and a preliminary feedback intervention theory, Psychological Bulletin 119(2):254-284. Meta-analysis of 607 effect sizes: feedback helped on average (d = .41), but over one third of feedback interventions decreased performance. Their proposed theory is that effectiveness falls as attention moves from the task up toward the self: https://cris.huji.ac.il/en/publications/the-effects-of-feedback-interventions-on-performance-a-historical/\n- Self-affirmation theory (Steele, 1988), summarised with the experiments behind it: people are motivated to protect their sense of self-integrity and often respond defensively to threatening information; reflecting on an important value reduced defensiveness in studies such as Sherman, Nelson & Steele (2000). The evidence is described as preliminary, mixed on mechanisms, and effects vary by person and culture: https://en.wikipedia.org/wiki/Self-affirmation\n\nThe courtroom, the woods and the font are comedy. \"Attention drifts to the self\" is one proposed explanation, not a proven cause. Criticism can sting for many reasons; if it feels overwhelming, a therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Your manager says maybe make the font bigger. [0.3] Your brain hears: you are a fraud, your whole personality is wrong, and you should move to the woods."
+  },
+  {
+   "id": "b",
+   "text": "Notice what just happened. [0.3] One tiny suggestion about a slide, and suddenly your whole personality is on trial, with you as the defendant, the judge, and a very dramatic jury."
+  },
+  {
+   "id": "c",
+   "text": "Here's the thing. [0.2] We don't just do our work, we attach our self-image to it. [0.2] So a note about the work gets filed as a note about you."
+  },
+  {
+   "id": "d",
+   "text": "Psychologists describe a motive to protect our sense of being a good, capable person. [0.3] When a note threatens that, defence mode switches on before the useful part even lands."
+  },
+  {
+   "id": "e",
+   "text": "One big review of feedback studies found something wild. [0.2] Over a third of the time, feedback made performance worse. [0.2] One proposed reason: attention drifts from the task up to the self."
+  },
+  {
+   "id": "f",
+   "text": "The fix is surprisingly small. [0.3] Experiments suggest that reminding yourself of something you value makes people less defensive about threatening news. [0.2] It's not magic, and the effects vary, but it helps."
+  },
+  {
+   "id": "g",
+   "text": "So next time, pause and ask: is this a verdict on me, or a note about the font? [0.3] Your personality is not on trial. [0.2] Only the slide is."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -150,
+      "yaw": 0.5,
+      "pose": "think",
+      "ex": [
+       "neutral",
+       [
+        "fraud",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "desk",
+      "dx": 260,
+      "yaw": -0.5,
+      "pose": "point",
+      "talk": 1,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "NOTE: MAKE|FONT BIGGER",
+     "at": "font",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "hears",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "fraud",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "BRAIN HEARS:|YOU ARE A FRAUD",
+     "at": "fraud",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "move",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -300,
+      "walk": 1,
+      "dir": 1,
+      "pose": "hold",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "MOVING TO|THE WOODS",
+     "at": "move",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "hips",
+      "ex": "smile",
+      "who": "gray"
+     },
+     {
+      "at": "board",
+      "dx": 260,
+      "yaw": -0.4,
+      "pose": "crossed",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "TRIAL OF MY|PERSONALITY",
+     "at": "personality",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "dramatic",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -250,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "face",
+      "ex": "sad",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 80,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n2"
+     },
+     {
+      "at": "table",
+      "dx": 320,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "JURY: VERY|DRAMATIC",
+     "at": "dramatic",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": 100,
+      "yaw": 0.4,
+      "pose": "hips",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "MY WORK = ME?",
+     "at": "attach",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "filed",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "filed",
+        "alarm"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "NOTE ON WORK|FILED AS: ME",
+     "at": "filed",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "sense",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "PROTECT: I'M A|GOOD PERSON",
+     "at": "sense",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "defence",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": [
+       "neutral",
+       [
+        "defence",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "DEFENCE MODE:|ON",
+     "at": "defence",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "think",
+      "ex": "alarm",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "OVER 1/3 MADE|THINGS WORSE",
+     "at": "third",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "attention",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "think",
+       [
+        "drifts",
+        "sleepy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "ATTENTION:|TASK TO SELF",
+     "at": "drifts",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "REMEMBER WHAT|YOU VALUE",
+     "at": "value",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "magic",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "NOT MAGIC.|EFFECTS VARY",
+     "at": "magic",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -150,
+      "yaw": 0.5,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "verdict",
+        "neutral"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "desk",
+      "dx": 260,
+      "yaw": -0.5,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "VERDICT ON ME,|OR NOTE ON FONT?",
+     "at": "verdict",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "personality",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 240,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "NOT ON TRIAL",
+     "at": "not",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
