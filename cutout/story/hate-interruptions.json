@@ -1,0 +1,922 @@
+{
+ "id": "hate-interruptions",
+ "title": "Why You Sometimes Hate Being Interrupted",
+ "youtube": {
+  "title": "Why You Sometimes Hate Being Interrupted",
+  "description": "You're typing like a genius, someone says \"quick question,\" and your train of thought leaves without a forwarding address. Why interruptions feel so frustrating.\n\nSources:\n- Mark, Gudith & Klocke (2008), The cost of interrupted work: more speed and stress, CHI 2008 (pp. 107-110). In a lab email task with 48 participants, interrupted people finished faster than uninterrupted people but reported more stress, frustration, time pressure and effort. Small sample, mostly German university students, 20-minute blocks, simulated task: https://interruptions.net/literature/Mark-CHI08.pdf\n- Leroy (2009), Why is it so hard to do my work? The challenge of attention residue when switching between work tasks, Organizational Behavior and Human Decision Processes 109(2):168-181. In two experiments, people had trouble disengaging from an unfinished task, and performance on the next task suffered (abstract only): https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html\n\n\"Browser tab with the video still playing\" is a comparison, not a finding. \"Quick question has never once been quick\" is a joke. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    45,
+    52,
+    57,
+    60
+   ],
+   [
+    41,
+    48,
+    53,
+    57
+   ],
+   [
+    43,
+    50,
+    55,
+    59
+   ],
+   [
+    40,
+    47,
+    52,
+    55
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You're deep in the zone. [0.3] Typing like a genius, ideas flowing. [0.2] Then someone says: quick question."
+  },
+  {
+   "id": "b",
+   "text": "Poof. [0.2] Your train of thought is gone. [0.3] All that's left: what was I doing?"
+  },
+  {
+   "id": "c",
+   "text": "In one lab study, interrupted people worked faster, but felt more stressed and frustrated."
+  },
+  {
+   "id": "d",
+   "text": "Blame attention residue: part of your mind stays stuck on the old task."
+  },
+  {
+   "id": "e",
+   "text": "It's like closing a tab while the video keeps playing."
+  },
+  {
+   "id": "f",
+   "text": "So you're not dramatic. [0.2] Okay, slightly. [0.3] But quick question has never once been quick."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "hold",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "IN THE ZONE",
+     "at": "zone",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "zone",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "tick",
+      "like",
+      0.3
+     ],
+     [
+      "tick",
+      "genius",
+      0.3
+     ],
+     [
+      "rise",
+      "ideas",
+      0.3,
+      0,
+      2.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "someone",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "joy",
+       [
+        "quick",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 300,
+      "yaw": -0.5,
+      "pose": "point",
+      "talk": 1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "QUICK QUESTION",
+     "at": "quick",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "quick",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "scratch",
+      "quick",
+      0.4,
+      0,
+      0.5
+     ],
+     [
+      "sting",
+      "quick",
+      0.55
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "TRAIN OF THOUGHT:|GONE",
+     "at": "train",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "train",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "pop",
+      0.05,
+      0.5
+     ],
+     [
+      "whoosh",
+      0.1,
+      0.3,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "left",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "shrug",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "WHAT WAS|I DOING?",
+     "at": "was",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "was",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "bonk",
+      "left",
+      0.45
+     ],
+     [
+      "tick",
+      "was",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "LAB STUDY:|48 PEOPLE",
+     "at": "lab",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "lab",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "ding",
+      "lab",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "faster",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "treadmill",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "joy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "FASTER WORK",
+     "at": "faster",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "faster",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "whoosh",
+      "faster",
+      0.4,
+      0,
+      0.7
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "stressed",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "MORE STRESS +|FRUSTRATION",
+     "at": "stressed",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "stressed",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "heart",
+      "stressed",
+      0.4,
+      0,
+      2.2
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "ATTENTION|RESIDUE",
+     "at": "residue",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "residue",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "ding",
+      "residue",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "stuck",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "PART OF YOU:|STILL ON THE OLD TASK",
+     "at": "old",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "old",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "creak",
+      "stuck",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "TAB CLOSED.|VIDEO STILL PLAYING",
+     "at": "video",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "video",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "tick",
+      "closing",
+      0.35
+     ],
+     [
+      "boing",
+      "video",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "keeps",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "wah",
+      "keeps",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "NOT DRAMATIC",
+     "at": "not",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "not",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "ding",
+      "not",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "never",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "point",
+      "talk": 1,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "QUICK QUESTION:|NEVER QUICK",
+     "at": "once",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "once",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "sting",
+      "never",
+      0.4
+     ],
+     [
+      "wah",
+      "once",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
