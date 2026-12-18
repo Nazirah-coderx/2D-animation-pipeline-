@@ -1,0 +1,1681 @@
+{
+ "id": "nervous-when-watched-eating",
+ "title": "Why You Get Nervous When Someone Watches You Eat",
+ "youtube": {
+  "title": "Why You Get Nervous When Someone Watches You Eat",
+  "description": "You're eating like a civilised human being, then you notice someone watching and forget how forks work. Why being watched makes ordinary things feel strange.\n\nSources:\n- Gilovich, Medvec & Savitsky (2000), The spotlight effect in social judgment: An egocentric bias in estimates of the salience of one's own actions and appearance, Journal of Personality and Social Psychology 78(2):211-222. People wearing an embarrassing T-shirt greatly overestimated how many others noticed it, while people watching a recording of someone else in the shirt estimated much closer; participants also overestimated how much group-discussion partners noticed their performance. The authors attribute this to egocentric bias. I could read the citation and a secondary summary, not the full paper: https://www.kellogg.northwestern.edu/academics-research/research/detail/2000/the-spotlight-effect-in-social-judgment-an-egocentric-bias\n- Beilock & Carr (2001), On the fragility of skilled performance: What governs choking under pressure?, Journal of Experimental Psychology: General 130(4):701-725. As reported in the APA Monitor: under pressure people become more self-conscious and try to control well-practised actions, which can disrupt them. The research used tasks like golf putting, not eating: https://www.apa.org/monitor/feb02/athletes\n\nThe forks, the pea and the duchess are comedy. Applying choking research to eating is my comparison, not something these studies tested. \"The watcher is probably thinking about their own fork\" is a joke built on the spotlight finding that people notice less than we assume. If eating in front of others causes you real distress, a therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    50,
+    53,
+    57,
+    60
+   ],
+   [
+    55,
+    58,
+    62,
+    65
+   ],
+   [
+    48,
+    52,
+    58,
+    60
+   ]
+  ],
+  "groove": 100
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Dinner is going great. [0.3] You're eating like a civilised human being. Fork, bite, chew, repeat. [0.2] Then you notice someone is watching."
+  },
+  {
+   "id": "b",
+   "text": "And suddenly, forks are a new technology. [0.2] How hard do you chew? Is chewing even allowed? [0.3] You stab a single pea like it owes you money, and chase it around the plate."
+  },
+  {
+   "id": "c",
+   "text": "You start performing eating. [0.2] Tiny bites, slow chewing, [0.3] napkin dabs like a medieval duchess."
+  },
+  {
+   "id": "d",
+   "text": "Nothing changed about the pasta. [0.2] Only your awareness of being seen. [0.3] Eating runs on autopilot, and autopilot hates being supervised."
+  },
+  {
+   "id": "e",
+   "text": "Psychologists call one part of this the spotlight effect. [0.3] In a classic set of studies, people wearing an embarrassing T-shirt guessed far more people in the room noticed it than actually did. [0.2] People watching a recording of someone else in the shirt guessed much closer."
+  },
+  {
+   "id": "f",
+   "text": "One explanation is that your own embarrassment feels so loud you assume everyone can hear it."
+  },
+  {
+   "id": "g",
+   "text": "Add self-consciousness, and the automatic part breaks. [0.2] Research on choking under pressure suggests that watching each step of a skill can make it worse. [0.3] Even forks, presumably."
+  },
+  {
+   "id": "h",
+   "text": "Meanwhile, the watcher is probably thinking about their own food, their own fork, or whether someone is watching them."
+  },
+  {
+   "id": "i",
+   "text": "So next time someone watches you eat, remember: you are less interesting than the bread basket. [0.3] Eat the pea. [0.2] If they're still staring, the weird one is them."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "DINNER:|GOING GREAT",
+     "at": "eating",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "eating",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "clink",
+      "bite",
+      0.45
+     ],
+     [
+      "clink",
+      "chew",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "notice",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "notice",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 420,
+      "sit": 1,
+      "yaw": -1.0,
+      "pose": "chin",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "WATCHER|DETECTED",
+     "at": "someone",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "someone",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "sting",
+      "notice",
+      0.6
+     ],
+     [
+      "scratch",
+      "notice",
+      0.4,
+      0,
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "FORK: NEW|TECHNOLOGY",
+     "at": "forks",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "forks",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "boing",
+      "forks",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "hard",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "IS CHEWING|ALLOWED?",
+     "at": "even",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "even",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "gulp",
+      "hard",
+      0.5
+     ],
+     [
+      "bonk",
+      "even",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "stab",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "PEA: 1|YOU: 0",
+     "at": "pea",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "pea",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "clink",
+      "stab",
+      0.6
+     ],
+     [
+      "bonk",
+      "single",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "chase",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "whoosh",
+      "chase",
+      0.35,
+      0,
+      0.7
+     ],
+     [
+      "boing",
+      "around",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "NOW PERFORMING:|EATING",
+     "at": "performing",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "performing",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "ding",
+      "performing",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "bites",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "TINY BITES,|SLOW CHEWING",
+     "at": "chewing",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "chewing",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "clink",
+      "bites",
+      0.4
+     ],
+     [
+      "tick",
+      "slow",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "napkin",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "DUCHESS MODE",
+     "at": "medieval",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "medieval",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "ding",
+      "napkin",
+      0.4
+     ],
+     [
+      "ding",
+      "medieval",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "SAME PASTA.|NEW PRESSURE",
+     "at": "pasta",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "pasta",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "clink",
+      "pasta",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "awareness",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "AWARE OF|BEING SEEN",
+     "at": "being",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "being",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "heart",
+      "awareness",
+      0.4,
+      0,
+      2.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "runs",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "hates",
+        "sad"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "AUTOPILOT:|SUPERVISED",
+     "at": "hates",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "hates",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "creak",
+      "hates",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "spotlight",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "THE SPOTLIGHT|EFFECT",
+     "at": "spotlight",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "spotlight",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "ding",
+      "spotlight",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "classic",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "crossed",
+      "ex": [
+       "neutral",
+       [
+        "embarrassing",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "desk",
+      "dx": 260,
+      "yaw": -0.5,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "EMBARRASSING|T-SHIRT STUDY",
+     "at": "embarrassing",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "embarrassing",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "wah",
+      "actually",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "recording",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "OUTSIDERS GUESSED|MUCH CLOSER",
+     "at": "someone",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "someone",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "ding",
+      "someone",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "YOUR FEELINGS:|VERY LOUD",
+     "at": "loud",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "loud",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "heart",
+      "embarrassment",
+      0.45,
+      0,
+      3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "assume",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -250,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 200,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n5"
+     },
+     {
+      "at": "bench",
+      "dx": 500,
+      "yaw": -0.5,
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "EVERYONE CAN|HEAR IT",
+     "at": "everyone",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "everyone",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "boing",
+      "everyone",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": [
+       "alarm",
+       [
+        "part",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "AUTOPILOT:|OFFLINE",
+     "at": "automatic",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "automatic",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "scratch",
+      "automatic",
+      0.4,
+      0,
+      0.45
+     ],
+     [
+      "bonk",
+      "part",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "choking",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "CHOKING UNDER|PRESSURE",
+     "at": "choking",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "choking",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "tick",
+      "choking",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "forks",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "EVEN FORKS,|PRESUMABLY",
+     "at": "forks",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "forks",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "wah",
+      "forks",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": -0.4,
+      "pose": "chin",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "WATCHER'S MIND:|MY OWN FORK",
+     "at": "probably",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "probably",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "tick",
+      "probably",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "whether",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "chin",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "WHO WATCHES|THE WATCHER?",
+     "at": "whether",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "whether",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "ding",
+      "whether",
+      0.4
+     ],
+     [
+      "boing",
+      "someone",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "i",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "LESS INTERESTING|THAN THE BREAD",
+     "at": "interesting",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "interesting",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "ding",
+      "remember",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "i",
+   "staring",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": "laugh",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -1.0,
+      "pose": "chin",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "THE WEIRD ONE|IS THEM",
+     "at": "weird",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.02,
+      0.14,
+      0,
+      0
+     ],
+     [
+      "pop",
+      "weird",
+      0.22,
+      0,
+      0
+     ],
+     [
+      "clink",
+      "staring",
+      0.5
+     ],
+     [
+      "boing",
+      "weird",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}

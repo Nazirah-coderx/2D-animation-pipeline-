@@ -131,6 +131,28 @@ def chime(m, dur=4.0):
     return sum(np.sin(2 * np.pi * f * k * t) * np.exp(-t * (.9 + k * .8)) / k ** 1.6 for k in (1, 2.0, 3.01)) * np.minimum(1, t / .03)
 
 
+def groove(chords, bpm, hold=9.5):
+    """A light walking pizzicato bass, soft shaker and offbeat chord plinks: comedy-sketch music."""
+    out = np.zeros((N, 2))
+    beat = 60 / bpm
+    for k, at in enumerate(np.arange(0, DUR, beat)):
+        chord = chords[int(max(0, at + 1) / hold) % len(chords)]
+        i = int(at * SR)
+        if k % 2 == 0:
+            tn = np.arange(int(.38 * SR)) / SR
+            m = chord[0] - 12 + (7 if k % 8 == 6 else 0)
+            b = (np.sin(2 * np.pi * hz(m) * tn) + .3 * np.sin(2 * np.pi * hz(m) * 2 * tn)) * np.exp(-tn * 9) * np.minimum(1, tn / .004)
+            place(out, b, at, .9, -.1)
+        h = filt(noise(int(.05 * SR)), "highpass", 6500) * np.exp(-np.arange(int(.05 * SR)) / (.012 * SR))
+        place(out, h, at + (beat / 2 if k % 2 else 0), .12 + .06 * (k % 2), .3)
+        if k % 4 in (1, 3):
+            tn = np.arange(int(.3 * SR)) / SR
+            for mm in chord[1:]:
+                pl = np.sin(2 * np.pi * hz(mm + 12) * tn) * np.exp(-tn * 11) + .25 * np.sin(2 * np.pi * hz(mm + 24) * tn) * np.exp(-tn * 18)
+                place(out, pl, at + beat / 2, .14, rng.uniform(-.4, .4))
+    return reverb(out, 1.2, .18)
+
+
 music = rms_to(ambient_pad(story["ambient"]["chords"]), .036)
 notes = np.zeros((N, 2))
 chords = story["ambient"]["chords"]
@@ -138,6 +160,8 @@ for k, at in enumerate(np.arange(1.2, DUR - 3, 6.3)):
     chord = chords[int((at + 1) / 9.5) % len(chords)]
     place(notes, chime(chord[(k * 3) % len(chord)] + 12), at, .018, rng.uniform(-.5, .5))
 music += reverb(notes, 3.5, .55)
+if story["ambient"].get("groove"):
+    music += rms_to(groove(story["ambient"]["chords"], story["ambient"]["groove"]), .03)
 
 # --- nature: sea, wind and rain follow the shot on screen --------------------
 def follow(key, soften=.5):
@@ -285,7 +309,70 @@ def birds(length):
     return norm(x)
 
 
-EFFECTS = {f.__name__: f for f in (pour, crackle, birds, thunder, hit, thud, whoosh, step, splash, wood, creak, crash, clunk, shimmer, rise, heart, wash, drip, scratch)}
+# --- comedy and drama effects ---------------------------------------------------
+def pop(_=0):
+    t = np.arange(int(.14 * SR)) / SR
+    return norm(np.sin(2 * np.pi * np.cumsum(260 + 1500 * np.exp(-t * 40)) / SR) * np.exp(-t * 28))
+
+
+def ding(_=0):
+    t = np.arange(int(1.6 * SR)) / SR
+    return norm(sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * a for f, d, a in [(1319, 3.2, 1), (2637, 5, .35), (3951, 9, .15)]) * np.minimum(1, t / .003))
+
+
+def clink(_=0):
+    t = np.arange(int(.5 * SR)) / SR
+    return norm(sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * a for f, d, a in [(3140, 22, 1), (4720, 30, .7), (6310, 46, .5), (7900, 70, .3)]) * np.minimum(1, t / .0015))
+
+
+def boing(_=0):
+    t = np.arange(int(.9 * SR)) / SR
+    f = 150 + 330 * np.exp(-t * 3.3) * (.55 + .45 * np.cos(2 * np.pi * 5.2 * t))
+    return norm(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 3.2)) * np.minimum(1, t / .004)
+
+
+def bonk(_=0):
+    t = np.arange(int(.35 * SR)) / SR
+    return norm(np.sin(2 * np.pi * np.cumsum(260 * np.exp(-t * 9) + 110) / SR) * np.exp(-t * 14) + .35 * filt(noise(len(t)), "bandpass", [500, 1800]) * np.exp(-t * 70))
+
+
+def gulp(_=0):
+    t = np.arange(int(.38 * SR)) / SR
+    return norm(np.sin(2 * np.pi * np.cumsum(380 * np.exp(-t * 6) + 90) / SR) * np.exp(-t * 7) * (1 + .5 * np.sin(2 * np.pi * 22 * t)))
+
+
+def wah(_=0):
+    """Sad trombone: three falling notes and a long, wobbling last one."""
+    notes, out = [(233, .38), (220, .38), (208, .38), (196, 1.2)], []
+    for k, (f0, dur) in enumerate(notes):
+        t = np.arange(int(dur * SR)) / SR
+        vib = 1 + (.012 * np.sin(2 * np.pi * 5.5 * t) if k == 3 else 0)
+        f = f0 * vib * (1 - .06 * (t / dur) ** 2 * (k == 3))
+        saw = 2 * ((np.cumsum(f) / SR) % 1) - 1
+        bright = 700 + 900 * np.sin(np.pi * np.clip(t / dur, 0, 1))
+        x = sosfilt(butter(2, 1400, "lowpass", fs=SR, output="sos"), saw) * np.minimum(1, t / .03) * np.exp(-np.clip(t - dur * .7, 0, None) * 6)
+        out.append(x)
+    return norm(np.concatenate(out))
+
+
+def sting(_=0):
+    """A dramatic stab: a tight minor cluster, hard attack, quick fade."""
+    t = np.arange(int(1.5 * SR)) / SR
+    x = np.zeros(len(t))
+    for m in (50, 57, 62, 65, 69):
+        for det in (-.4, .4):
+            saw = 2 * (((hz(m) + det) * t) % 1) - 1
+            x += saw
+    x = filt(x, "lowpass", 2600) * np.exp(-t * 3.4) * np.minimum(1, t / .004)
+    return norm(x + .5 * hit(freq=70, dur=1.5)[: len(t)])
+
+
+def tick(_=0):
+    t = np.arange(int(.06 * SR)) / SR
+    return norm(filt(noise(len(t)), "bandpass", [1800, 5200]) * np.exp(-t * 120))
+
+
+EFFECTS = {f.__name__: f for f in (pour, crackle, birds, thunder, hit, thud, whoosh, step, splash, wood, creak, crash, clunk, shimmer, rise, heart, wash, drip, scratch, pop, ding, clink, boing, bonk, gulp, wah, sting, tick)}
 sfx = np.zeros((N, 2))
 for shot in info["shots"]:
     for name, at, gain, pan, length in shot["cues"]:

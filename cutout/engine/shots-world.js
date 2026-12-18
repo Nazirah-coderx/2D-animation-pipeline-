@@ -96,7 +96,8 @@ SHOT_LIBRARY.wsAct = {
     S.front(c, cam, t);
     if (p.card) { const cd = p.card, pop = ZY.popIn(t, tSpec(cd.at, T, d)); if (pop > .01) layer(c, cam, 1, () => wsCard(c, cam, cd, pop, cast, place, target, t)); }
   },
-  cues: () => []
+  // sound effects: p.sfx = [[effect, wordOrSeconds, gain, pan, length], ...] (see EFFECTS in sound.py)
+  cues: (T, d) => (T.p.sfx || []).map(([n, w, g, pan, len]) => [n, tSpec(w, T, d), g === undefined ? .3 : g, pan || 0, len || 0])
 };
 const smooth01 = u => { u = Math.min(1, Math.max(0, u)); return u * u * (3 - 2 * u); };
 // the original test shot (walking trio on the street)
