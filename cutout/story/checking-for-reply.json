@@ -1,0 +1,875 @@
+{
+ "id": "checking-for-reply",
+ "title": "Why You Keep Checking If Someone Has Replied to Your Message",
+ "youtube": {
+  "title": "Why You Keep Checking If Someone Has Replied to Your Message",
+  "description": "You send one message and check your phone every few seconds, rereading it like a crime scene. Why uncertainty and the need for reassurance keep us checking.\n\nSources:\n- de Berker, Rutledge, Mathys, Marshall, Cross, Dolan & Bestmann (2016), Computations of uncertainty mediate acute stress responses in humans, Nature Communications 7:10996. As reported in the UCL press release: 45 volunteers guessed which rocks hid snakes that gave a mild shock; stress was highest when the chance of a shock was 50%, and lowest when a shock was certain or impossible. A lab game with mild shocks, so real-world stress may differ: https://www.ucl.ac.uk/news/2016/mar/uncertainty-can-cause-more-stress-inevitable-pain\n- Baumeister & Leary (1995), The need to belong: desire for interpersonal attachments as a fundamental human motivation, Psychological Bulletin 117(3):497-529. A review proposing that people have a basic need to form and maintain stable, positive relationships: https://scholars.duke.edu/publication/677016\n\nNeither study is about texting. Linking a snake game and the need to belong to message-checking is my comparison, not something the studies tested. The theories (a meeting, asleep, a cult) are comedy. I could read only a press release and an abstract summary, not the full papers. If constant checking feels hard to control or causes you distress, a therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You send a message. [0.3] Three seconds later, you check your phone. [0.2] Nothing. [0.3] Then again. And again. And again."
+  },
+  {
+   "id": "b",
+   "text": "You reread your last message like a detective. [0.3] Was the full stop too cold? Was the emoji too warm?"
+  },
+  {
+   "id": "c",
+   "text": "Meanwhile, your brain writes theories: [0.2] they're in a meeting, they're asleep, they've joined a cult."
+  },
+  {
+   "id": "d",
+   "text": "A UCL experiment had people guess which rocks hid snakes that gave a mild shock. [0.3] Stress peaked at fifty-fifty odds, not when the shock was certain."
+  },
+  {
+   "id": "e",
+   "text": "Your brain finds a maybe harder than a clear answer. [0.3] So you keep refreshing, hoping the maybe turns into a yes."
+  },
+  {
+   "id": "f",
+   "text": "Add the need to belong. [0.2] Psychologists argue we have a basic need for stable, positive relationships, so a reply feels like proof you're still in one."
+  },
+  {
+   "id": "g",
+   "text": "Checking feels like control. [0.3] Staring at a phone has never once made it ring. [0.2] Put it face down, and the reply will arrive. Probably in the shower."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "MESSAGE SENT",
+     "at": "send",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "seconds",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "3 SECONDS|LATER",
+     "at": "seconds",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "ANALYSING|LAST MESSAGE",
+     "at": "reread",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "full",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "FULL STOP:|TOO COLD?",
+     "at": "stop",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "emoji",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "EMOJI:|TOO WARM?",
+     "at": "emoji",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "THEORY 1:|IN A MEETING",
+     "at": "meeting",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "asleep",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "sleepy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "THEORY 2:|ASLEEP",
+     "at": "asleep",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "joined",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "THEORY 3:|A CULT",
+     "at": "joined",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "UCL",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "UCL EXPERIMENT|(2016)",
+     "at": "UCL",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "rocks",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "ROCKS HIDE|SNAKES",
+     "at": "rocks",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "peaked",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "STRESS PEAKS:|50/50 ODDS",
+     "at": "peaked",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "sad",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "A MAYBE IS|HARD WORK",
+     "at": "harder",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "refreshing",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "REFRESH.|REFRESH.|REFRESH.",
+     "at": "refreshing",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "chin",
+      "ex": "smile",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "stable",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "STABLE, POSITIVE|RELATIONSHIPS",
+     "at": "stable",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "proof",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": "joy",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "REPLY = PROOF|YOU BELONG",
+     "at": "proof",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "CHECKING FEELS|LIKE CONTROL",
+     "at": "feels",
+     "tone": "cool",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "never",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "sad",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "STARING NEVER|MADE IT RING",
+     "at": "never",
+     "tone": "dark",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "face",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "THE REPLY|WILL FIND YOU",
+     "at": "reply",
+     "tone": "warm",
+     "x": "@0"
+    }
+   },
+   "whip"
+  ]
+ ]
+}
