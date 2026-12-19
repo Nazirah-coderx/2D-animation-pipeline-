@@ -1,0 +1,1568 @@
+{
+ "id": "bystander-effect-crowds",
+ "title": "Why Crowds Sometimes Fail to Help Someone in Trouble",
+ "youtube": {
+  "title": "Why Crowds Sometimes Fail to Help Someone in Trouble",
+  "description": "Why do crowds sometimes fail to help someone in trouble? A look at the bystander effect and diffusion of responsibility.\n\nSources (abstracts and summaries only; I could not open every original paper):\n- Darley & Latane (1968), Bystander intervention in emergencies: diffusion of responsibility, Journal of Personality and Social Psychology 8(4). Participants on an intercom heard a (recorded) victim have a seizure. The 85% and 31% figures I quote are for participants who believed they were alone with the victim versus in a six-person group, and who reported it while the seizure was still going, as given by the Simply Psychology summary (its per-condition participant counts do not add up, so treat the exact figures as approximate): https://www.simplypsychology.org/darley-latane-study.html Original: https://pubmed.ncbi.nlm.nih.gov/5645600\n- Fischer et al. (2011), The bystander-effect: a meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies, Psychological Bulletin 137(4):517-537. Overall, bystander presence reduced helping, but the effect was weaker, and in some dangerous emergencies not negative, which the authors link to dangerous situations being recognised faster as real emergencies: https://pred.uni-regensburg.de/id/eprint/20599/\n- Manning, Levine & Collins (2007), The Kitty Genovese murder and the social psychology of helping: the parable of the 38 witnesses, American Psychologist 62(6):555-562. Per the BPS Research Digest summary, the \"38 witnesses who did nothing\" account is largely a myth: about half a dozen witnesses were usable at trial, none reported seeing the stabbing, and one shouted at the attacker, who left at first: https://bps.org.uk/research-digest/truth-behind-story-kitty-genovese-and-bystander-effect\n\nNot from these sources: the explanation that everyone's calm looks like proof nothing is wrong (pluralistic ignorance) is a commonly cited account that I did not verify in these papers, and \"pick one person and tell them to call for help\" is common safety advice, not a finding. The platform scene and the train scene are illustrations. If you are in a real emergency, call your local emergency number. General information, not advice for any specific situation."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    63,
+    67
+   ],
+   [
+    53,
+    56,
+    60,
+    63
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    58,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "A woman collapses on a busy platform. [0.3] Thirty people just stand there watching. [0.3] Not one of them moves."
+  },
+  {
+   "id": "b",
+   "text": "You've probably done it too. [0.2] A stranger looks unwell on the train, and you wait. [0.3] Surely somebody else has it covered."
+  },
+  {
+   "id": "c",
+   "text": "That thought has a name: diffusion of responsibility. [0.3] The more people around, the less personally responsible each person feels."
+  },
+  {
+   "id": "d",
+   "text": "In 1968, psychologists John Darley and Bibb Latané tested it. [0.3] Students chatted over an intercom, and one voice, a recording, suddenly had a seizure, and went silent. [0.3] Students who thought they were alone with him mostly reported it while it was happening, about eighty-five percent. [0.3] With four others listening, only about thirty-one percent did, and they took much longer to act."
+  },
+  {
+   "id": "e",
+   "text": "Nobody was heartless. [0.2] They were unsure, and each one was watching the others. [0.3] A common explanation is that everyone's calm looks like proof that nothing is wrong."
+  },
+  {
+   "id": "f",
+   "text": "You may know the Kitty Genovese story, thirty-eight silent witnesses. [0.3] Researchers call that largely a myth. [0.2] About half a dozen witnesses were usable at trial, none reported seeing the stabbing, and one shouted at the attacker, scaring him off at first."
+  },
+  {
+   "id": "g",
+   "text": "And a review of studies found the effect is weaker when danger is obvious. [0.3] In dangerous emergencies, people saw the problem faster, and were more likely to help."
+  },
+  {
+   "id": "h",
+   "text": "So if you're in a crowd and something's wrong, don't wait for someone. [0.3] A common tip is to pick one person and say, you, call for help. [0.2] Be the somebody who steps in."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "pole",
+      "dx": -350,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "at": "pole",
+      "dx": -50,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "n1"
+     },
+     {
+      "at": "pole",
+      "dx": 250,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "n3"
+     },
+     {
+      "at": "pole",
+      "dx": 550,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      0.8
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.0
+     ]
+    ],
+    "card": {
+     "text": "A WOMAN|COLLAPSES",
+     "at": "collapses",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "thud",
+      "collapses",
+      0.9
+     ],
+     [
+      "gasp",
+      "collapses",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "stand",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": -350,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "blue"
+     },
+     {
+      "at": "aisle",
+      "dx": -50,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "n2"
+     },
+     {
+      "at": "aisle",
+      "dx": 250,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "n4"
+     },
+     {
+      "at": "aisle",
+      "dx": 550,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      0.8
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.0
+     ]
+    ],
+    "card": {
+     "text": "30 PEOPLE|WATCH",
+     "at": "people",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      "stand",
+      0.3,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "one",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "NOT ONE|MOVES",
+     "at": "one",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "one",
+      1.0
+     ],
+     [
+      "bassdrop",
+      "one",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "face",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "YOU'VE DONE|THIS TOO",
+     "at": "done",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "heart",
+      0.2,
+      0.3,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "stranger",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "think",
+      "who": "blue"
+     },
+     {
+      "at": "seat",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "lapHands",
+      "ex": "sleepy",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      380,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "A STRANGER|LOOKS UNWELL",
+     "at": "unwell",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "unwell",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "somebody",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "shrug",
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "\"SOMEBODY ELSE|HAS IT\"",
+     "at": "else",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "somebody",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "DIFFUSION OF|RESPONSIBILITY",
+     "at": "diffusion",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.1,
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "personally",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 240,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "shrug",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "MORE PEOPLE =|LESS RESPONSIBLE",
+     "at": "less",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "personally",
+      0.25,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "1968:|DARLEY & LATANÉ",
+     "at": "tested",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.05,
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "intercom",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "STUDENTS ON|AN INTERCOM",
+     "at": "recording",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "intercom",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "seizure",
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "A VOICE HAS|A SEIZURE",
+     "at": "seizure",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "seizure",
+      0.35
+     ],
+     [
+      "duum",
+      "seizure",
+      0.9
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "alone",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "ALONE WITH HIM:|~85% REPORT",
+     "at": "alone",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "eighty-five",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "four",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": -350,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "purple"
+     },
+     {
+      "at": "desks",
+      "dx": -70,
+      "sit": 1,
+      "yaw": 0.0,
+      "who": "n1"
+     },
+     {
+      "at": "desks",
+      "dx": 210,
+      "sit": 1,
+      "yaw": -0.4,
+      "who": "n4"
+     },
+     {
+      "at": "desks",
+      "dx": 490,
+      "sit": 1,
+      "yaw": -0.6,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      400,
+      0.8
+     ],
+     [
+      "end",
+      "cast",
+      400,
+      1.0
+     ]
+    ],
+    "card": {
+     "text": "4 OTHERS LISTENING:|~31% REPORT",
+     "at": "thirty-one",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "four",
+      0.3
+     ],
+     [
+      "duum",
+      "thirty-one",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "longer",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "treadmill",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "sleepy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "MUCH SLOWER|TO ACT",
+     "at": "longer",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      0.8,
+      0.3
+     ],
+     [
+      "tick",
+      1.6,
+      0.3
+     ],
+     [
+      "tick",
+      2.4,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "think",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "shrug",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "unsure",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "think",
+      "ex": "think",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 280,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "idle",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "UNSURE,|WATCHING OTHERS",
+     "at": "watching",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "watching",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "calm",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "EVERYONE CALM =|\"ALL FINE\"",
+     "at": "proof",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "proof",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "KITTY GENOVESE|38 WITNESSES?",
+     "at": "Genovese",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "creak",
+      0.5,
+      0.3,
+      0,
+      1.2
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "largely",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": "think",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "LARGELY|A MYTH",
+     "at": "largely",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "scratch",
+      "largely",
+      0.4,
+      0,
+      0.6
+     ],
+     [
+      "boomsus",
+      "largely",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "half",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "neutral",
+      "who": "blue"
+     },
+     {
+      "at": "board",
+      "dx": 260,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "~6 USABLE|WITNESSES",
+     "at": "half",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "half",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "shouted",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "fountain",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "alarm",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "ONE SHOUTED|AT THE ATTACKER",
+     "at": "shouted",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      "shouted",
+      0.4
+     ],
+     [
+      "whoosh",
+      "scaring",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "A REVIEW|OF STUDIES",
+     "at": "review",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "weaker",
+   "wsAct",
+   {
+    "scene": "road",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "OBVIOUS DANGER:|EFFECT WEAKER",
+     "at": "danger",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "weaker",
+      0.3,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "faster",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "point",
+      "ex": "alarm",
+      "who": "blue"
+     },
+     {
+      "at": "aisle",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "joy",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "SEEN FASTER,|MORE HELP",
+     "at": "likely",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "faster",
+      0.35
+     ],
+     [
+      "sparkle",
+      "likely",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "pole",
+      "dx": -350,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "neutral",
+      "who": "purple"
+     },
+     {
+      "at": "pole",
+      "dx": -50,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "n1"
+     },
+     {
+      "at": "pole",
+      "dx": 250,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "n5"
+     },
+     {
+      "at": "pole",
+      "dx": 550,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      0.8
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.0
+     ]
+    ],
+    "card": {
+     "text": "IN A CROWD?|DON'T WAIT",
+     "at": "wait",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      0.2,
+      0.3,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "pick",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": "alarm",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "\"YOU.|CALL FOR HELP.\"",
+     "at": "call",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "call",
+      0.8
+     ],
+     [
+      "ding",
+      "pick",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "somebody",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "BE THE|SOMEBODY",
+     "at": "somebody",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      0.6,
+      0.3
+     ],
+     [
+      "swell",
+      0.3,
+      0.25,
+      0,
+      2.5
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
