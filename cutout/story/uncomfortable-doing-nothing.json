@@ -1,0 +1,1553 @@
+{
+ "id": "uncomfortable-doing-nothing",
+ "title": "Why You Feel Uncomfortable Doing Nothing",
+ "youtube": {
+  "title": "Why You Feel Uncomfortable Doing Nothing",
+  "description": "People would rather shock themselves than sit quietly, and you feel guilty on the sofa doing nothing. Why doing nothing feels so uncomfortable.\n\nSources:\n- Wilson et al. (2014), Just think: The challenges of the disengaged mind, Science 345(6192):75-77. Across 11 studies, participants typically did not enjoy spending 6 to 15 minutes alone in a room with only their thoughts, enjoyed mundane external activities more, and many preferred giving themselves electric shocks to being left alone with their thoughts. The authors conclude that most people seem to prefer doing something rather than nothing, even if that something is negative (abstract only): https://pubmed.ncbi.nlm.nih.gov/24994650/\n- Hsee, Yang & Wang (2010), Idleness aversion and the need for justifiable busyness, Psychological Science 21(7):926-930. As summarised by the BPS Research Digest: with 98 students, 68% chose to wait idly when both drop-off locations offered the same chocolate, but 59% chose the 15-minute walk when the locations offered different chocolates; walkers reported being happier. Small student samples: https://bps.org.uk/research-digest/were-happier-when-busy-our-instinct-idleness\n- Bellezza, Paharia & Keinan (2017), Conspicuous consumption of time: When busyness and lack of leisure time become a status symbol, Journal of Consumer Research 44(1):118-138. Argues that busyness can signal status, because a busy person seems competent, ambitious and in demand; the effect depends on cultural values such as perceived social mobility, with differences between North America and Europe (abstract only): https://ideas.repec.org/a/oup/jconrs/v44y2017i1p118-138..html\n\nPutting the three together (\"your mind dislikes empty time, rest needs an excuse, productivity has become a personality\") is my summary, and the smoke-alarm line is a metaphor, not a finding. These studies do not show that rest is \"secretly productive\", and the shock study was a lab setting. If constant guilt about resting is affecting your wellbeing, a therapist can help. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ],
+  "groove": 92
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "People would literally shock themselves rather than sit quietly. [0.3] Meanwhile, you're on the sofa, doing nothing, and already feeling guilty."
+  },
+  {
+   "id": "b",
+   "text": "Ten seconds in, you've checked your phone, remembered laundry, and started planning a side hustle. [0.3] Rest has become a stressful activity."
+  },
+  {
+   "id": "c",
+   "text": "Here's the strange part. [0.2] In a set of studies, people sat alone for six to fifteen minutes with nothing to do. [0.3] Most didn't enjoy it, and many chose to give themselves an electric shock instead."
+  },
+  {
+   "id": "d",
+   "text": "Another study found something sneaky. [0.2] Left alone, most students chose to wait around. [0.3] But give them a tiny excuse, like a different chocolate bar, and most took a fifteen-minute walk. [0.2] The walkers ended up happier. [0.3] Same people, same free time. [0.2] Just a better excuse."
+  },
+  {
+   "id": "e",
+   "text": "Then there's status. [0.2] Researchers argue that being busy has become a flex: if you're busy, you must be in demand. [0.3] So doing nothing starts to feel like admitting you're not."
+  },
+  {
+   "id": "f",
+   "text": "Put it together: your mind dislikes empty time, rest needs an excuse, and productivity has become a personality. [0.3] Guilt is the smoke alarm for a rule nobody wrote down."
+  },
+  {
+   "id": "g",
+   "text": "None of this means resting is wrong. [0.2] It means the discomfort is a habit, not a verdict. [0.3] Your worth was never measured in output."
+  },
+  {
+   "id": "h",
+   "text": "So try ten minutes of nothing. [0.2] Set a timer, sit somewhere comfortable, and let the itch to do something pass. [0.3] If you start reaching for an electric shock, that's normal. [0.2] Please don't."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "lapHands",
+      "ex": [
+       "neutral",
+       [
+        "shock",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.3
+     ]
+    ],
+    "card": {
+     "text": "NOTHING.|OR A SHOCK?",
+     "at": "literally",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sting",
+      0.1,
+      0.5
+     ],
+     [
+      "duum",
+      "shock",
+      1.0
+     ],
+     [
+      "zap",
+      "shock",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "sofa",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "face",
+      "ex": [
+       "neutral",
+       [
+        "already",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "GUILT:|LOADING...",
+     "at": "already",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "bonk",
+      "already",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "10 SECONDS IN",
+     "at": "seconds",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "seconds",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "checked",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "PHONE:|CHECKED",
+     "at": "phone",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "key",
+      "checked",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "laundry",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": "alarm",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "LAUNDRY:|REMEMBERED",
+     "at": "laundry",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "slidewhistle",
+      "remembered",
+      0.35,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "planning",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "joy",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "SIDE HUSTLE|#47",
+     "at": "side",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "planning",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "stressful",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "treadmill",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "stressful",
+        "alarm"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "REST: NOW|STRESSFUL",
+     "at": "stressful",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "activity",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "A SET OF|STUDIES",
+     "at": "studies",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.05,
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "alone",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "lapHands",
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "ALONE: 6-15 MIN|NOTHING TO DO",
+     "at": "alone",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      1.0,
+      0.3
+     ],
+     [
+      "tick",
+      2.0,
+      0.3
+     ],
+     [
+      "tick",
+      3.0,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "enjoy",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "face",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "MOST DIDN'T|ENJOY IT",
+     "at": "enjoy",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": []
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "electric",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "sad",
+       [
+        "shock",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "MANY CHOSE|AN ELECTRIC SHOCK",
+     "at": "electric",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "electric",
+      0.45
+     ],
+     [
+      "duum",
+      "shock",
+      0.9
+     ],
+     [
+      "bassdrop",
+      "shock",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "sfx": [
+     [
+      "slidewhistle",
+      "found",
+      0.35,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "chose",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "lapHands",
+      "ex": "neutral",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "LEFT ALONE:|MOST WAIT",
+     "at": "wait",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "chose",
+      0.25
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "excuse",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "TINY EXCUSE:|DIFFERENT CHOCOLATE",
+     "at": "chocolate",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "chocolate",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "walk",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "15-MINUTE|WALK",
+     "at": "took",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": []
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "walkers",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "WALKERS:|HAPPIER",
+     "at": "ended",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": []
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "neutral",
+      "who": "gray"
+     },
+     {
+      "at": "desk",
+      "dx": 260,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "sfx": [
+     [
+      "sting",
+      0.05,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "flex",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": 100,
+      "yaw": 0.4,
+      "pose": "hips",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "BUSY = FLEX",
+     "at": "flex",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "flex",
+      0.35
+     ],
+     [
+      "bonk",
+      "flex",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "must",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "point",
+      "talk": 1,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "SO BUSY.|SO IMPORTANT.",
+     "at": "must",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "slidewhistle",
+      "must",
+      0.3,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "admitting",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "neutral",
+       [
+        "admitting",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "DOING NOTHING =|NOT IN DEMAND?",
+     "at": "admitting",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "wah",
+      "admitting",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "1. EMPTY TIME|FEELS BAD",
+     "at": "dislikes",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": []
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "excuse",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "2. REST NEEDS|AN EXCUSE",
+     "at": "needs",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": []
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "productivity",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "3. PRODUCTIVITY|= PERSONALITY",
+     "at": "become",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "productivity",
+      0.5
+     ],
+     [
+      "rimshot",
+      "personality",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "alarm",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "GUILT = SMOKE ALARM|FOR AN UNWRITTEN RULE",
+     "at": "rule",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "squeak",
+      "alarm",
+      0.45
+     ],
+     [
+      "squeak",
+      "for",
+      0.45
+     ],
+     [
+      "squeak",
+      "rule",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "RESTING ISN'T|WRONG",
+     "at": "resting",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.25,
+      0,
+      1.2
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "habit",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "lapHands",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "towel",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "A HABIT,|NOT A VERDICT",
+     "at": "habit",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "habit",
+      0.25
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "lapHands",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "10 MINUTES|OF NOTHING",
+     "at": "ten",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      "ten",
+      0.25,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "start",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "reaching",
+        "alarm"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "REACHING FOR|THE SHOCK",
+     "at": "reaching",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "reaching",
+      0.4
+     ],
+     [
+      "gasp",
+      "reaching",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "shock",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "laugh",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 240,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.7
+     ]
+    ],
+    "sfx": [
+     [
+      "rimshot",
+      1.1,
+      0.45
+     ],
+     [
+      "wah",
+      2.4,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
