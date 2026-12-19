@@ -1,0 +1,1590 @@
+{
+ "id": "brain-sees-what-you-expect",
+ "title": "How Your Brain Tricks You Into Seeing What You Expect",
+ "youtube": {
+  "title": "How Your Brain Tricks You Into Seeing What You Expect",
+  "description": "How does the brain use expectations when you see, hear and taste? A psychology look at perception, attention and prediction.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Simons & Chabris (1999), Gorillas in our midst: sustained inattentional blindness for dynamic events, Perception 28(9). In the classic video, observers counting basketball passes often missed a person in a gorilla suit; the APA Monitor summary says about half failed to notice it, and that it was on screen for nine seconds: https://www.apa.org/monitor/apr01/blindness\n- Bruner & Postman (1949), On the perception of incongruity: a paradigm, Journal of Personality 18(2):206-223. Playing cards, some altered (for example a red six of spades), were flashed at people; per a summary, altered cards caused hesitation, some people reported only the colour or the suit, and some reported a hybrid gray card. A later replication (Horner & Tung, 2011, Review of General Psychology) is listed as mixed, so it is best treated as an idea, not a law: https://forrt.org/flora-replication-atlas/doi/10.1111/j.1467-6494.1949.tb01241.x/\n- Plassmann et al. (2008), Marketing actions can modulate neural representations of experienced pleasantness, PNAS. fMRI study: raising the listed price of the same wine increased reported pleasantness and activity in the medial orbitofrontal cortex, a region thought to encode experienced pleasantness (abstract only): https://pubmed.ncbi.nlm.nih.gov/18195362/\n\nNot tested by these studies: the \"brain predicts then checks its guess\" framing is a popular theoretical view (predictive processing), and \"assumptions act like glasses\" is a metaphor. The gorilla gym scenes are illustrations; the real video is the Simons & Chabris original. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Quick test. [0.2] Now count the basketball passes. [0.3] Done? [0.3] Did you see the gorilla? [0.3] Too late, no scrolling back."
+  },
+  {
+   "id": "b",
+   "text": "In a famous experiment, about half of viewers missed a person in a gorilla suit, on screen for nine seconds. [0.3] They weren't blind. They were busy."
+  },
+  {
+   "id": "c",
+   "text": "Your brain doesn't record the world like a camera. [0.3] A popular view is that it predicts what's out there from what you expect, then checks the guess."
+  },
+  {
+   "id": "d",
+   "text": "In 1949, Jerome Bruner and Leo Postman flashed playing cards at people. [0.3] Some cards were rigged, like a red six of spades. [0.3] Some people hesitated, some named only the colour, and some saw a strange gray card."
+  },
+  {
+   "id": "e",
+   "text": "Later attempts to repeat it gave mixed results, so treat it as an idea, not a law. [0.3] Good science is allowed to be humble."
+  },
+  {
+   "id": "f",
+   "text": "Expectation can even change taste. [0.3] In a 2008 brain-scan study, people tasted the same wine with different price tags. [0.3] The pricier label raised their pleasantness ratings, and activity in a pleasure-related brain region."
+  },
+  {
+   "id": "g",
+   "text": "So your brain isn't lying, exactly. [0.2] It's predicting. [0.3] Usually that's fast and useful. [0.3] But sometimes it fills in what it expects, and misses what's actually there. [0.3] Your assumptions work like glasses. [0.3] You don't look through them, you look with them."
+  },
+  {
+   "id": "h",
+   "text": "So when you're certain you saw something, ask: did I see it, or did I expect it? [0.3] And always check for the gorilla."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": -250,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "mirror",
+      "dx": 50,
+      "yaw": 0.0,
+      "pose": "open",
+      "ex": "joy",
+      "who": "n1"
+     },
+     {
+      "at": "mirror",
+      "dx": 350,
+      "yaw": -0.4,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "blue"
+     },
+     {
+      "at": "mirror",
+      "dx": 650,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "joy",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.85
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.1
+     ]
+    ],
+    "card": {
+     "text": "COUNT THE|PASSES",
+     "at": "count",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "count",
+      0.3
+     ],
+     [
+      "tick",
+      1.5,
+      0.3
+     ],
+     [
+      "tick",
+      2.2,
+      0.3
+     ],
+     [
+      "tick",
+      2.9,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "basketball",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -300,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "joy",
+      "who": "gray"
+     },
+     {
+      "at": "bench",
+      "dx": 0,
+      "yaw": 0.0,
+      "pose": "hold",
+      "who": "n2"
+     },
+     {
+      "at": "bench",
+      "dx": 300,
+      "yaw": -0.4,
+      "pose": "open",
+      "ex": "joy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.15
+     ]
+    ],
+    "sfx": [
+     [
+      "whoosh",
+      "basketball",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "you",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": -300,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "mirror",
+      "dx": 450,
+      "walk": 1,
+      "dir": -1,
+      "yaw": -1.2,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.1
+     ]
+    ],
+    "card": {
+     "text": "THE GORILLA|WALKS THROUGH",
+     "at": "see",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "see",
+      1.0
+     ],
+     [
+      "bassdrop",
+      "see",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "late",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "TOO LATE.",
+     "at": "scrolling",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gasp",
+      "late",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "FAMOUS|EXPERIMENT",
+     "at": "famous",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.1,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "half",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "~HALF MISSED|THE GORILLA",
+     "at": "missed",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "half",
+      0.3
+     ],
+     [
+      "bassdrop",
+      "missed",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "nine",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "9 SECONDS|ON SCREEN",
+     "at": "screen",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      0.3,
+      0.3
+     ],
+     [
+      "tick",
+      0.9,
+      0.3
+     ],
+     [
+      "tick",
+      1.5,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "were",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "NOT BLIND.|BUSY.",
+     "at": "weren't",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "weren't",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "BRAIN ≠ CAMERA",
+     "at": "record",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.25,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "popular",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "IT PREDICTS|WHAT'S OUT THERE",
+     "at": "predicts",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      "popular",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "expect",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "FROM WHAT|YOU EXPECT",
+     "at": "expect",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "expect",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "checks",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "THEN CHECKS|THE GUESS",
+     "at": "checks",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "checks",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": "think",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "1949:|BRUNER & POSTMAN",
+     "at": "Bruner",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "playing",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "neutral",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "FLASHED|PLAYING CARDS",
+     "at": "playing",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "playing",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "rigged",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "alarm",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "RED SIX|OF SPADES?!",
+     "at": "six",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "rigged",
+      0.9
+     ],
+     [
+      "zap",
+      "six",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "hesitated",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "scratch",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "HESITATED",
+     "at": "hesitated",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "squeak",
+      "hesitated",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "strange",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "A STRANGE|GRAY CARD",
+     "at": "gray",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      "strange",
+      0.25,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "LATER TRIES:|MIXED RESULTS",
+     "at": "mixed",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "scratch",
+      "mixed",
+      0.4,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "idea",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "AN IDEA,|NOT A LAW",
+     "at": "idea",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "idea",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "joy",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 280,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "EXPECTATION|CHANGES TASTE",
+     "at": "even",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "clink",
+      "even",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "wine",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bar",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "SAME WINE.|DIFFERENT PRICE.",
+     "at": "price",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "wine",
+      0.3
+     ],
+     [
+      "ding",
+      "price",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "pricier",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "cooler",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "PRICIER LABEL =|MORE PLEASANT",
+     "at": "pricier",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "pricier",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "pleasure-related",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "think",
+      "ex": "think",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "BRAIN REGION|LINKED TO PLEASURE",
+     "at": "pleasure-related",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "pleasure-related",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "YOUR BRAIN|ISN'T LYING",
+     "at": "lying",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "fast",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "joy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "FAST.|USEFUL.",
+     "at": "fast",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "fast",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "fills",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "shelves",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "FILLS IN|WHAT IT EXPECTS",
+     "at": "fills",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "fills",
+      0.3
+     ],
+     [
+      "duum",
+      "misses",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "assumptions",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "pole",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "ASSUMPTIONS =|GLASSES",
+     "at": "assumptions",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "assumptions",
+      0.25,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "DID I SEE IT,|OR EXPECT IT?",
+     "at": "certain",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "certain",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "check",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": -300,
+      "yaw": 0.4,
+      "pose": "point",
+      "ex": "joy",
+      "who": "purple"
+     },
+     {
+      "at": "mirror",
+      "dx": 450,
+      "walk": 1,
+      "dir": -1,
+      "yaw": -1.2,
+      "pose": "idle",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.1
+     ]
+    ],
+    "card": {
+     "text": "CHECK FOR|THE GORILLA",
+     "at": "always",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "check",
+      0.7
+     ],
+     [
+      "rimshot",
+      "check",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
