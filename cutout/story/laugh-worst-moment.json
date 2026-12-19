@@ -65,11 +65,11 @@
   },
   {
    "id": "c",
-   "text": "Here's the odd part. [0.2] In Stanley Milgram's famous obedience experiments, fourteen of forty participants showed nervous laughter. [0.3] He called it out of place, even bizarre. [0.3] In a few, it became uncontrollable, and they said it didn't mean they were enjoying it."
+   "text": "Here's the odd part. [0.2] In Stanley Milgram's famous obedience experiments, fourteen of forty participants showed nervous laughter. [0.3] In a few, it became uncontrollable, and they said it didn't mean they were enjoying it."
   },
   {
    "id": "d",
-   "text": "So what's going on? [0.3] One idea: when emotion overwhelms you, your body may answer with the opposite expression. [0.3] Yale researchers found people overwhelmed by cute babies wanted to pinch their cheeks, and people cry at happy movies."
+   "text": "So what's going on? [0.3] One idea: when emotion overwhelms you, your body may answer with the opposite expression. [0.3] Yale researchers found people overwhelmed by cute babies wanted to pinch their cheeks."
   },
   {
    "id": "e",
@@ -77,7 +77,7 @@
   },
   {
    "id": "f",
-   "text": "Then there's the social part. [0.2] Robert Provine found laughter is thirty times more frequent around other people, and only ten to fifteen percent of lines before a laugh are even remotely funny. [0.3] Often, it's as dull as, I've got to go now."
+   "text": "Then there's the social part. [0.2] Robert Provine found laughter is thirty times more frequent around other people, and only ten to fifteen percent of lines before a laugh are even remotely funny."
   },
   {
    "id": "g",
@@ -532,54 +532,6 @@
   ],
   [
    "c",
-   "bizarre",
-   "wsAct",
-   {
-    "scene": "subway",
-    "tod": "night",
-    "cast": [
-     {
-      "at": "seat",
-      "dx": 0,
-      "sit": 1,
-      "yaw": 0.3,
-      "pose": "face",
-      "ex": "alarm",
-      "who": "blue"
-     }
-    ],
-    "cam": [
-     [
-      0,
-      "@0",
-      380,
-      1.5
-     ],
-     [
-      "end",
-      "@0",
-      380,
-      1.9
-     ]
-    ],
-    "card": {
-     "text": "\"OUT OF PLACE,|EVEN BIZARRE\"",
-     "at": "bizarre",
-     "tone": "cool",
-     "x": "@0"
-    },
-    "sfx": [
-     [
-      "gasp",
-      "bizarre",
-      0.35
-     ]
-    ]
-   },
-   "whip"
-  ],
-  [
-   "c",
    "uncontrollable",
    "wsAct",
    {
@@ -817,60 +769,6 @@
      [
       "pop",
       "babies",
-      0.3
-     ]
-    ]
-   },
-   "whip"
-  ],
-  [
-   "d",
-   "cry",
-   "wsAct",
-   {
-    "scene": "living",
-    "tod": "indoorWarm",
-    "cast": [
-     {
-      "at": "sofa",
-      "dx": 0,
-      "sit": 1,
-      "yaw": 0.3,
-      "pose": "face",
-      "ex": [
-       "joy",
-       [
-        "happy",
-        "sad"
-       ]
-      ],
-      "who": "blue"
-     }
-    ],
-    "cam": [
-     [
-      0,
-      "@0",
-      450,
-      1.4
-     ],
-     [
-      "end",
-      "@0",
-      450,
-      1.8
-     ]
-    ],
-    "card": {
-     "text": "CRYING AT|HAPPY MOVIES",
-     "at": "happy",
-     "tone": "warm",
-     "x": "@0"
-    },
-    "sfx": [
-     [
-      "sparkle",
-      "cry",
       0.3
      ]
     ]
@@ -1185,61 +1083,6 @@
       "tick",
       "ten",
       0.3
-     ]
-    ]
-   },
-   "whip"
-  ],
-  [
-   "f",
-   "dull",
-   "wsAct",
-   {
-    "scene": "subway",
-    "tod": "day",
-    "cast": [
-     {
-      "at": "pole",
-      "dx": -150,
-      "yaw": 0.4,
-      "pose": "wave",
-      "ex": "smile",
-      "who": "gray"
-     },
-     {
-      "at": "pole",
-      "dx": 250,
-      "yaw": -0.5,
-      "pose": "idle",
-      "ex": "laugh",
-      "who": "n2"
-     }
-    ],
-    "cam": [
-     [
-      0,
-      "cast",
-      420,
-      1.3
-     ],
-     [
-      "end",
-      "cast",
-      420,
-      1.6
-     ]
-    ],
-    "card": {
-     "text": "\"I'VE GOT|TO GO NOW\"",
-     "at": "got",
-     "tone": "warm",
-     "x": "@0"
-    },
-    "sfx": [
-     [
-      "rimshot",
-      "got",
-      0.4
      ]
     ]
    },
