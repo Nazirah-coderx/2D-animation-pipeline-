@@ -756,14 +756,14 @@
     ],
     "card": {
      "text": "CUTE BABY:|PINCH CHEEKS",
-     "at": "cheeks",
+     "at": "pinch",
      "tone": "warm",
      "x": "@0"
     },
     "sfx": [
      [
       "squeak",
-      "cheeks",
+      "pinch",
       0.4
      ],
      [
