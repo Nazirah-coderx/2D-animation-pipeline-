@@ -1,0 +1,1503 @@
+{
+ "id": "laugh-worst-moment",
+ "title": "Why You Sometimes Laugh at the Worst Possible Moment",
+ "youtube": {
+  "title": "Why You Sometimes Laugh at the Worst Possible Moment",
+  "description": "Why do we laugh when it's the worst possible time? A psychology look at nervous laughter and emotional reactions.\n\nSources (I read abstracts, summaries and the Milgram paper text, not every paper in full):\n- Milgram (1963), Behavioral study of obedience, Journal of Abnormal and Social Psychology 67(4):371-378. Milgram reports that 14 of 40 subjects showed definite signs of nervous laughter and smiling, which seemed out of place, and that in some it developed into uncontrollable seizures; subjects said it did not mean they enjoyed shocking the victim. https://www.psy.miami.edu/_assets/pdf/rpo-articles/milgram-1963.pdf\n- Aragon, Clark, Dyer & Bargh (2015), Dimorphous expressions of positive emotion, Psychological Science. People overwhelmed by cute babies reported wanting to pinch their cheeks, similar to crying at happy moments; the authors suggest these opposite-looking reactions help regulate strong emotion. Via the APA/Psychological Science news release: https://www.psychologicalscience.org/news/releases/tears-of-joy-may-help-us-maintain-emotional-balance.html\n- Robert Provine's laughter research, as summarised by the APA Monitor (2006): laughter was about 30 times more frequent in social than solitary situations, and only 10 to 15 percent of lines before a laugh were even remotely funny. https://www.apa.org/monitor/jun06/laughing\n\nImportant: the Aragon studies were about positive emotion, not nervous laughter. Calling nervous laughter a \"close cousin\" and saying it may release tension are my hypotheses, not tested findings. The funeral, layoff and phone scenes are jokes. General information, not a diagnosis."
+ },
+ "voice": "bm_fable",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    50,
+    57,
+    64,
+    65
+   ],
+   [
+    46,
+    53,
+    60,
+    62
+   ],
+   [
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    45,
+    52,
+    59,
+    60
+   ],
+   [
+    43,
+    50,
+    57,
+    58
+   ],
+   [
+    46,
+    53,
+    57,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Someone trips at a funeral, and you laugh. [0.3] Brilliant. You're a monster. [0.3] Or you're just human."
+  },
+  {
+   "id": "b",
+   "text": "Your boss announces layoffs, and you smirk. [0.2] Your friend shows a cracked phone, and you giggle. [0.3] Your face is doing the one thing you begged it not to."
+  },
+  {
+   "id": "c",
+   "text": "Here's the odd part. [0.2] In Stanley Milgram's famous obedience experiments, fourteen of forty participants showed nervous laughter. [0.3] He called it out of place, even bizarre. [0.3] In a few, it became uncontrollable, and they said it didn't mean they were enjoying it."
+  },
+  {
+   "id": "d",
+   "text": "So what's going on? [0.3] One idea: when emotion overwhelms you, your body may answer with the opposite expression. [0.3] Yale researchers found people overwhelmed by cute babies wanted to pinch their cheeks, and people cry at happy movies."
+  },
+  {
+   "id": "e",
+   "text": "The authors suggest this helps people regain emotional balance. [0.3] Nervous laughter looks like a close cousin, though those studies didn't test that directly."
+  },
+  {
+   "id": "f",
+   "text": "Then there's the social part. [0.2] Robert Provine found laughter is thirty times more frequent around other people, and only ten to fifteen percent of lines before a laugh are even remotely funny. [0.3] Often, it's as dull as, I've got to go now."
+  },
+  {
+   "id": "g",
+   "text": "So an awkward laugh may be tension leaking out, not a verdict on your character. [0.3] It doesn't mean you're cruel."
+  },
+  {
+   "id": "h",
+   "text": "So next time you laugh at the worst moment, don't panic. [0.3] Your brain is overloaded. [0.3] Apologise, avoid eye contact with your friend, and survive."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "and",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 260,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": "sad",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "FUNERAL.|SOMEONE TRIPS.",
+     "at": "trips",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "thud",
+      "trips",
+      0.5
+     ],
+     [
+      "boing",
+      "and",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "monster",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.2
+     ]
+    ],
+    "card": {
+     "text": "MONSTER?",
+     "at": "monster",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "monster",
+      1.0
+     ],
+     [
+      "bassdrop",
+      "monster",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "just",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "JUST HUMAN",
+     "at": "just",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "just",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "at": "board",
+      "dx": 260,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "LAYOFFS|ANNOUNCED",
+     "at": "layoffs",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sting",
+      0.1,
+      0.4
+     ],
+     [
+      "pop",
+      0.9,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "cracked",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "hold",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "CRACKED|PHONE",
+     "at": "cracked",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "clink",
+      "cracked",
+      0.4
+     ],
+     [
+      "squeak",
+      2.2,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "begged",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "hips",
+      "ex": [
+       "alarm",
+       [
+        "begged",
+        "laugh"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "FACE:|TRAITOR",
+     "at": "face",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "begged",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "MILGRAM'S|OBEDIENCE STUDIES",
+     "at": "odd",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.05,
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "experiments",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "14 OF 40|NERVOUS LAUGHTER",
+     "at": "fourteen",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "fourteen",
+      0.3
+     ],
+     [
+      "ding",
+      "forty",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "bizarre",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "\"OUT OF PLACE,|EVEN BIZARRE\"",
+     "at": "bizarre",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gasp",
+      "bizarre",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "uncontrollable",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": "laugh",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "UNCONTROLLABLE",
+     "at": "uncontrollable",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      "uncontrollable",
+      0.25,
+      0,
+      1.5
+     ],
+     [
+      "boing",
+      "said",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "enjoying",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "NOT ENJOYING IT",
+     "at": "enjoying",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": []
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "SO WHAT'S|GOING ON?",
+     "at": "going",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      0.9,
+      0.7
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "overwhelms",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": 100,
+      "yaw": 0.4,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "OVERWHELMED:|OPPOSITE EXPRESSION",
+     "at": "opposite",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "overwhelms",
+      0.3,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "babies",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "CUTE BABY:|PINCH CHEEKS",
+     "at": "cheeks",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "squeak",
+      "cheeks",
+      0.4
+     ],
+     [
+      "pop",
+      "babies",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "cry",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "joy",
+       [
+        "happy",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "CRYING AT|HAPPY MOVIES",
+     "at": "happy",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "cry",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "neutral",
+      "who": "gray"
+     },
+     {
+      "at": "desk",
+      "dx": 260,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "THE AUTHORS|SUGGEST...",
+     "at": "authors",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "balance",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "EMOTIONAL|BALANCE",
+     "at": "balance",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "balance",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "cousin",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "think",
+      "ex": "think",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "shrug",
+      "talk": 1,
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "A CLOSE COUSIN?|NOT TESTED",
+     "at": "cousin",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "cousin",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "open",
+      "ex": "laugh",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "laugh",
+      "talk": 1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "THE SOCIAL|PART",
+     "at": "social",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      0.5,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "thirty",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "30x MORE|WITH OTHER PEOPLE",
+     "at": "thirty",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "thirty",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "percent",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "shelves",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "10-15% OF|PRE-LAUGH LINES|ARE FUNNY",
+     "at": "percent",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "ten",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "dull",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "pole",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "wave",
+      "ex": "smile",
+      "who": "gray"
+     },
+     {
+      "at": "pole",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": "laugh",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "\"I'VE GOT|TO GO NOW\"",
+     "at": "got",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "got",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "lapHands",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "TENSION|LEAKING OUT",
+     "at": "tension",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.3,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "mean",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "NOT CRUEL",
+     "at": "mean",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "mean",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "DON'T PANIC",
+     "at": "panic",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gulp",
+      "panic",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "overloaded",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "BRAIN:|OVERLOADED",
+     "at": "brain",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "overloaded",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "avoid",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "crossed",
+      "ex": "neutral",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "AVOID|EYE CONTACT",
+     "at": "contact",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "friend",
+      0.4
+     ],
+     [
+      "boing",
+      "friend",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
