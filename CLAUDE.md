@@ -102,3 +102,6 @@ Claude Code in this repo). It builds a 3D animated story and renders an MP4 with
 
 Both start the same way: a script in the style of `cutout/STORY_STYLE.md`, approved by the
 owner, then narration with word timings, then shots, then render.
+
+
+**Owner rule (Dec 2026):** no beat/groove background bed and no 'loser' sounds (wah, bwomp) in any video. `sound.py` ignores `ambient.groove` and mutes those effects; use only the soft chord pad under the voice.

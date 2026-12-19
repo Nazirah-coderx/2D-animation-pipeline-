@@ -160,7 +160,7 @@ for k, at in enumerate(np.arange(1.2, DUR - 3, 6.3)):
     chord = chords[int((at + 1) / 9.5) % len(chords)]
     place(notes, chime(chord[(k * 3) % len(chord)] + 12), at, .018, rng.uniform(-.5, .5))
 music += reverb(notes, 3.5, .55)
-if story["ambient"].get("groove"):
+if False and story["ambient"].get("groove"):  # owner: no beat/groove bed, pad only
     music += rms_to(groove(story["ambient"]["chords"], story["ambient"]["groove"]), .03)
 
 # --- nature: sea, wind and rain follow the shot on screen --------------------
@@ -478,10 +478,13 @@ def sparkle(_=0):
     return norm(x)
 
 
+MUTED = {'wah', 'bwomp'}  # owner: no 'loser' / sad-trombone sounds
 EFFECTS = {f.__name__: f for f in (pour, crackle, birds, thunder, hit, thud, whoosh, step, splash, wood, creak, crash, clunk, shimmer, rise, heart, wash, drip, scratch, pop, ding, clink, boing, bonk, gulp, wah, sting, tick, duum, bassdrop, boomsus, swell, slidewhistle, bwomp, squeak, gasp, key, knock, rimshot, zap, sparkle)}
 sfx = np.zeros((N, 2))
 for shot in info["shots"]:
     for name, at, gain, pan, length in shot["cues"]:
+        if name in MUTED:
+            continue
         place(sfx, EFFECTS[name](length) if length else EFFECTS[name](), at, gain * .62, pan)
 sfx = reverb(sfx, 2.2, .22)
 
