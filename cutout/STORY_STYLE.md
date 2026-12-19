@@ -26,3 +26,10 @@ Borrow the rhythm, never the sentences: a script must not reuse lines from a ref
 
 For true stories keep the same rhythm, and every claim must be checked: the shape never
 justifies an invented detail.
+
+## Hook and retention rules (owner's standing instruction)
+- Seconds 1-3 must grab: a surprising statement, a funny relatable situation, an intriguing question or an unexpected observation. Never a greeting, an introduction or a definition.
+- The first shot is already in motion with a bold card or a visual gag (and a sound hit: duum, scratch, boing), not a calm establishing shot.
+- Seconds 3-20 keep a question open: set up a mystery or "wait, what?" and pay it off a little at a time with a relatable example, a twist, or a pattern break (scene change, scale change, camera snap, sudden sound).
+- No slow explanations: one idea per beat, concrete before abstract, jokes carry the science.
+- Give a reason to stay: promise or tease the payoff early ("and the weirdest part is...") and land it at the end with a memorable line that echoes the hook.
