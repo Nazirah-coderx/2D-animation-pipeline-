@@ -1,0 +1,1659 @@
+{
+ "id": "old-memories-feel-beautiful",
+ "title": "Why Old Memories Suddenly Feel More Beautiful Than They Really Were",
+ "youtube": {
+  "title": "Why Old Memories Suddenly Feel More Beautiful Than They Really Were",
+  "description": "Why do old memories feel so much better than they were? A psychology look at the rosy view, fading emotions and nostalgia.\n\nSources (I read abstracts and summaries, not the full papers):\n- Mitchell, Thompson, Peterson & Cronk (1997), Temporal adjustments in the evaluation of events: The \"rosy view\", Journal of Experimental Social Psychology. Three events (a trip to Europe, a Thanksgiving vacation, a three-week bicycle trip): people expected more than they got, rated the experience lower while it was happening, then recalled it more positively within days. https://www.kellogg.northwestern.edu/academics-research/research/detail/1997/temporal-adjustments-in-the-evaluation-of-events-the-rosy\n- Walker, Skowronski & Thompson (2003), Life is pleasant, and memory helps to keep it that way!, Review of General Psychology 7(2). Review of studies: pleasant emotions tend to fade more slowly than unpleasant ones; the authors describe it as emotional fading, not repression or a memory error, and say it was weaker in people with more depression symptoms. Via the APA press release: https://www.apa.org/news/press/releases/2003/06/happy-memory\n- Sedikides & Wildschut, Finding meaning in nostalgia, Review of General Psychology. Nostalgia is a sentimental longing for one's past; the authors say it increases social connectedness, which helps people find meaning in life (in-press manuscript): https://eprints.soton.ac.uk/407780/1/Sedikides_Wildschut_in_press_Review_of_General_Psychology.docx\n\nThe bicycle, photo and traffic scenes are illustrations and jokes, not study findings. Memory research is broad and these three sources are not the whole picture. General information, not a diagnosis. If low mood is affecting you, a professional can help."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ],
+  "groove": 84
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Remember the good old days? [0.3] The ones that felt perfect? [0.4] They weren't. Your brain just edited them."
+  },
+  {
+   "id": "b",
+   "text": "You find an old photo. [0.2] Suddenly that cramped apartment, that awful road trip, that exhausting school year feels like paradise. [0.3] You've forgotten the stress and the argument in the car."
+  },
+  {
+   "id": "c",
+   "text": "Here's the odd part. [0.2] Researchers followed people on a three-week bicycle trip, a Thanksgiving break, and a holiday in Europe. [0.3] Beforehand, they expected bliss. During the trip, it was worse than expected. [0.3] But within days, they remembered it as far better."
+  },
+  {
+   "id": "d",
+   "text": "Psychologists call it the rosy view. [0.3] A review of studies found that pleasant emotions tend to fade more slowly than unpleasant ones. [0.3] The bad day is still in there. The sting just wears off."
+  },
+  {
+   "id": "e",
+   "text": "The authors say this isn't a glitch, and it isn't repression. [0.3] You still remember the bad parts. They just hurt less, which is a healthy way of coping."
+  },
+  {
+   "id": "f",
+   "text": "Now add nostalgia. [0.2] Researchers describe it as a sentimental longing for the past, a mix of warmth and ache. [0.3] It tends to make people feel more connected to others, and more sure that life means something."
+  },
+  {
+   "id": "g",
+   "text": "So the past isn't fake. [0.2] It's filtered. [0.3] Though not for everyone. In that same review, people with more symptoms of depression showed this effect less."
+  },
+  {
+   "id": "h",
+   "text": "So when you miss the old days, enjoy it. [0.3] Just remember the version you're missing was edited. [0.3] The real one had traffic too. [0.2] And someday, today will be somebody's good old days."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.2,
+      "pose": "lapHands",
+      "ex": [
+       "smile",
+       [
+        "perfect",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.3
+     ]
+    ],
+    "card": {
+     "text": "THE GOOD|OLD DAYS",
+     "at": "good",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.3,
+      0,
+      1.5
+     ],
+     [
+      "sparkle",
+      "perfect",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "weren't",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "edited",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.7
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.2
+     ]
+    ],
+    "card": {
+     "text": "THEY WEREN'T.",
+     "at": "weren't",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "scratch",
+      0.1,
+      0.5
+     ],
+     [
+      "duum",
+      "weren't",
+      1.0
+     ],
+     [
+      "bassdrop",
+      "weren't",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "OLD PHOTO",
+     "at": "find",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      1.0,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "apartment",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "CRAMPED|APARTMENT",
+     "at": "cramped",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "cramped",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "awful",
+   "wsAct",
+   {
+    "scene": "road",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "sit": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "sad",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "AWFUL|ROAD TRIP",
+     "at": "awful",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "wah",
+      "awful",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "exhausting",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "hips",
+      "ex": "sleepy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "EXHAUSTING|SCHOOL YEAR",
+     "at": "exhausting",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "exhausting",
+      0.25,
+      0,
+      1.2
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "forgotten",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "think",
+      "ex": "think",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 260,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "FORGOT:|THE ARGUMENT",
+     "at": "stress",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "forgotten",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "THE ROSY|EXPERIMENT",
+     "at": "researchers",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.05,
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "bicycle",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "joy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "3-WEEK|BICYCLE TRIP",
+     "at": "bicycle",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "bicycle",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "thanksgiving",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "point",
+      "talk": 1,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "THANKSGIVING|BREAK",
+     "at": "thanksgiving",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "clink",
+      "thanksgiving",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "holiday",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "HOLIDAY|IN EUROPE",
+     "at": "holiday",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "holiday",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "beforehand",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "BEFORE:|EXPECTED BLISS",
+     "at": "expected",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      "beforehand",
+      0.25,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "during",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "DURING:|WORSE THAN EXPECTED",
+     "at": "worse",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "bwomp",
+      "worse",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "within",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "DAYS LATER:|FAR BETTER",
+     "at": "remembered",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "within",
+      0.4
+     ],
+     [
+      "sparkle",
+      "remembered",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "THE ROSY VIEW",
+     "at": "rosy",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      0.9,
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "pleasant",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "PLEASANT FADES|SLOWER",
+     "at": "pleasant",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "pleasant",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "still",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "sad",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "THE BAD DAY|IS STILL IN THERE",
+     "at": "bad",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gulp",
+      "still",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "sting",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "sad",
+       [
+        "wears",
+        "smile"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "THE STING|WEARS OFF",
+     "at": "wears",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "squeak",
+      "sting",
+      0.35
+     ],
+     [
+      "sparkle",
+      "wears",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "neutral",
+      "who": "gray"
+     },
+     {
+      "at": "desk",
+      "dx": 260,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "NOT A GLITCH.|NOT REPRESSION.",
+     "at": "glitch",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "isn't",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "remember",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "YOU STILL|REMEMBER IT",
+     "at": "bad",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "remember",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "healthy",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "A HEALTHY WAY|OF COPING",
+     "at": "healthy",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "healthy",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "NOSTALGIA",
+     "at": "add",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.3,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "sentimental",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "face",
+      "ex": [
+       "smile",
+       [
+        "warmth",
+        "sad"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.0
+     ]
+    ],
+    "card": {
+     "text": "WARMTH|+ ACHE",
+     "at": "warmth",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "heart",
+      0.3,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "connected",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "MORE|CONNECTED",
+     "at": "connected",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "connected",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "THE PAST|ISN'T FAKE",
+     "at": "past",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": []
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "filtered",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "shelves",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "IT'S|FILTERED",
+     "at": "filtered",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "filtered",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "everyone",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "NOT FOR|EVERYONE",
+     "at": "everyone",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "wah",
+      "everyone",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "ENJOY IT",
+     "at": "enjoy",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "enjoy",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "edited",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "THE VERSION|YOU MISS|WAS EDITED",
+     "at": "version",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "scratch",
+      "edited",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "traffic",
+   "wsAct",
+   {
+    "scene": "road",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": "alarm",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "THE REAL ONE|HAD TRAFFIC",
+     "at": "real",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "traffic",
+      0.4
+     ],
+     [
+      "boing",
+      "traffic",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "someday",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "lapHands",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "TODAY =|SOMEBODY'S|GOOD OLD DAYS",
+     "at": "today",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.3,
+      0.3,
+      0,
+      2.5
+     ],
+     [
+      "sparkle",
+      "good",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
