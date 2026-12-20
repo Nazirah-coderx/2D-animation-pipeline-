@@ -1,0 +1,1559 @@
+{
+ "id": "doorway-effect-forget-why",
+ "title": "The Strange Brain Glitch That Makes You Forget Why You Entered a Room",
+ "youtube": {
+  "title": "The Strange Brain Glitch That Makes You Forget Why You Entered a Room",
+  "description": "Why do we forget what we came for the moment we walk through a doorway? A psychology look at the doorway effect and event boundaries.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Radvansky & Copeland (2006), Walking through doorways causes forgetting: situation models and experienced space, Memory & Cognition 34(5):1150-1156. In a virtual environment, going through to a new room reduced access to information about an object being carried; the authors favour a situation-model explanation: https://aquila.usm.edu/fac_pubs/2333\n- Radvansky, Krawietz & Tamplin (2011), Walking through doorways causes forgetting: further explorations, Quarterly Journal of Experimental Psychology 64(8):1632-1645. Memory was worse after walking through a doorway than after walking the same distance inside one room, in virtual rooms and in a real building. The authors explain it as a doorway acting as an event boundary that starts a new memory episode. Via the BPS Research Digest summary: https://www.bps.org.uk/research-digest/how-walking-through-doorway-increases-forgetting\n- Lawrence & Peterson (2014), Memory. Students who only imagined walking through a doorway recognised a picture worse than those who imagined walking without one; about 18% worse in the second experiment (per the BPS Research Digest summary): https://bps.org.uk/research-digest/imagining-walking-through-doorway-triggers-increased-forgetting\n\nCaveats: the \"say your goal out loud\" tip is my light-hearted suggestion, not a tested fix (the video says so). A follow-up in the 2011 paper found that going back to the original room did not improve memory in that test, so I did not recommend walking back. The kitchen and kettle scenes are jokes. This video is general information; if forgetfulness is frequent, getting worse or worrying you, mention it to a doctor. Not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You walk into the kitchen with total confidence. [0.3] And then your mind goes completely blank. [0.3] What was I here for?"
+  },
+  {
+   "id": "b",
+   "text": "You stand there, staring at the kettle, like it owes you an answer. [0.3] Then you walk back to the living room and, suddenly, you remember the scissors. [0.3] Your brain isn't broken. It's doing something very specific."
+  },
+  {
+   "id": "c",
+   "text": "Psychologists call it the doorway effect. [0.3] In 2006, Gabriel Radvansky and Deborah Copeland had people carry objects through a virtual building. [0.3] Access to information about an object dropped after changing rooms."
+  },
+  {
+   "id": "d",
+   "text": "In 2011, Radvansky and colleagues tested it again, in virtual rooms and a real building. [0.3] Memory was worse after walking through a doorway than after walking the same distance inside one room."
+  },
+  {
+   "id": "e",
+   "text": "The explanation: doorways act like event boundaries. [0.3] Your brain closes one memory episode and starts a new one, so the thought from the old room gets harder to reach."
+  },
+  {
+   "id": "f",
+   "text": "It even works in your imagination. [0.3] In a 2014 study, students who merely imagined walking through a doorway recognised a picture worse than those who imagined walking across a room. [0.3] In one experiment, about eighteen percent worse."
+  },
+  {
+   "id": "g",
+   "text": "So this is not a sign that something's wrong. [0.2] It's your memory sorting life into scenes, and the little goal you were holding got left behind with the last one."
+  },
+  {
+   "id": "h",
+   "text": "So here's a simple trick. [0.3] Say your goal out loud before you move. [0.3] Fair warning, nobody has proven it works. [0.2] You'll probably still be standing at the kettle, confused."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "TOTAL|CONFIDENCE",
+     "at": "total",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.25,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "kitchen",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 150,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "sfx": [
+     [
+      "whoosh",
+      "kitchen",
+      0.4
+     ],
+     [
+      "key",
+      0.9,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "then",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 150,
+      "yaw": 0.0,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "completely",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.8
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.4
+     ]
+    ],
+    "card": {
+     "text": "...",
+     "at": "mind",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "then",
+      1.0
+     ],
+     [
+      "scratch",
+      0.2,
+      0.5,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "was",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 150,
+      "yaw": 0.0,
+      "pose": "scratch",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "WHAT WAS I|HERE FOR?",
+     "at": "here",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "squeak",
+      "was",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "STARING AT|THE KETTLE",
+     "at": "kettle",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "staring",
+      0.3
+     ],
+     [
+      "clink",
+      "kettle",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "owes",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "IT OWES YOU|AN ANSWER",
+     "at": "owes",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "owes",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "walk",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -100,
+      "yaw": 0.3,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "BACK TO THE|LIVING ROOM",
+     "at": "back",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "walk",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "suddenly",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "cheer",
+      "ex": [
+       "alarm",
+       [
+        "remember",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "OH!|THE SCISSORS!",
+     "at": "remember",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "suddenly",
+      0.4
+     ],
+     [
+      "sparkle",
+      "remember",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "brain",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "NOT BROKEN",
+     "at": "brain",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "brain",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "THE DOORWAY|EFFECT",
+     "at": "doorway",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.1,
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "Gabriel",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "RADVANSKY|& COPELAND, 2006",
+     "at": "2006",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "2006",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "carry",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "CARRYING OBJECTS|THROUGH ROOMS",
+     "at": "objects",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "carry",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "dropped",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "sad",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "AFTER CHANGING|ROOMS: WORSE",
+     "at": "changing",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "dropped",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "2011:|TESTED AGAIN",
+     "at": "tested",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "virtual",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "door",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "point",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "VIRTUAL ROOMS|+ A REAL BUILDING",
+     "at": "real",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "virtual",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "through",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "DOORWAY:|WORSE MEMORY",
+     "at": "doorway",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "bassdrop",
+      "doorway",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "distance",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "SAME DISTANCE,|ONE ROOM: BETTER",
+     "at": "inside",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "distance",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "DOORWAY =|EVENT BOUNDARY",
+     "at": "event",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.1,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "closes",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "ONE EPISODE ENDS.|A NEW ONE STARTS.",
+     "at": "closes",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "clunk",
+      "closes",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "thought",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "think",
+      "ex": "alarm",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "idle",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "HARDER|TO REACH",
+     "at": "harder",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      "thought",
+      0.25,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "EVEN IN YOUR|IMAGINATION",
+     "at": "even",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.25,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "2014",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "2014 STUDY:|IMAGINED DOORWAY",
+     "at": "merely",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "2014",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "recognised",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "sad",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "RECOGNISED A|PICTURE WORSE",
+     "at": "picture",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gulp",
+      "recognised",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "eighteen",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "alarm",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "ABOUT 18%|WORSE",
+     "at": "eighteen",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "bassdrop",
+      "eighteen",
+      0.6
+     ],
+     [
+      "tick",
+      "eighteen",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "lapHands",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "NOT A SIGN|SOMETHING'S WRONG",
+     "at": "sign",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "sign",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "sorting",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "MEMORY SORTS|LIFE INTO SCENES",
+     "at": "scenes",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "sorting",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "goal",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "THE GOAL STAYED|IN THE LAST SCENE",
+     "at": "left",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "goal",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "A TRICK:|SAY IT OUT LOUD",
+     "at": "simple",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "simple",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "warning",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "NOBODY HAS|PROVEN IT WORKS",
+     "at": "proven",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "proven",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "probably",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 150,
+      "yaw": 0.0,
+      "pose": "face",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.6
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.1
+     ]
+    ],
+    "card": {
+     "text": "STILL STANDING|AT THE KETTLE",
+     "at": "standing",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "kettle",
+      0.4
+     ],
+     [
+      "pop",
+      "standing",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
