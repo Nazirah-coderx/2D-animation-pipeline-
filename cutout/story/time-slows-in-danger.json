@@ -1,0 +1,1796 @@
+{
+ "id": "time-slows-in-danger",
+ "title": "How Your Brain Changes Its Sense of Time During Danger",
+ "youtube": {
+  "title": "How Your Brain Changes Its Sense of Time During Danger",
+  "description": "Does time really slow down when you're in danger? A psychology look at time perception during frightening experiences, and the scientific debate about it.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Stetson, Fiesta & Eagleman (2007), Does time really slow down during a frightening event?, PLoS ONE 2(12):e1295. Participants fell about 31 metres (2.49 s) into a net. Seven people estimated their own fall about 36% longer than a fall they imagined someone else taking (2.96 s vs 2.17 s). A wrist \"perceptual chronometer\" flashed digits just too fast to read; people read them no better in the air than on the ground. The authors conclude \"time-slowing is a function of recollection, not perception\" and suggest amygdala-driven richer memory encoding: https://pmc.ncbi.nlm.nih.gov/articles/PMC2110887\n- Arstila (2012), Time slows down during accidents, Frontiers in Psychology 3:196. A counter-argument: survivors' reports (including surveys by Noyes & Kletti, where about 75% of 85 participants reported external time slowing, as cited by Arstila) may reflect a real in-the-moment speed-up of thinking, linked by the author to the locus coeruleus norepinephrine system, and the free-fall digit test may not have measured the relevant thing. This is a hypothesis, not a settled finding: https://pmc.ncbi.nlm.nih.gov/articles/PMC3384265\n\nCaveats: the Stetson study was small (seven people timed their fall) and a thrill ride is not a real emergency. The question is still debated, and the video says so. The car-crash opening is a dramatic illustration, not a study. General information, not medical advice. If you've had a frightening experience that still troubles you, a professional can help."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    63,
+    67
+   ],
+   [
+    53,
+    56,
+    60,
+    63
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    58,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "The car skids toward you. [0.3] Everything goes slow motion. [0.3] You even notice the coffee cup floating. [0.3] But was time actually slowing down?"
+  },
+  {
+   "id": "b",
+   "text": "People who survive accidents often describe this. [0.2] Falls, crashes, near misses, everything stretches out like a movie. [0.3] In one old survey of eighty-five people who'd faced serious danger, about three in four said time seemed to slow."
+  },
+  {
+   "id": "c",
+   "text": "So in 2007, neuroscientist David Eagleman's team dropped volunteers about thirty-one metres into a safety net. [0.3] The fall took two and a half seconds."
+  },
+  {
+   "id": "d",
+   "text": "Afterwards, volunteers estimated their own fall as thirty-six percent longer than a fall they only imagined someone else taking."
+  },
+  {
+   "id": "e",
+   "text": "But the real test was a wrist device flashing digits, just too fast to read. [0.3] If time truly slowed, they should have read them mid-fall. [0.3] They couldn't, any better than on the ground."
+  },
+  {
+   "id": "f",
+   "text": "The team's idea: fear switches on the amygdala, which helps memory record more detail. [0.3] More detail makes the moment feel longer when you look back. [0.3] Their line was that time-slowing is about recollection, not perception."
+  },
+  {
+   "id": "g",
+   "text": "But the debate isn't over. [0.2] In 2012, researcher Valtteri Arstila argued that thinking really may speed up in danger, and that the digit test measured the wrong thing."
+  },
+  {
+   "id": "h",
+   "text": "So the honest answer is: it feels slower, and scientists still argue about why. [0.3] Either way, your brain is working overtime. [0.3] So if time slowed down for you once, you weren't imagining the feeling."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "car",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "driver",
+      "sit": 1,
+      "k": 1.55,
+      "yaw": 1.45,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "skids",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "all",
+      330,
+      0.8,
+      0
+     ],
+     [
+      "skids",
+      "driver",
+      470,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "driver",
+      480,
+      2.0,
+      0.05
+     ]
+    ],
+    "card": {
+     "text": "BRAKES!",
+     "at": "toward",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      0.1,
+      1.0
+     ],
+     [
+      "bassdrop",
+      0.15,
+      0.5
+     ],
+     [
+      "heart",
+      0.6,
+      0.45,
+      0,
+      4.0
+     ],
+     [
+      "hit",
+      "toward",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "slow",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.8,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      2.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SLOW MOTION",
+     "at": "slow",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "slow",
+      0.4
+     ],
+     [
+      "heart",
+      0.2,
+      0.4,
+      0,
+      3.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "notice",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.0,
+      -0.05
+     ]
+    ],
+    "card": {
+     "text": "THE COFFEE CUP|IS FLOATING",
+     "at": "coffee",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "notice",
+      0.3,
+      0,
+      2.0
+     ],
+     [
+      "clink",
+      "coffee",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "actually",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WAS TIME|ACTUALLY SLOWING?",
+     "at": "time",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "actually",
+      0.3
+     ],
+     [
+      "boomsus",
+      "time",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SURVIVORS|SAY THE SAME",
+     "at": "survive",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "crashes",
+   "wsAct",
+   {
+    "scene": "road",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FALLS. CRASHES.|NEAR MISSES.",
+     "at": "crashes",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "thud",
+      "crashes",
+      0.6
+     ],
+     [
+      "whoosh",
+      "near",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "stretches",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "sit": 1,
+      "yaw": 0.5,
+      "pose": "open",
+      "ex": "think",
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "idle",
+      "talk": 1,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LIKE A|MOVIE",
+     "at": "stretches",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "stretches",
+      0.25,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "survey",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "OLD SURVEY:|85 PEOPLE",
+     "at": "eighty-five",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "survey",
+      0.3
+     ],
+     [
+      "ding",
+      "eighty-five",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "three",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": 100,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ABOUT 3 IN 4:|TIME SEEMED TO SLOW",
+     "at": "three",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "bassdrop",
+      "three",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05,
+      0
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2007:|DAVID EAGLEMAN",
+     "at": "2007",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.1,
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "dropped",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.0,
+      0.05
+     ]
+    ],
+    "card": {
+     "text": "DROPPED INTO|A SAFETY NET",
+     "at": "dropped",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      "dropped",
+      0.3,
+      0,
+      1.5
+     ],
+     [
+      "whoosh",
+      "safety",
+      0.45
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "thirty-one",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "tree",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "pointUp",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "31 METRES|DOWN",
+     "at": "thirty-one",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "thirty-one",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "half",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2.5 SECONDS",
+     "at": "half",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      0.4,
+      0.3
+     ],
+     [
+      "tick",
+      1.0,
+      0.3
+     ],
+     [
+      "tick",
+      1.6,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7,
+      0
+     ]
+    ],
+    "card": {
+     "text": "AFTERWARDS:|WHAT FELT LONGER?",
+     "at": "estimated",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "estimated",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "OWN FALL:|+36% LONGER",
+     "at": "thirty-six",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "thirty-six",
+      0.9
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "imagined",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "VS. A FALL|THEY IMAGINED",
+     "at": "imagined",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "imagined",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "neutral",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE REAL TEST",
+     "at": "real",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "wrist",
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.6,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.2,
+      -0.05
+     ]
+    ],
+    "card": {
+     "text": "WRIST DEVICE:|DIGITS TOO FAST",
+     "at": "flashing",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "flashing",
+      0.3
+     ],
+     [
+      "tick",
+      "digits",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "truly",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7,
+      0
+     ]
+    ],
+    "card": {
+     "text": "IF TIME SLOWED,|THEY'D READ THEM",
+     "at": "slowed",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "truly",
+      0.25,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "couldn't",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "shrug",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NO BETTER|THAN ON THE GROUND",
+     "at": "better",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "couldn't",
+      0.9
+     ],
+     [
+      "bassdrop",
+      "better",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE TEAM'S|IDEA",
+     "at": "idea",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "idea",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "fear",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.6,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FEAR SWITCHES ON|THE AMYGDALA",
+     "at": "amygdala",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "heart",
+      "fear",
+      0.4,
+      0,
+      3.0
+     ],
+     [
+      "sting",
+      "amygdala",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "record",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "shelves",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "MEMORY RECORDS|MORE DETAIL",
+     "at": "record",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "record",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "longer",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LOOKING BACK:|FEELS LONGER",
+     "at": "longer",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "longer",
+      0.25,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "recollection",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05,
+      0
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5,
+      0
+     ]
+    ],
+    "card": {
+     "text": "RECOLLECTION,|NOT PERCEPTION",
+     "at": "recollection",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      "recollection",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "crossed",
+      "ex": "think",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 280,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BUT THE DEBATE|ISN'T OVER",
+     "at": "debate",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sting",
+      0.1,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "Arstila",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2012: VALTTERI|ARSTILA",
+     "at": "2012",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "2012",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "thinking",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9,
+      0.05
+     ]
+    ],
+    "card": {
+     "text": "THINKING MAY|SPEED UP IN DANGER",
+     "at": "speed",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "thinking",
+      0.4
+     ],
+     [
+      "heart",
+      "danger",
+      0.35,
+      0,
+      3.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "wrong",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"THE DIGIT TEST|MEASURED THE WRONG THING\"",
+     "at": "digit",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "scratch",
+      "wrong",
+      0.4,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "IT FEELS SLOWER.|SCIENTISTS STILL ARGUE.",
+     "at": "honest",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "honest",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "working",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YOUR BRAIN:|OVERTIME",
+     "at": "working",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      "working",
+      0.25,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "once",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YOU WEREN'T|IMAGINING IT",
+     "at": "imagining",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "once",
+      0.3
+     ],
+     [
+      "duum",
+      "imagining",
+      0.7
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
