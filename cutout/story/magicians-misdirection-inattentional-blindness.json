@@ -1,0 +1,1694 @@
+{
+ "id": "magicians-misdirection-inattentional-blindness",
+ "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+ "youtube": {
+  "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+  "description": "Why can a magician make you miss something happening right in front of you? A psychology look at inattentional blindness and misdirection.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Simons & Chabris (1999), Gorillas in our midst, Perception 28(9). Viewers counted basketball passes while a person in a gorilla suit walked through; about half did not notice: https://www.apa.org/monitor/apr01/blindness\n- Drew, Vo & Wolfe (2013), The invisible gorilla strikes again, Psychological Science. 24 radiologists searched CT scans for lung nodules; 83% did not see a gorilla image inserted in the scan, and eye tracking showed most of those who missed it had looked at its location: https://pmc.ncbi.nlm.nih.gov/articles/PMC3964612\n- Kuhn & Land (2006), There's more to magic than meets the eye, Current Biology 16:R950-R951. 38 people watched a vanishing-ball trick; when the magician looked up as if he had thrown the ball, 68% experienced the illusion, versus 32% when he looked at his hand. Eye movements were not fooled, suggesting expectation drove the illusion: https://www.bps.org.uk/research-digest/magic-trick-fools-us-not-our-eyes\n\nCaveats: I read summaries, not every full paper. Real-life examples (a buzzing phone, a loud ad) and the closing question are illustrations, not findings. The tricks and characters are animated jokes. General information only."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Pick a card. [0.3] Now watch my left hand closely. [0.3] Gone. Your card just vanished, and you never saw it leave."
+  },
+  {
+   "id": "b",
+   "text": "Magicians don't hide the trick. [0.3] They hide where you're looking."
+  },
+  {
+   "id": "c",
+   "text": "In 1999, psychologists Simons and Chabris had people count basketball passes in a video."
+  },
+  {
+   "id": "d",
+   "text": "Halfway through, someone in a gorilla suit walks in, thumps its chest, and leaves. [0.3] About half of the viewers never noticed."
+  },
+  {
+   "id": "e",
+   "text": "That's inattentional blindness. [0.3] When your attention is busy, you can miss something huge, even right in front of you. [0.3] Attention simply has limits."
+  },
+  {
+   "id": "f",
+   "text": "It happens to experts too. [0.3] In 2013, twenty-four radiologists searched scans for lung nodules. [0.3] A gorilla was hidden inside. Eighty-three percent missed it, though most had looked right at it."
+  },
+  {
+   "id": "g",
+   "text": "Magicians call this misdirection. [0.3] A big gesture, a joke, a glance at the ceiling, and your attention goes where they want."
+  },
+  {
+   "id": "h",
+   "text": "In 2006, Kuhn and Land tracked eyes as a magician tossed a ball, then secretly kept it. [0.3] When he looked up, sixty-eight percent saw the ball vanish."
+  },
+  {
+   "id": "i",
+   "text": "When he stared at his hand instead, only thirty-two percent fell for it. [0.3] Their eyes were not fooled. Expectation did the rest."
+  },
+  {
+   "id": "j",
+   "text": "Magicians borrow your attention and your expectations. [0.3] Real life does it too: a buzzing phone, a loud ad, and the important thing slips past."
+  },
+  {
+   "id": "k",
+   "text": "So when something seems impossible, ask one question: where was I looking?"
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -80,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.7,
+      0
+     ]
+    ],
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.5
+     ],
+     [
+      "sparkle",
+      0.6,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "watch",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -220,
+      "yaw": 0.5,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "sofa",
+      "dx": 200,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "just",
+        "alarm"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WATCH THE|LEFT HAND",
+     "at": "left",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "left",
+      0.4
+     ],
+     [
+      "pop",
+      "just",
+      0.8
+     ],
+     [
+      "sting",
+      "just",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "vanished",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": [
+       "alarm",
+       [
+        "never",
+        "think"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YOU NEVER|SAW IT LEAVE",
+     "at": "never",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      0.1,
+      0.7
+     ],
+     [
+      "ding",
+      "saw",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THEY HIDE|WHERE YOU LOOK",
+     "at": "where",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.3
+     ],
+     [
+      "pop",
+      "where",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "teacher",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1999: THE|BASKETBALL TEST",
+     "at": "1999",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "1999",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "count",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -250,
+      "pose": "cheer",
+      "who": "n1"
+     },
+     {
+      "at": "bench",
+      "dx": 0,
+      "pose": "open",
+      "who": "n2"
+     },
+     {
+      "at": "bench",
+      "dx": 250,
+      "pose": "point",
+      "who": "n3"
+     },
+     {
+      "at": "mirror",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.8,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "COUNT THE|BASKETBALL PASSES",
+     "at": "basketball",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "count",
+      0.4
+     ],
+     [
+      "pop",
+      "basketball",
+      0.5
+     ],
+     [
+      "ding",
+      "basketball",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -300,
+      "pose": "cheer",
+      "who": "n1"
+     },
+     {
+      "at": "bench",
+      "dx": -100,
+      "pose": "open",
+      "who": "n2"
+     },
+     {
+      "at": "bench",
+      "dx": 100,
+      "pose": "point",
+      "who": "n3"
+     },
+     {
+      "at": "bench",
+      "dx": 300,
+      "pose": "cheer",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.85,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.1,
+      0
+     ]
+    ],
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      0.8,
+      0.4
+     ],
+     [
+      "tick",
+      1.4,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "suit",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "fountain",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "k": 1.1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.7,
+      0
+     ]
+    ],
+    "card": {
+     "text": "GORILLA SUIT|WALKS IN",
+     "at": "walks",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "squeak",
+      "suit",
+      0.4
+     ],
+     [
+      "boing",
+      "thumps",
+      0.6
+     ],
+     [
+      "thud",
+      "thumps",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "half",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.1,
+      "pose": "shrug",
+      "ex": [
+       "neutral",
+       [
+        "never",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ABOUT HALF|MISSED IT",
+     "at": "viewers",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "half",
+      0.9
+     ],
+     [
+      "sting",
+      "never",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "alarm",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "INATTENTIONAL|BLINDNESS",
+     "at": "inattentional",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      0.1,
+      0.9
+     ],
+     [
+      "bassdrop",
+      0.15,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "busy",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "scratch",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BUSY ATTENTION|MISSES BIG THINGS",
+     "at": "busy",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "busy",
+      0.4
+     ],
+     [
+      "pop",
+      "huge",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "simply",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ATTENTION IS|LIMITED",
+     "at": "has",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "has",
+      0.5
+     ],
+     [
+      "sparkle",
+      "has",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "chin",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EXPERTS TOO",
+     "at": "experts",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "experts",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "2013",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -200,
+      "pose": "point",
+      "who": "n5"
+     },
+     {
+      "at": "board",
+      "dx": 200,
+      "yaw": -0.3,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.3,
+      0
+     ]
+    ],
+    "card": {
+     "text": "24 RADIOLOGISTS|LUNG SCANS",
+     "at": "radiologists",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "2013",
+      0.4
+     ],
+     [
+      "ding",
+      "lung",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "hidden",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": [
+       "neutral",
+       [
+        "missed",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "83% MISSED IT|MOST LOOKED AT IT",
+     "at": "percent",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.1,
+      0.5
+     ],
+     [
+      "duum",
+      "percent",
+      0.9
+     ],
+     [
+      "heart",
+      "percent",
+      0.35,
+      0,
+      2.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "MISDIRECTION",
+     "at": "call",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "call",
+      0.7
+     ],
+     [
+      "ding",
+      "call",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "gesture",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "tv",
+      "dx": -250,
+      "yaw": 0.4,
+      "pose": "cheer",
+      "ex": "joy",
+      "who": "blue"
+     },
+     {
+      "at": "tv",
+      "dx": 200,
+      "yaw": -0.5,
+      "pose": "pointUp",
+      "ex": [
+       "neutral",
+       [
+        "ceiling",
+        "alarm"
+       ]
+      ],
+      "hp": -0.5,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BIG GESTURE|A JOKE|A GLANCE UP",
+     "at": "joke",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "gesture",
+      0.4
+     ],
+     [
+      "pop",
+      "joke",
+      0.5
+     ],
+     [
+      "slidewhistle",
+      "ceiling",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2006: KUHN|AND LAND",
+     "at": "2006",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "2006",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "tossed",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench2",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "sfx": [
+     [
+      "whoosh",
+      "tossed",
+      0.5
+     ],
+     [
+      "tick",
+      "kept",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "up",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "pointUp",
+      "ex": [
+       "smile",
+       [
+        "saw",
+        "alarm"
+       ]
+      ],
+      "hp": -0.5,
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "68% SAW THE|BALL VANISH",
+     "at": "sixty-eight",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.3
+     ],
+     [
+      "zap",
+      "saw",
+      0.5
+     ],
+     [
+      "sparkle",
+      "saw",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "i",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EYES ON|THE HAND",
+     "at": "hand",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "hand",
+      0.5
+     ],
+     [
+      "ding",
+      "instead",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "i",
+   "only",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ONLY 32%|FELL FOR IT",
+     "at": "thirty-two",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "thirty-two",
+      0.6
+     ],
+     [
+      "rimshot",
+      "fell",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "i",
+   "eyes",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "shelves",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EXPECTATION|DID THE REST",
+     "at": "did",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "did",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "j",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -100,
+      "yaw": 0.2,
+      "pose": "chin",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YOUR ATTENTION|YOUR EXPECTATIONS",
+     "at": "attention",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      "borrow",
+      0.4
+     ],
+     [
+      "ding",
+      "attention",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "j",
+   "does",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "buzzing",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "A BUZZING PHONE|A LOUD AD",
+     "at": "loud",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "buzzing",
+      0.4
+     ],
+     [
+      "bonk",
+      "slips",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "k",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ASK ONE|QUESTION",
+     "at": "one",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.5
+     ],
+     [
+      "rise",
+      0.3,
+      0.3,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "k",
+   "where",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHERE WAS|I LOOKING?",
+     "at": "was",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "was",
+      0.5
+     ],
+     [
+      "sparkle",
+      "was",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
