@@ -1,0 +1,1568 @@
+{
+ "id": "perceived-value-ordinary-products",
+ "title": "How Companies Make Ordinary Products Feel More Valuable",
+ "youtube": {
+  "title": "How Companies Make Ordinary Products Feel More Valuable",
+  "description": "How do companies make ordinary products feel more valuable? A psychology look at perceived value, expectations and anchoring. (This video is made to loop: the last question leads back into the first shot.)\n\nSources (abstracts and summaries; I could not open every original paper):\n- Plassmann et al. (2008), Marketing actions can modulate neural representations of experienced pleasantness, PNAS. fMRI study: raising the listed price of the same wine increased reported pleasantness and activity in the medial orbitofrontal cortex (abstract only): https://pubmed.ncbi.nlm.nih.gov/18195362/\n- Shiv, Carmon & Ariely (2005), Placebo effects of marketing actions: consumers may get what they pay for, Journal of Marketing Research. Participants bought an energy drink at a discounted or regular price; those who paid less solved fewer puzzles afterwards, which the authors attribute to expectations (summary): https://scholars.duke.edu/publication/861346\n- Ariely, Loewenstein & Prelec (2003), Coherent arbitrariness: stable demand curves without stable preferences, Quarterly Journal of Economics 118(1):73-106. Initial valuations of familiar products were strongly influenced by arbitrary anchors, sometimes derived from a person's social security number (abstract only): https://econpapers.repec.org/RePEc:oup:qjecon:v:118:y:2003:i:1:p:73-106.\n\nCaveats: these are single lab studies, mostly with student samples; some classic marketing-psychology effects have had mixed results when repeated, so treat them as illustrations, not laws. \"A crossed-out price may work the same way\" is my extension of the anchoring idea, not something those papers tested. The \"$10 of cotton, $90 of feelings\" line is a joke, not a cost breakdown. The shop scenes are illustrations. General information, not financial advice."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "This plain white T-shirt costs one hundred dollars. [0.3] Ten dollars of cotton, ninety dollars of feelings. [0.3] Let's talk about how that happens."
+  },
+  {
+   "id": "b",
+   "text": "You've felt it in shops. [0.2] The fancy lighting, the heavy paper bag, the whispering staff. [0.3] Suddenly the price feels normal. [0.3] And you didn't even notice it happen."
+  },
+  {
+   "id": "c",
+   "text": "Psychologists call this perceived value. [0.3] What something feels worth depends on more than what it is. [0.3] Price tags, packaging and context all shape it. [0.3] Companies often change the feeling without changing the product."
+  },
+  {
+   "id": "d",
+   "text": "In a 2008 brain-scan study, people tasted the same wine under different price tags. [0.3] The pricier label raised their pleasantness ratings, and activity in a pleasure-related brain region. [0.3] Same wine, new story."
+  },
+  {
+   "id": "e",
+   "text": "In 2005, people bought an energy drink at full price or at a discount. [0.3] The discount group solved fewer puzzles, from the identical drink. [0.3] The authors call it a placebo effect of expectations. [0.3] Same drink, different expectations."
+  },
+  {
+   "id": "f",
+   "text": "Then there's anchoring. [0.3] In a 2003 study, people's valuations of everyday products were swayed by arbitrary anchors, even digits from their social security number. [0.3] A crossed-out price may work the same way."
+  },
+  {
+   "id": "g",
+   "text": "None of this makes you foolish. [0.2] Your brain uses price and presentation as shortcuts for quality, and sometimes shortcuts get gamed. [0.3] That's normal human thinking, not a flaw."
+  },
+  {
+   "id": "h",
+   "text": "So before buying, ask: what changed, the product or my feelings? [0.3] Now, how much would you pay for that T-shirt?"
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "at": "checkout",
+      "dx": 300,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "T-SHIRT:|$100",
+     "at": "costs",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "costs",
+      0.8
+     ],
+     [
+      "duum",
+      "hundred",
+      1.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "cotton",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "$10 OF|COTTON",
+     "at": "cotton",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "cotton",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "ninety",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "hips",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "$90 OF|FEELINGS",
+     "at": "ninety",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "ninety",
+      0.7
+     ],
+     [
+      "sparkle",
+      "ninety",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "talk",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "sfx": [
+     [
+      "whoosh",
+      "talk",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "booth",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "YOU'VE FELT IT|IN SHOPS",
+     "at": "felt",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      0.1,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "fancy",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": 100,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "joy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "FANCY|LIGHTING",
+     "at": "fancy",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "fancy",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "heavy",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "HEAVY|PAPER BAG",
+     "at": "heavy",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "thud",
+      "heavy",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "whispering",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "lapHands",
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "at": "seat",
+      "dx": 300,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      380,
+      1.4
+     ],
+     [
+      "end",
+      "cast",
+      380,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "WHISPERING|STAFF",
+     "at": "whispering",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "squeak",
+      "whispering",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "price",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "neutral",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "THE PRICE|FEELS NORMAL",
+     "at": "price",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "price",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "PERCEIVED|VALUE",
+     "at": "perceived",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.1,
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "worth",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "WORTH =|MORE THAN WHAT IT IS",
+     "at": "worth",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "worth",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "packaging",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "TAGS. PACKAGING.|CONTEXT.",
+     "at": "tags",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "packaging",
+      0.3
+     ],
+     [
+      "pop",
+      "context",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bar",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "blue"
+     },
+     {
+      "at": "bar",
+      "dx": 300,
+      "yaw": -0.5,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "2008 BRAIN-SCAN|WINE STUDY",
+     "at": "brain-scan",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "clink",
+      "tasted",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "different",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "think",
+      "ex": "think",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "SAME WINE.|DIFFERENT PRICE.",
+     "at": "different",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "different",
+      0.7
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "pricier",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "PRICIER LABEL =|MORE PLEASANT",
+     "at": "pricier",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      "pricier",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "pleasure-related",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "A PLEASURE-LINKED|BRAIN REGION",
+     "at": "pleasure-related",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "pleasure-related",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "2005:|ENERGY DRINK",
+     "at": "energy",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "energy",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "full",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "joy",
+      "who": "blue"
+     },
+     {
+      "at": "checkout",
+      "dx": 300,
+      "yaw": -0.5,
+      "pose": "hold",
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "FULL PRICE|OR DISCOUNT",
+     "at": "full",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "full",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "puzzles",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "face",
+      "ex": "sad",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "DISCOUNT GROUP:|FEWER PUZZLES SOLVED",
+     "at": "fewer",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "puzzles",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "placebo",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7
+     ]
+    ],
+    "card": {
+     "text": "A PLACEBO EFFECT|OF EXPECTATIONS",
+     "at": "placebo",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      "placebo",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4
+     ]
+    ],
+    "card": {
+     "text": "ANCHORING",
+     "at": "there's",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      0.1,
+      0.25,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "valuations",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     },
+     {
+      "at": "board",
+      "dx": 300,
+      "yaw": -0.5,
+      "pose": "open",
+      "talk": 1,
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6
+     ]
+    ],
+    "card": {
+     "text": "2003: ARBITRARY|ANCHORS",
+     "at": "arbitrary",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "valuations",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "security",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "EVEN DIGITS|FROM YOUR OWN ID?",
+     "at": "digits",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "security",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "crossed-out",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "produce",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "$100  $60|CROSSED-OUT PRICE",
+     "at": "same",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "crossed-out",
+      0.7
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "YOU'RE NOT|FOOLISH",
+     "at": "makes",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sparkle",
+      0.2,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "presentation",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "pole",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "PRICE + PRESENTATION|= QUALITY SHORTCUT",
+     "at": "quality",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "presentation",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "sometimes",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9
+     ]
+    ],
+    "card": {
+     "text": "SOMETIMES|THEY GET GAMED",
+     "at": "sometimes",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "bassdrop",
+      "sometimes",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "ASK: WHAT|CHANGED?",
+     "at": "before",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "before",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "product",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8
+     ]
+    ],
+    "card": {
+     "text": "THE PRODUCT|OR MY FEELINGS?",
+     "at": "product",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "product",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "much",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "hold",
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "at": "checkout",
+      "dx": 300,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "HOW MUCH|WOULD YOU PAY?",
+     "at": "pay",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "pay",
+      0.8
+     ],
+     [
+      "duum",
+      "would",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}

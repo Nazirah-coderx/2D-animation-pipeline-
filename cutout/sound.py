@@ -320,6 +320,23 @@ def ding(_=0):
     return norm(sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * a for f, d, a in [(1319, 3.2, 1), (2637, 5, .35), (3951, 9, .15)]) * np.minimum(1, t / .003))
 
 
+def cashreg(_=0):
+    """ka-ching: drawer clunk + ratchet then the bell."""
+    x = np.zeros(int(1.9 * SR))
+    d = noise(int(.12 * SR))
+    d = filt(d, "lowpass", 900) * np.exp(-np.arange(len(d)) / SR * 40) * 1.2
+    x[:len(d)] += d
+    for i, at in enumerate((.02, .05, .08, .11, .14)):
+        k = key()
+        j = int(at * SR)
+        x[j:j + len(k)] += k * .35
+    t = np.arange(int(1.6 * SR)) / SR
+    bell = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * dd) * a for f, dd, a in [(2093, 4.2, 1), (3136, 6, .5), (4186, 9, .3), (5274, 14, .15)]) * np.minimum(1, t / .002)
+    j = int(.16 * SR)
+    x[j:j + len(bell)] += bell * .9
+    return norm(x)
+
+
 def clink(_=0):
     t = np.arange(int(.5 * SR)) / SR
     return norm(sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * a for f, d, a in [(3140, 22, 1), (4720, 30, .7), (6310, 46, .5), (7900, 70, .3)]) * np.minimum(1, t / .0015))
@@ -479,7 +496,7 @@ def sparkle(_=0):
 
 
 MUTED = {'wah', 'bwomp'}  # owner: no 'loser' / sad-trombone sounds
-EFFECTS = {f.__name__: f for f in (pour, crackle, birds, thunder, hit, thud, whoosh, step, splash, wood, creak, crash, clunk, shimmer, rise, heart, wash, drip, scratch, pop, ding, clink, boing, bonk, gulp, wah, sting, tick, duum, bassdrop, boomsus, swell, slidewhistle, bwomp, squeak, gasp, key, knock, rimshot, zap, sparkle)}
+EFFECTS = {f.__name__: f for f in (pour, crackle, birds, thunder, hit, thud, whoosh, step, splash, wood, creak, crash, clunk, shimmer, rise, heart, wash, drip, scratch, pop, ding, clink, boing, bonk, gulp, wah, sting, tick, duum, bassdrop, boomsus, swell, slidewhistle, bwomp, squeak, gasp, key, knock, rimshot, zap, sparkle, cashreg)}
 sfx = np.zeros((N, 2))
 for shot in info["shots"]:
     for name, at, gain, pan, length in shot["cues"]:
