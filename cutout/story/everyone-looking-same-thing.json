@@ -1,0 +1,1786 @@
+{
+ "id": "everyone-looking-same-thing",
+ "title": "What Happens When Everyone Around You Starts Looking at the Same Thing?",
+ "youtube": {
+  "title": "What Happens When Everyone Around You Starts Looking at the Same Thing?",
+  "description": "What happens when everyone around you starts looking at the same thing? A psychology look at social attention and gaze following.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Milgram, Bickman & Berkowitz (1969), Note on the drawing power of crowds of different size, Journal of Personality and Social Psychology 13:79-82. Confederates stared up at a sixth-floor window on a New York street; the larger the staring group, the more passersby looked up (the original numbers are in the 1969 note; I did not quote them because I could only reach secondary summaries).\n- Gallup et al. (2012), Visual attention and the acquisition of information in human crowds, PNAS 109(19):7245-7250. In an Oxford shopping street, groups of 1 to 15 confederates looked up at a point for 60 seconds, and 3,325 pedestrians were tracked. Overall 26.9% of passersby adopted the group's gaze direction; following rose with group size and then levelled off, with no tipping point: https://pmc.ncbi.nlm.nih.gov/articles/PMC3358867\n- Friesen & Kingstone (1998), The eyes have it! Reflexive orienting is triggered by nonpredictive gaze, Psychonomic Bulletin & Review 5(3):490-495. Participants saw a drawn face glance left or right and responded faster to targets on the glanced-at side even though they knew the glance did not predict the target (abstract): https://psych.unl.edu/mdodd/Psy498/FriesenKingstone.pdf\n\nCaveats: \"eyes work like tiny arrows\" is a simple analogy, and \"a crowd looking up might mean something matters\" is my light explanation of why the habit may be useful, not a finding of these studies. The opening street scene and the office and cafe scenes are illustrations. General information, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Ten strangers stand on a street, staring at the sky. [0.3] There's nothing up there. [0.3] But watch what happens next."
+  },
+  {
+   "id": "b",
+   "text": "One passer-by glances up. [0.2] Then another one joins in. [0.3] Soon the whole street is craning its necks at absolutely nothing, and everyone is thinking the same thing: what did I miss?"
+  },
+  {
+   "id": "c",
+   "text": "In 1969, Stanley Milgram's team had people stare up at a sixth-floor window in New York. [0.3] The bigger the staring group, the more passersby looked up too."
+  },
+  {
+   "id": "d",
+   "text": "In 2012, researchers did it on an Oxford shopping street, with groups of one to fifteen people staring at a point for a minute. [0.3] They tracked over three thousand pedestrians."
+  },
+  {
+   "id": "e",
+   "text": "About twenty-seven percent of passersby adopted the group's gaze direction. [0.3] Bigger groups got more followers, but it levelled off. [0.3] There was no tipping point where everyone joined in."
+  },
+  {
+   "id": "f",
+   "text": "Psychologists call this gaze following. [0.3] In a 1998 lab study, people saw a simple drawn face glance left or right. [0.3] Even though they were told the glance meant nothing, they reacted faster to targets on the side it looked."
+  },
+  {
+   "id": "g",
+   "text": "Our brains seem to treat other people's eyes like tiny arrows, saying look here. [0.3] It's quick, automatic, and often useful, since a crowd looking up might mean something matters."
+  },
+  {
+   "id": "h",
+   "text": "So next time you catch yourself staring at something because others are, ask: what did I actually see? [0.3] Then look away, and watch who follows."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1180,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n1"
+     },
+     {
+      "x": 1320,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n2"
+     },
+     {
+      "x": 1460,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "blue"
+     },
+     {
+      "x": 1600,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n4"
+     },
+     {
+      "x": 1740,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n5"
+     },
+     {
+      "x": 1880,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      700,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      700,
+      1.3,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHAT ARE THEY|LOOKING AT?",
+     "at": "staring",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      0.15,
+      1.0
+     ],
+     [
+      "boomsus",
+      0.2,
+      0.4
+     ],
+     [
+      "wash",
+      0.5,
+      0.15,
+      0,
+      3.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "nothing",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": -150,
+      "yaw": 0.0,
+      "pose": "hold",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "at": "rail",
+      "dx": 250,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.6,
+      0.05
+     ]
+    ],
+    "card": {
+     "text": "NOTHING|UP THERE",
+     "at": "nothing",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "nothing",
+      0.4
+     ],
+     [
+      "wash",
+      0.2,
+      0.12,
+      0,
+      3.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "watch",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     },
+     {
+      "at": "bench",
+      "dx": 300,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "idle",
+      "hp": -0.5,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.7,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WATCH WHAT|HAPPENS NEXT",
+     "at": "happens",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "birds",
+      0.2,
+      0.2,
+      0,
+      3.0
+     ],
+     [
+      "rise",
+      "watch",
+      0.25,
+      0,
+      1.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      -0.05
+     ]
+    ],
+    "card": {
+     "text": "ONE LOOKS UP",
+     "at": "glances",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "glances",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "another",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "pole",
+      "dx": -200,
+      "yaw": 0.3,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "blue"
+     },
+     {
+      "at": "pole",
+      "dx": 150,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.5,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THEN|ANOTHER",
+     "at": "another",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "another",
+      0.35
+     ],
+     [
+      "pop",
+      "another",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "craning",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1150,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "n1"
+     },
+     {
+      "x": 1300,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "gray"
+     },
+     {
+      "x": 1450,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "n2"
+     },
+     {
+      "x": 1600,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "x": 1750,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "n4"
+     },
+     {
+      "x": 1900,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "n5"
+     },
+     {
+      "x": 2050,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      650,
+      0.85,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      650,
+      1.15,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE WHOLE STREET|LOOKS UP",
+     "at": "street",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      "craning",
+      0.5
+     ],
+     [
+      "wash",
+      0.2,
+      0.12,
+      0,
+      3.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "absolutely",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "shrug",
+      "ex": "think",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 280,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "shrug",
+      "hp": -0.5,
+      "ex": "alarm",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6,
+      0
+     ]
+    ],
+    "card": {
+     "text": "AT ABSOLUTELY|NOTHING",
+     "at": "nothing",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "absolutely",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "everyone",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "same",
+        "think"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      2.0,
+      -0.05
+     ]
+    ],
+    "card": {
+     "text": "WHAT DID|I MISS?",
+     "at": "same",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "same",
+      0.8
+     ],
+     [
+      "gasp",
+      "same",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1969:|STANLEY MILGRAM",
+     "at": "Stanley",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.1,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "stare",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1250,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n1"
+     },
+     {
+      "x": 1400,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n3"
+     },
+     {
+      "x": 1550,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "blue"
+     },
+     {
+      "x": 1700,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      700,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      700,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "A SIXTH-FLOOR|WINDOW, NEW YORK",
+     "at": "sixth-floor",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "stare",
+      0.3
+     ],
+     [
+      "wash",
+      0.2,
+      0.12,
+      0,
+      3.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "bigger",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "joy",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 300,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "joy",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BIGGER GROUP =|MORE LOOK UP",
+     "at": "staring",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "bigger",
+      0.35
+     ],
+     [
+      "pop",
+      "looked",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "chin",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FAST FORWARD:|2012",
+     "at": "2012",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.1,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "Oxford",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "OXFORD|SHOPPING STREET",
+     "at": "Oxford",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      "Oxford",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "fifteen",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": -400,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n1"
+     },
+     {
+      "at": "aisle",
+      "dx": -200,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n2"
+     },
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "purple"
+     },
+     {
+      "at": "aisle",
+      "dx": 200,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n4"
+     },
+     {
+      "at": "aisle",
+      "dx": 400,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "blue"
+     },
+     {
+      "at": "aisle",
+      "dx": 600,
+      "yaw": 0.0,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      650,
+      0.8,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      650,
+      1.05,
+      0
+     ]
+    ],
+    "card": {
+     "text": "GROUPS OF|1 TO 15",
+     "at": "fifteen",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "fifteen",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "tracked",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9,
+      0.05
+     ]
+    ],
+    "card": {
+     "text": "3,000+|PEDESTRIANS TRACKED",
+     "at": "thousand",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "thousand",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1300,
+      "walk": 1,
+      "dir": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.5,
+      0
+     ]
+    ],
+    "card": {
+     "text": "~27% FOLLOWED|THE GAZE",
+     "at": "twenty-seven",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "bassdrop",
+      "twenty-seven",
+      0.6
+     ],
+     [
+      "wash",
+      0.2,
+      0.12,
+      0,
+      3.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "groups",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BIGGER GROUP =|MORE FOLLOWERS",
+     "at": "followers",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.3,
+      0.25,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "levelled",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BUT IT|LEVELLED OFF",
+     "at": "levelled",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "birds",
+      0.2,
+      0.15,
+      0,
+      3.0
+     ],
+     [
+      "clunk",
+      "levelled",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "tipping",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      380,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      380,
+      1.9,
+      -0.05
+     ]
+    ],
+    "card": {
+     "text": "NO TIPPING POINT|NOT EVERYONE JOINS",
+     "at": "tipping",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "tipping",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.7,
+      0
+     ]
+    ],
+    "card": {
+     "text": "GAZE|FOLLOWING",
+     "at": "gaze",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "gaze",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "1998",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 60,
+      "yaw": -0.45,
+      "pose": "think",
+      "ex": "think",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "board",
+      330,
+      1.05
+     ],
+     [
+      "end",
+      "board",
+      350,
+      1.5
+     ]
+    ],
+    "card": {
+     "text": "1998 LAB STUDY:|A DRAWN FACE GLANCES",
+     "at": "drawn",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "zap",
+      "1998",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "told",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"IT MEANS|NOTHING\"",
+     "at": "meant",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "told",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "faster",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "treadmill",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "STILL REACTED|FASTER",
+     "at": "reacted",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "faster",
+      0.4
+     ],
+     [
+      "ding",
+      "reacted",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      430,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      430,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EYES =|TINY ARROWS",
+     "at": "arrows",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "arrows",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "quick",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "walk": 1,
+      "dir": 1,
+      "pose": "idle",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "QUICK.|AUTOMATIC.|USEFUL.",
+     "at": "automatic",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "quick",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "crowd",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "alarm",
+      "hp": -0.5,
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 300,
+      "sit": 1,
+      "yaw": -0.5,
+      "pose": "idle",
+      "hp": -0.5,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.6,
+      0.05
+     ]
+    ],
+    "card": {
+     "text": "A CROWD LOOKING UP|MIGHT MEAN SOMETHING",
+     "at": "might",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      "crowd",
+      0.25,
+      0,
+      1.5
+     ],
+     [
+      "birds",
+      0.2,
+      0.12,
+      0,
+      3.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "think",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      520,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      520,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHAT DID I|ACTUALLY SEE?",
+     "at": "catch",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "catch",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "away",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": -200,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "who": "purple"
+     },
+     {
+      "at": "rail",
+      "dx": 250,
+      "yaw": -0.3,
+      "pose": "idle",
+      "hp": -0.5,
+      "ex": "neutral",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.2,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.7,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LOOK AWAY.|WATCH WHO FOLLOWS.",
+     "at": "watch",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "watch",
+      0.8
+     ],
+     [
+      "whoosh",
+      "away",
+      0.35
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
