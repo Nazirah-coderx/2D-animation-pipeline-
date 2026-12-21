@@ -1,0 +1,1575 @@
+{
+ "id": "laughter-spreads-crowd",
+ "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+ "youtube": {
+  "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+  "description": "Why does laughter spread through a crowd? A psychology look at contagious laughter and emotional contagion.\n\nSources (summaries and abstracts; I could not open every original paper):\n- Provine (2004), Laughing, Tickling and the Evolution of Speech and Self, Current Directions in Psychological Science, as summarised by APA: laughter about 30 times more frequent in social than solitary situations; only 10-15% of pre-laugh comments were remotely funny; laughter works like punctuation in conversation; hearing laughter can start your own: https://www.apa.org/monitor/jun06/laughing\n- Warren et al. (2006), Positive emotions preferentially engage an auditory-motor \"mirror\" system, Journal of Neuroscience. Pleasant sounds (laughter, cheering) and unpleasant ones (screams, retching) activated premotor cortex; the response was about twice as big for pleasant sounds: https://www.nature.com/news/2006/061211/full/news061211-7.html\n- Hatfield, Cacioppo & Rapson (1993), Emotional contagion, the general idea of automatically mimicking and synchronising expressions, voices and postures, as summarised here: https://www.simplypsychology.org/what-is-emotional-contagion.html\n\nCaveats: the exact mechanism is debated. Mimicry and contagion overlap but are not proven to be the same thing, facial feedback effects are small and inconsistent across studies, and contagion varies with context and liking. The line about the person beside you mattering more than the joke is my plain-English reading of Provine's work, not a direct finding. The office, subway and park scenes are animated jokes. General information only."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "One person snorts in a silent meeting. [0.3] There was no joke. Nothing funny happened. [0.3] Ten seconds later, the whole room is crying with laughter."
+  },
+  {
+   "id": "b",
+   "text": "Why does laughter spread like a cold? [0.3] Psychologists call the wider effect emotional contagion. We automatically copy other people's faces, voices and posture, and our feelings drift toward theirs."
+  },
+  {
+   "id": "c",
+   "text": "Researcher Robert Provine spent years watching people laugh in public. [0.3] He found we laugh about thirty times more often around other people than alone."
+  },
+  {
+   "id": "d",
+   "text": "And here's the funny part. [0.3] Only ten to fifteen percent of the comments before laughs were even remotely funny. [0.3] Most laughter is just punctuation in ordinary conversation."
+  },
+  {
+   "id": "e",
+   "text": "Your brain helps. [0.3] In 2006, Warren, Scott and colleagues scanned volunteers hearing laughter, cheering, screams and retching. [0.3] Pleasant sounds drew about double the response in the premotor cortex, the area that prepares your face to react."
+  },
+  {
+   "id": "f",
+   "text": "So laughter works like an invitation. [0.3] Hear it, and your face starts getting ready to join in. [0.3] That may be why the person beside you matters more than the joke."
+  },
+  {
+   "id": "g",
+   "text": "Now the honest part. [0.3] Researchers still debate how much copying actually causes contagion. [0.3] It also varies with context, and with how much you like the people involved."
+  },
+  {
+   "id": "h",
+   "text": "So when a whole room cracks up for no reason, you're not weird. [0.3] You're just a human brain, joining the choir."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -200,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "n3"
+     },
+     {
+      "at": "board",
+      "dx": 200,
+      "yaw": -0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "snorts",
+        "laugh"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "sfx": [
+     [
+      "squeak",
+      "snorts",
+      0.6
+     ],
+     [
+      "pop",
+      "snorts",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "no",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": [
+       "neutral",
+       [
+        "funny",
+        "think"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NO JOKE.|NOTHING FUNNY.",
+     "at": "funny",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "scratch",
+      0.1,
+      0.4,
+      0,
+      0.6
+     ],
+     [
+      "tick",
+      "funny",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "later",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -300,
+      "pose": "cheer",
+      "ex": [
+       "neutral",
+       [
+        "whole",
+        "laugh"
+       ]
+      ],
+      "who": "n1"
+     },
+     {
+      "at": "board",
+      "dx": -100,
+      "pose": "hips",
+      "ex": [
+       "neutral",
+       [
+        "whole",
+        "laugh"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "board",
+      "dx": 100,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "whole",
+        "laugh"
+       ]
+      ],
+      "who": "n2"
+     },
+     {
+      "at": "board",
+      "dx": 300,
+      "pose": "face",
+      "ex": [
+       "neutral",
+       [
+        "crying",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.8,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.2,
+      0.04
+     ]
+    ],
+    "card": {
+     "text": "THE WHOLE ROOM",
+     "at": "crying",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "whole",
+      0.8
+     ],
+     [
+      "boing",
+      "crying",
+      0.5
+     ],
+     [
+      "rimshot",
+      "seconds",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "think",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LAUGHTER SPREADS|LIKE A COLD",
+     "at": "spread",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.5
+     ],
+     [
+      "pop",
+      "spread",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "call",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EMOTIONAL|CONTAGION",
+     "at": "wider",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "wider",
+      0.5
+     ],
+     [
+      "sparkle",
+      "wider",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "automatically",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "voices",
+        "smile"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "seat",
+      "dx": 150,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "voices",
+        "smile"
+       ]
+      ],
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.3,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WE COPY|FACES, VOICES,|POSTURE",
+     "at": "faces",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "copy",
+      0.4
+     ],
+     [
+      "pop",
+      "posture",
+      0.5
+     ],
+     [
+      "whoosh",
+      "drift",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ROBERT PROVINE|WATCHED PEOPLE LAUGH",
+     "at": "robert",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "robert",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "watching",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": -300,
+      "pose": "cheer",
+      "ex": "laugh",
+      "who": "n1"
+     },
+     {
+      "at": "aisle",
+      "dx": -100,
+      "pose": "open",
+      "ex": "laugh",
+      "who": "n5"
+     },
+     {
+      "at": "aisle",
+      "dx": 100,
+      "pose": "face",
+      "ex": "joy",
+      "who": "n2"
+     },
+     {
+      "at": "aisle",
+      "dx": 300,
+      "pose": "hips",
+      "ex": "laugh",
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.8,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.2,
+      0
+     ]
+    ],
+    "sfx": [
+     [
+      "boing",
+      0.4,
+      0.4
+     ],
+     [
+      "whoosh",
+      "watching",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "thirty",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "than",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "30x MORE|AROUND OTHERS",
+     "at": "times",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "thirty",
+      0.9
+     ],
+     [
+      "ding",
+      "times",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE FUNNY PART",
+     "at": "here's",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "here's",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "fifteen",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ONLY 10-15%|WERE REMOTELY FUNNY",
+     "at": "percent",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "ten",
+      0.4
+     ],
+     [
+      "duum",
+      "percent",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "punctuation",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.1,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "ordinary",
+        "laugh"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "x": 1900,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": "laugh",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.1,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.5,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LAUGHTER =|PUNCTUATION",
+     "at": "just",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "ordinary",
+      0.4
+     ],
+     [
+      "pop",
+      "just",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YOUR BRAIN|HELPS",
+     "at": "brain",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "brain",
+      0.5
+     ],
+     [
+      "sparkle",
+      "brain",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "2006",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -200,
+      "pose": "point",
+      "who": "n5"
+     },
+     {
+      "at": "board",
+      "dx": 200,
+      "yaw": -0.3,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.3,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2006: BRAIN SCANS|LAUGH, CHEERS,|SCREAMS",
+     "at": "scanned",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "2006",
+      0.4
+     ],
+     [
+      "pop",
+      "volunteers",
+      0.5
+     ],
+     [
+      "gasp",
+      "screams",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "drew",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "pointUp",
+      "ex": [
+       "smile",
+       [
+        "double",
+        "joy"
+       ]
+      ],
+      "hp": -0.4,
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ABOUT DOUBLE|THE RESPONSE",
+     "at": "double",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "swell",
+      0.1,
+      0.3,
+      0,
+      2.0
+     ],
+     [
+      "boomsus",
+      "double",
+      0.5
+     ],
+     [
+      "ding",
+      "cortex",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -200,
+      "yaw": 0.5,
+      "pose": "open",
+      "ex": "laugh",
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "sofa",
+      "dx": 200,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "ready",
+        "smile"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LAUGHTER =|AN INVITATION",
+     "at": "works",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "works",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "ready",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -250,
+      "pose": "cheer",
+      "ex": "laugh",
+      "who": "n1"
+     },
+     {
+      "at": "bench",
+      "dx": 0,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "join",
+        "joy"
+       ]
+      ],
+      "who": "gray"
+     },
+     {
+      "at": "bench",
+      "dx": 250,
+      "pose": "face",
+      "ex": "laugh",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.8,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FACE GETS READY|TO JOIN IN",
+     "at": "starts",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "join",
+      0.5
+     ],
+     [
+      "tick",
+      "starts",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "beside",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "laugh",
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 150,
+      "yaw": -0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "matters",
+        "laugh"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE PERSON BESIDE|YOU MATTERS",
+     "at": "matters",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "matters",
+      0.5
+     ],
+     [
+      "boing",
+      "person",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE HONEST|PART",
+     "at": "honest",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "honest",
+      0.7
+     ],
+     [
+      "sting",
+      "honest",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "debate",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "STILL DEBATED:|HOW MUCH COPYING|CAUSES IT",
+     "at": "still",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "debate",
+      0.4
+     ],
+     [
+      "pop",
+      "copying",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "context",
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "x": 1200,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CONTEXT|AND LIKING",
+     "at": "like",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "context",
+      0.5
+     ],
+     [
+      "sparkle",
+      "like",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -300,
+      "pose": "cheer",
+      "ex": [
+       "laugh"
+      ],
+      "who": "n1"
+     },
+     {
+      "at": "board",
+      "dx": -100,
+      "pose": "shrug",
+      "ex": [
+       "laugh"
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "board",
+      "dx": 100,
+      "pose": "face",
+      "ex": [
+       "laugh"
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "board",
+      "dx": 300,
+      "pose": "open",
+      "ex": [
+       "laugh"
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.8,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NO REASON?|NOT WEIRD",
+     "at": "room",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boomsus",
+      0.1,
+      0.5
+     ],
+     [
+      "boing",
+      "cracks",
+      0.5
+     ],
+     [
+      "rimshot",
+      "not",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "just",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "JUST A HUMAN|BRAIN",
+     "at": "human",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "human",
+      0.5
+     ],
+     [
+      "sparkle",
+      "human",
+      0.4
+     ],
+     [
+      "swell",
+      0.1,
+      0.3,
+      0,
+      2.0
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
