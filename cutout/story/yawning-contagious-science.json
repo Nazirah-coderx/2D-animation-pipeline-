@@ -1,0 +1,1482 @@
+{
+ "id": "yawning-contagious-science",
+ "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+ "youtube": {
+  "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+  "description": "Why do yawns spread from person to person? A psychology look at contagious yawning, and why no single explanation is proven.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Norscia & Palagi (2011), Yawn Contagion and Empathy in Homo sapiens, PLoS ONE. Observational study of 109 adults in everyday life (480 yawn bouts analysed): contagion was greatest between kin, then friends, then acquaintances, then strangers. The authors describe the empathy link as an interpretation, not a proven mechanism: https://pmc.ncbi.nlm.nih.gov/articles/PMC3233580\n- Joly-Mascheroni, Senju & Shepherd (2008), Dogs catch human yawns, Biology Letters. 21 of 29 dogs yawned after a stranger yawned; none did after control mouth movements. The authors note stress could be an alternative explanation, and the sample was small: https://pmc.ncbi.nlm.nih.gov/articles/PMC2610100\n- Gallup & Eldakar (2011), Seasonal variation of contagious yawning, as summarised in a survey of 80 people per season in Tucson: about 24% yawned in summer versus 45% in winter, in line with the brain-cooling (thermoregulation) idea, but the effect was modest and self-reported: https://pmc.ncbi.nlm.nih.gov/articles/PMC3178034\n- Gallup & Eldakar (2013), The thermoregulatory theory of yawning: what we know from over 5 years of research, Frontiers in Neuroscience. The authors (who support the theory) mention that contagious yawning may also have a social role such as group vigilance; evidence that yawns raise arousal is conflicting: https://pmc.ncbi.nlm.nih.gov/articles/PMC3534187\n\nCaveats: none of the explanations (empathy or social bonding, brain cooling, group vigilance) is proven, they may overlap, and several of the human findings rest on small samples. I left out claims about autism or child development because I could not verify them. The bus and meeting scenes are jokes. General information only."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "One person yawns on the bus. [0.3] Their neighbor catches it. Then the whole row follows. [0.3] Nobody is tired, yet everybody is yawning."
+  },
+  {
+   "id": "b",
+   "text": "Contagious yawning is real, and a bit weird. [0.3] Seeing a yawn, or hearing one, can set off your own. [0.3] Right about now, your jaw might be twitching a little."
+  },
+  {
+   "id": "c",
+   "text": "In 2011, Norscia and Palagi logged who yawned after whom among a hundred and nine adults. [0.3] Contagion was strongest between relatives, then friends, then acquaintances, and weakest with strangers."
+  },
+  {
+   "id": "d",
+   "text": "So the closer the bond, the likelier you are to catch it. [0.3] Some researchers read that as a hint of empathy. [0.3] But the authors call it an interpretation, not proof."
+  },
+  {
+   "id": "e",
+   "text": "Dogs seem to catch yawns too. [0.3] In 2008, twenty-one of twenty-nine dogs yawned after a stranger yawned, and none did after fake mouth movements. [0.3] Empathy? Possibly. Or maybe they were just stressed."
+  },
+  {
+   "id": "f",
+   "text": "Another idea is thermoregulation: that yawning helps cool the brain. [0.3] In a small Tucson survey, about twenty-four percent of people yawned in summer, versus forty-five percent in winter."
+  },
+  {
+   "id": "g",
+   "text": "A third idea is group alertness, so everyone stays vigilant together. [0.3] But so far, none of these explanations is proven, and they may overlap."
+  },
+  {
+   "id": "h",
+   "text": "So next time you catch a yawn, don't just blame boredom. [0.3] It might be social, it might be temperature, or both. [0.3] Science is still deciding. Meanwhile, your jaw is stretching again."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": -300,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "yawns",
+        "sleepy"
+       ]
+      ],
+      "who": "n1"
+     },
+     {
+      "at": "seat",
+      "dx": -100,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "catches",
+        "sleepy"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "seat",
+      "dx": 100,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "whole",
+        "sleepy"
+       ]
+      ],
+      "who": "n2"
+     },
+     {
+      "at": "seat",
+      "dx": 300,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "row",
+        "sleepy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      380,
+      0.85,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      380,
+      1.2,
+      0
+     ]
+    ],
+    "sfx": [
+     [
+      "slidewhistle",
+      "yawns",
+      0.4
+     ],
+     [
+      "pop",
+      "catches",
+      0.5
+     ],
+     [
+      "pop",
+      "whole",
+      0.5
+     ],
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "tired",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "sleepy",
+       [
+        "yet",
+        "alarm"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NOBODY IS TIRED",
+     "at": "tired",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "tired",
+      0.8
+     ],
+     [
+      "boing",
+      "yet",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "real",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CONTAGIOUS|YAWNING",
+     "at": "yawning",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "real",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "hearing",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "pointUp",
+      "ex": [
+       "neutral",
+       [
+        "hearing",
+        "sleepy"
+       ]
+      ],
+      "hp": -0.2,
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SEE ONE.|HEAR ONE.",
+     "at": "hearing",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "slidewhistle",
+      "hearing",
+      0.4
+     ],
+     [
+      "tick",
+      "set",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "jaw",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "twitching",
+        "sleepy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YOUR JAW,|RIGHT NOW",
+     "at": "about",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gasp",
+      "jaw",
+      0.4
+     ],
+     [
+      "squeak",
+      "twitching",
+      0.5
+     ],
+     [
+      "boing",
+      "twitching",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2011: 109 ADULTS|WHO YAWNED AFTER WHOM",
+     "at": "2011",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "2011",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "strongest",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "relatives",
+        "sleepy"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 150,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "relatives",
+        "sleepy"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "KIN > FRIENDS >|ACQUAINTANCES > STRANGERS",
+     "at": "friends",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "strongest",
+      0.5
+     ],
+     [
+      "tick",
+      "friends",
+      0.4
+     ],
+     [
+      "tick",
+      "acquaintances",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "weakest",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1300,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "weakest",
+        "sleepy"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "x": 1750,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.1,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.5,
+      0
+     ]
+    ],
+    "sfx": [
+     [
+      "slidewhistle",
+      "weakest",
+      0.3
+     ],
+     [
+      "bonk",
+      "with",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -200,
+      "yaw": 0.5,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "closer",
+        "sleepy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "sofa",
+      "dx": 200,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "closer",
+        "sleepy"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CLOSER BOND =|MORE CONTAGION",
+     "at": "bond",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "bond",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "researchers",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "think",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "A HINT|OF EMPATHY?",
+     "at": "hint",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "hint",
+      0.5
+     ],
+     [
+      "rise",
+      "read",
+      0.3,
+      0,
+      1.2
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "authors",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "crossed",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "AN INTERPRETATION,|NOT PROOF",
+     "at": "interpretation",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "interpretation",
+      0.8
+     ],
+     [
+      "scratch",
+      "call",
+      0.4,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "seem",
+        "sleepy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DOGS TOO?",
+     "at": "seem",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "seem",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "2008",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "fountain",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "stranger",
+        "sleepy"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "21 OF 29 DOGS|YAWNED BACK",
+     "at": "twenty-one",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "2008",
+      0.4
+     ],
+     [
+      "ding",
+      "twenty-nine",
+      0.5
+     ],
+     [
+      "boing",
+      "none",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "they",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "smile",
+       [
+        "just",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EMPATHY? OR|JUST STRESS?",
+     "at": "just",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "just",
+      0.4
+     ],
+     [
+      "gulp",
+      "were",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "IDEA 2:|COOLING THE BRAIN",
+     "at": "thermoregulation",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "ding",
+      "thermoregulation",
+      0.5
+     ],
+     [
+      "sparkle",
+      "cool",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "survey",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "twenty-four",
+        "sleepy"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SUMMER: ~24%|WINTER: ~45%",
+     "at": "summer",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "survey",
+      0.4
+     ],
+     [
+      "pop",
+      "twenty-four",
+      0.5
+     ],
+     [
+      "duum",
+      "forty-five",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -300,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "alertness",
+        "alarm"
+       ]
+      ],
+      "who": "n1"
+     },
+     {
+      "at": "board",
+      "dx": -100,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "alertness",
+        "alarm"
+       ]
+      ],
+      "who": "n2"
+     },
+     {
+      "at": "board",
+      "dx": 100,
+      "pose": "point",
+      "ex": [
+       "neutral",
+       [
+        "alertness",
+        "alarm"
+       ]
+      ],
+      "who": "gray"
+     },
+     {
+      "at": "board",
+      "dx": 300,
+      "pose": "hips",
+      "ex": [
+       "neutral",
+       [
+        "alertness",
+        "alarm"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.8,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "IDEA 3:|GROUP ALERTNESS",
+     "at": "third",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "third",
+      0.5
+     ],
+     [
+      "sting",
+      "alertness",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "proven",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NONE OF THESE|IS PROVEN YET",
+     "at": "none",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "none",
+      0.9
+     ],
+     [
+      "bonk",
+      "may",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "catch",
+        "sleepy"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DON'T JUST|BLAME BORED",
+     "at": "just",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "slidewhistle",
+      "catch",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "social",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SOCIAL?|TEMPERATURE?|BOTH?",
+     "at": "temperature",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "social",
+      0.5
+     ],
+     [
+      "pop",
+      "temperature",
+      0.5
+     ],
+     [
+      "ding",
+      "or",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "your",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "stretching",
+        "sleepy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YAWN.",
+     "at": "jaw",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "slidewhistle",
+      "stretching",
+      0.5
+     ],
+     [
+      "sparkle",
+      "stretching",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
