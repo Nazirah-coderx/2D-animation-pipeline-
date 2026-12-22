@@ -1,0 +1,1542 @@
+{
+ "id": "supermarket-influence-shoppers",
+ "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+ "youtube": {
+  "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+  "description": "How do supermarkets quietly nudge what ends up in your trolley? A psychology look at product placement, store layout and environmental cues.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Inman, Winer & Ferraro (2009), The Interplay Among Category Characteristics, Customer Characteristics, and Customer Activities on In-Store Decision Making, Journal of Marketing. About 4,200 shoppers in 14 U.S. cities (1995 data): about 59% of purchases were unplanned; end-aisle and checkout displays generated more in-store decisions than in-aisle displays; using a list had a small effect. Most effect sizes were small: https://bauer.uh.edu/mark/papers/inman.pdf\n- Chandon, Hutchinson, Bradlow & Young (2009), Does In-Store Marketing Work? Effects of the Number and Position of Shelf Facings on Brand Attention and Evaluation at the Point of Purchase, Journal of Marketing. Eye-tracking study; per the INSEAD interview summary, top-shelf placement raised noticing and choice by about 20% and doubling facings raised noticing by about 28% (the summary does not say whether changes are relative or in percentage points): https://knowledge.insead.edu/marketing/visual-equity-being-front-and-centre-increases-sales\n- Milliman (1982), Using Background Music to Affect the Behavior of Supermarket Shoppers, Journal of Marketing 46(3). Abstract: music tempo variations can significantly affect in-store traffic pace and dollar sales volume (I did not verify the direction or exact figures): https://colab.ws/articles/10.1177%2F002224298204600313\n\nCaveats: effects are often modest and vary by store, product and shopper; some data are decades old; the INSEAD item is an interview summary rather than the paper. The \"gum by the register\" explanation is a plain-English reading of the checkout-display finding. The scented-candle and shopping scenes are jokes. General information only."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You went in for milk. The one thing on your list. [0.3] You came out with a scented candle, six snacks, and regret. [0.3] That wasn't an accident. It was architecture."
+  },
+  {
+   "id": "b",
+   "text": "Supermarkets are designed spaces. [0.3] In 1995 data from about four thousand shoppers across fourteen American cities, roughly fifty-nine percent of purchases were unplanned."
+  },
+  {
+   "id": "c",
+   "text": "Where things sit matters too. [0.3] In eye-tracking research, a top-shelf spot reportedly raised the share of shoppers who saw a product, and picked it, by about twenty percent. [0.3] Doubling its shelf space made it about twenty-eight percent more likely to be noticed."
+  },
+  {
+   "id": "d",
+   "text": "End-of-aisle and checkout displays also triggered more in-store decisions than ordinary shelves. [0.3] That's why candy waits by the register. [0.3] You're tired, you're waiting, and the gum is right there."
+  },
+  {
+   "id": "e",
+   "text": "Even the soundtrack plays a role. [0.3] A classic 1982 supermarket study found that music tempo changed both how fast shoppers moved, and how much they spent."
+  },
+  {
+   "id": "f",
+   "text": "Now the honest part. [0.3] These effects are often modest, and they vary by shop and shopper. [0.3] Stores nudge you. They don't control you."
+  },
+  {
+   "id": "g",
+   "text": "In that big study, using a shopping list helped only a little. [0.3] But noticing the nudge is free. [0.3] Ask yourself: did I want this, or did the shelf choose for me?"
+  },
+  {
+   "id": "h",
+   "text": "So if you reach the checkout holding a candle and regret, you're not weak. [0.3] You're just shopping inside a very well-designed room."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "in",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "JUST MILK.",
+     "at": "went",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "trolley",
+      0.1,
+      0.5,
+      0,
+      1.8
+     ],
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "ding",
+      "went",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "came",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "joy",
+       [
+        "candle",
+        "alarm"
+       ],
+       [
+        "and",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "checkout",
+      "dx": 300,
+      "yaw": -0.4,
+      "pose": "idle",
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1 CANDLE.|6 SNACKS.|REGRET.",
+     "at": "scented",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "candle",
+      0.6
+     ],
+     [
+      "pop",
+      "snacks",
+      0.5
+     ],
+     [
+      "bonk",
+      "and",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "wasn't",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "produce",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "was",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "IT WAS|ARCHITECTURE",
+     "at": "was",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "was",
+      0.9
+     ],
+     [
+      "gasp",
+      "was",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "fridge",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DESIGNED SPACES",
+     "at": "are",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "are",
+      0.5
+     ],
+     [
+      "trolley",
+      0.4,
+      0.3,
+      0,
+      1.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "data",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1995 DATA:|~4,000 SHOPPERS|14 CITIES",
+     "at": "four",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "data",
+      0.4
+     ],
+     [
+      "ding",
+      "cities",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "roughly",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "neutral",
+       [
+        "purchases",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "aisle",
+      "dx": 450,
+      "walk": 1,
+      "dir": -1,
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "~59% OF PURCHASES|UNPLANNED",
+     "at": "fifty-nine",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "fifty-nine",
+      0.9
+     ],
+     [
+      "boing",
+      "percent",
+      0.5
+     ],
+     [
+      "trolley",
+      0.2,
+      0.3,
+      0,
+      1.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "pointUp",
+      "ex": [
+       "smile",
+       [
+        "matters",
+        "think"
+       ]
+      ],
+      "hp": -0.4,
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHERE THINGS SIT",
+     "at": "things",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "things",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "eye-tracking",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EYE TRACKING:|TOP SHELF WINS",
+     "at": "research",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "eye-tracking",
+      0.4
+     ],
+     [
+      "pop",
+      "spot",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "reportedly",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "produce",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": [
+       "joy",
+       [
+        "picked",
+        "joy"
+       ]
+      ],
+      "hp": -0.4,
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NOTICED + PICKED:|~20% MORE",
+     "at": "share",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "saw",
+      0.5
+     ],
+     [
+      "cashreg",
+      "picked",
+      0.5
+     ],
+     [
+      "duum",
+      "twenty",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "its",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "fridge",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": [
+       "alarm",
+       [
+        "twenty-eight",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DOUBLE THE SHELF|~28% MORE NOTICED",
+     "at": "shelf",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "space",
+      0.4
+     ],
+     [
+      "pop",
+      "twenty-eight",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "END-OF-AISLE &|CHECKOUT DISPLAYS",
+     "at": "checkout",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "checkout",
+      0.5
+     ],
+     [
+      "trolley",
+      0.3,
+      0.3,
+      0,
+      1.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "why",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "candy",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CANDY. BY THE|REGISTER.",
+     "at": "candy",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "candy",
+      0.5
+     ],
+     [
+      "cashreg",
+      "waits",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "tired",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "sleepy",
+       [
+        "waiting",
+        "sad"
+       ],
+       [
+        "right",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "TIRED. WAITING.|GUM RIGHT THERE.",
+     "at": "waiting",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "slidewhistle",
+      "tired",
+      0.3
+     ],
+     [
+      "rimshot",
+      "right",
+      0.4
+     ],
+     [
+      "boing",
+      "right",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE SOUNDTRACK",
+     "at": "soundtrack",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "ding",
+      "soundtrack",
+      0.4
+     ],
+     [
+      "sparkle",
+      "plays",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "classic",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "tempo",
+        "smile"
+       ],
+       [
+        "fast",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "aisle",
+      "dx": 400,
+      "walk": 1,
+      "dir": -1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1982: MUSIC TEMPO|CHANGED PACE + SPENDING",
+     "at": "1982",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "classic",
+      0.4
+     ],
+     [
+      "trolley",
+      "fast",
+      0.4,
+      0,
+      1.8
+     ],
+     [
+      "cashreg",
+      "much",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE HONEST|PART",
+     "at": "honest",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "honest",
+      0.7
+     ],
+     [
+      "sting",
+      "honest",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "modest",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "OFTEN MODEST.|VARIES BY SHOP.",
+     "at": "modest",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "modest",
+      0.4
+     ],
+     [
+      "pop",
+      "vary",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "nudge",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "control",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NUDGE.|NOT CONTROL.",
+     "at": "nudge",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "nudge",
+      0.4
+     ],
+     [
+      "rimshot",
+      "control",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SHOPPING LIST:|HELPED A LITTLE",
+     "at": "shopping",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      "shopping",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "noticing",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NOTICING IT|IS FREE",
+     "at": "nudge",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "nudge",
+      0.4
+     ],
+     [
+      "sparkle",
+      "is",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "yourself",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "shelf",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DID I WANT THIS?|OR DID THE SHELF|CHOOSE FOR ME?",
+     "at": "want",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "scratch",
+      "yourself",
+      0.4,
+      0,
+      0.6
+     ],
+     [
+      "boing",
+      "shelf",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "sad",
+       [
+        "holding",
+        "sad"
+       ],
+       [
+        "not",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "checkout",
+      "dx": 300,
+      "yaw": -0.4,
+      "pose": "cheer",
+      "ex": "joy",
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CANDLE + REGRET",
+     "at": "holding",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "cashreg",
+      "holding",
+      0.5
+     ],
+     [
+      "bonk",
+      "not",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "inside",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "A VERY WELL-DESIGNED|ROOM",
+     "at": "very",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "just",
+      0.8
+     ],
+     [
+      "trolley",
+      0.2,
+      0.3,
+      0,
+      1.8
+     ],
+     [
+      "sparkle",
+      "well-designed",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}

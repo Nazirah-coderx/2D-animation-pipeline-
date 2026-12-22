@@ -337,6 +337,20 @@ def cashreg(_=0):
     return norm(x)
 
 
+def trolley(length=1.6):
+    """shopping trolley rolling: gritty rumble that wobbles, plus wheel clacks and a rattly basket."""
+    n = int(length * SR)
+    t = np.arange(n) / SR
+    r = filt(noise(n), "bandpass", [140, 900]) * (.55 + .45 * np.sin(2 * np.pi * 7.5 * t))
+    r += .4 * filt(noise(n), "bandpass", [2200, 5200]) * (.5 + .5 * np.sin(2 * np.pi * 11 * t + 1.3)) ** 3
+    x = r * np.minimum(1, t / .08) * np.minimum(1, (length - t) / .25)
+    for at in np.arange(.12, length - .1, .31):
+        k = int(at * SR)
+        c = filt(noise(int(.05 * SR)), "bandpass", [700, 2400]) * np.exp(-np.arange(int(.05 * SR)) / SR * 90)
+        x[k:k + len(c)] += c * .8
+    return norm(x)
+
+
 def clink(_=0):
     t = np.arange(int(.5 * SR)) / SR
     return norm(sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) * a for f, d, a in [(3140, 22, 1), (4720, 30, .7), (6310, 46, .5), (7900, 70, .3)]) * np.minimum(1, t / .0015))
@@ -496,7 +510,7 @@ def sparkle(_=0):
 
 
 MUTED = {'wah', 'bwomp'}  # owner: no 'loser' / sad-trombone sounds
-EFFECTS = {f.__name__: f for f in (pour, crackle, birds, thunder, hit, thud, whoosh, step, splash, wood, creak, crash, clunk, shimmer, rise, heart, wash, drip, scratch, pop, ding, clink, boing, bonk, gulp, wah, sting, tick, duum, bassdrop, boomsus, swell, slidewhistle, bwomp, squeak, gasp, key, knock, rimshot, zap, sparkle, cashreg)}
+EFFECTS = {f.__name__: f for f in (pour, crackle, birds, thunder, hit, thud, whoosh, step, splash, wood, creak, crash, clunk, shimmer, rise, heart, wash, drip, scratch, pop, ding, clink, boing, bonk, gulp, wah, sting, tick, duum, bassdrop, boomsus, swell, slidewhistle, bwomp, squeak, gasp, key, knock, rimshot, zap, sparkle, cashreg, trolley)}
 sfx = np.zeros((N, 2))
 for shot in info["shots"]:
     for name, at, gain, pan, length in shot["cues"]:
