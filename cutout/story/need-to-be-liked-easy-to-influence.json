@@ -1,0 +1,1677 @@
+{
+ "id": "need-to-be-liked-easy-to-influence",
+ "title": "How the Need to Be Liked Can Make You Easy to Influence",
+ "youtube": {
+  "title": "How the Need to Be Liked Can Make You Easy to Influence",
+  "description": "Why wanting to be liked can make you easier to influence: approval-seeking, saying yes too fast, and a simple way to pause. A psychology Short with honest caveats.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Cialdini & Goldstein (2004), Social influence: compliance and conformity, Annual Review of Psychology. Describes three motives behind accepting influence (accuracy, affiliation, positive self-concept); with affiliation, requests from favored people or groups are more likely to be granted: https://doi.org/10.1146/annurev.psych.55.090902.142015\n- Eisenberger, Lieberman & Williams (2003), Does rejection hurt? An fMRI study of social exclusion, Science. 13 students played Cyberball while scanned; exclusion was linked with activity in the anterior cingulate, a region associated with pain (summary): https://www.sciencedaily.com/releases/2003/10/031010074045.htm\n- Cacioppo et al. (2013), Scientific Reports, a meta-analysis of 244 Cyberball participants and 64 breakup participants. It did not clearly find the regions linked to physical pain, and suggests the signal may reflect distress, uncertainty or rumination: https://www.nature.com/articles/srep02027\n\nCaveats: none of these sources directly tests whether people who crave approval are easier to influence in daily life, so the \"no starts to cost more than yes\" idea is a plausible interpretation, not a proven rule. The brain-scan evidence is debated. This is general psychology, not a diagnosis. If people-pleasing is hurting you, a doctor or therapist can help. The salesperson and group-chat scenes are jokes."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "A stranger asks, can you do me a huge favor? [0.3] You say, of course, before you even know what it is. [0.3] Congratulations, you just agreed to help someone move a piano."
+  },
+  {
+   "id": "b",
+   "text": "That reflex is the wish to be liked. [0.3] It's normal, and mostly lovely. [0.3] But it can also be a handle somebody else grabs."
+  },
+  {
+   "id": "c",
+   "text": "Psychologists Robert Cialdini and Noah Goldstein described a motive called affiliation: wanting to belong. [0.3] Requests from people we like tend to get a yes more often."
+  },
+  {
+   "id": "d",
+   "text": "Picture a group chat. [0.3] Everyone loves the restaurant you hate, so you type, honestly, same, I love it. [0.3] Nobody pressured you. You just did the math on being disliked."
+  },
+  {
+   "id": "e",
+   "text": "Why does disapproval feel so heavy? [0.3] In 2003, a brain scan study had students play a ball-tossing game, and being excluded lit up a region linked to pain. [0.3] Later analyses disagree on how pain-like it is, but being left out clearly registers."
+  },
+  {
+   "id": "f",
+   "text": "Now picture the salesperson. [0.3] They compliment your jacket, laugh at your joke, and suddenly the extended warranty feels like friendship. [0.3] Liking can quietly turn into saying yes."
+  },
+  {
+   "id": "g",
+   "text": "So how might approval-seeking make someone easier to influence? [0.3] One idea is that no starts to cost more than yes. [0.3] That's a plausible interpretation, not a proven rule, and it won't fit everyone."
+  },
+  {
+   "id": "h",
+   "text": "Try a tiny pause. [0.3] When someone asks for something, say, let me think about it. [0.3] Real friends can survive a maybe, and so can you."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "day",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "x": 1950,
+      "yaw": -0.5,
+      "pose": "hips",
+      "ex": "smile",
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"HUGE FAVOR?\"",
+     "at": "stranger",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "stranger",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "course",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": [
+       "joy",
+       [
+        "know",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"OF COURSE!\"",
+     "at": "even",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "course",
+      0.5
+     ],
+     [
+      "boing",
+      "even",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "agreed",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -100,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "move",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "sofa",
+      "dx": 400,
+      "yaw": -0.5,
+      "pose": "point",
+      "ex": "smile",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ONE PIANO.|UP FOUR FLOORS.",
+     "at": "move",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "agreed",
+      0.8
+     ],
+     [
+      "rimshot",
+      "move",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE WISH|TO BE LIKED",
+     "at": "reflex",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "reflex",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "normal",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "mostly",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NORMAL.|MOSTLY LOVELY.",
+     "at": "normal",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "normal",
+      0.5
+     ],
+     [
+      "sparkle",
+      "mostly",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "handle",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "neutral",
+       [
+        "somebody",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "A HANDLE|SOMEBODY ELSE GRABS",
+     "at": "handle",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "handle",
+      0.8
+     ],
+     [
+      "gasp",
+      "somebody",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CIALDINI|& GOLDSTEIN",
+     "at": "cialdini",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "cialdini",
+      0.5
+     ],
+     [
+      "tick",
+      "motive",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "affiliation",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "AFFILIATION:|WANTING TO BELONG",
+     "at": "affiliation",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "affiliation",
+      0.5
+     ],
+     [
+      "sparkle",
+      "wanting",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "like",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": [
+       "joy",
+       [
+        "yes",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "aisle",
+      "dx": 400,
+      "yaw": -0.5,
+      "pose": "open",
+      "ex": "smile",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LIKED = YES",
+     "at": "yes",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "like",
+      0.5
+     ],
+     [
+      "ding",
+      "yes",
+      0.5
+     ],
+     [
+      "sparkle",
+      "yes",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "GROUP CHAT",
+     "at": "group",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      "group",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "restaurant",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": [
+       "sad",
+       [
+        "hate",
+        "sad"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EVERYONE LOVES IT.|YOU HATE IT.",
+     "at": "restaurant",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "restaurant",
+      0.5
+     ],
+     [
+      "gasp",
+      "hate",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "honestly",
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1200,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "same",
+        "smile"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"HONESTLY, SAME.\"",
+     "at": "honestly",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "honestly",
+      0.5
+     ],
+     [
+      "boing",
+      "same",
+      0.4
+     ],
+     [
+      "duum",
+      "math",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHY DOES|DISAPPROVAL HURT?",
+     "at": "disapproval",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "disapproval",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "2003",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "pointUp",
+      "ex": "think",
+      "hp": -0.3,
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2003: BRAIN SCANS,|BALL-TOSSING GAME",
+     "at": "scan",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "2003",
+      0.4
+     ],
+     [
+      "ding",
+      "excluded",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "excluded",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "sad",
+       [
+        "region",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LEFT OUT|STILL STINGS",
+     "at": "linked",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sting",
+      "excluded",
+      0.3
+     ],
+     [
+      "duum",
+      "region",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "analyses",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SCIENTISTS DISAGREE|ON HOW PAIN-LIKE",
+     "at": "pain-like",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "analyses",
+      0.4
+     ],
+     [
+      "scratch",
+      "disagree",
+      0.4,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE SALESPERSON",
+     "at": "picture",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "ding",
+      "picture",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "compliment",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -200,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "n4"
+     },
+     {
+      "at": "desk",
+      "dx": 250,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": [
+       "smile",
+       [
+        "laugh",
+        "laugh"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"NICE JACKET!\"",
+     "at": "jacket",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "compliment",
+      0.5
+     ],
+     [
+      "sparkle",
+      "jacket",
+      0.3
+     ],
+     [
+      "boing",
+      "laugh",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "warranty",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "joy",
+       [
+        "feels",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EXTENDED WARRANTY|= NEW BESTIE",
+     "at": "warranty",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "warranty",
+      0.4
+     ],
+     [
+      "gasp",
+      "feels",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "quietly",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "neutral",
+       [
+        "saying",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LIKING|CAN TURN INTO YES",
+     "at": "turn",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "quietly",
+      0.8
+     ],
+     [
+      "ding",
+      "saying",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EASIER TO INFLUENCE?",
+     "at": "might",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      "might",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "idea",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "sad",
+       [
+        "cost",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NO COSTS MORE|THAN YES",
+     "at": "cost",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "idea",
+      0.8
+     ],
+     [
+      "gasp",
+      "cost",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "plausible",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "A PLAUSIBLE IDEA,|NOT A PROVEN RULE",
+     "at": "proven",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "plausible",
+      0.4
+     ],
+     [
+      "scratch",
+      "proven",
+      0.4,
+      0,
+      0.6
+     ],
+     [
+      "pop",
+      "fit",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "TRY A TINY PAUSE",
+     "at": "tiny",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "tiny",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "asks",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "think",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"LET ME THINK|ABOUT IT.\"",
+     "at": "think",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "asks",
+      0.4
+     ],
+     [
+      "sparkle",
+      "think",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "friends",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "cheer",
+      "ex": "joy",
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "towel",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": [
+       "smile",
+       [
+        "maybe",
+        "joy"
+       ]
+      ],
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "REAL FRIENDS|SURVIVE A MAYBE",
+     "at": "survive",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "friends",
+      0.5
+     ],
+     [
+      "boing",
+      "maybe",
+      0.4
+     ],
+     [
+      "sparkle",
+      "maybe",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
