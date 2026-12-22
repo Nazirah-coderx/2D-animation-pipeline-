@@ -1,0 +1,1382 @@
+{
+ "id": "queue-psychology-other-line",
+ "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+ "youtube": {
+  "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+  "description": "Why does the other checkout line always seem faster? A psychology look at waiting-time perception and queue behaviour.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Maister (1985), The Psychology of Waiting Lines. Principles include: occupied time feels shorter than unoccupied time, anxiety makes waits seem longer, uncertain waits feel longer than known ones. Summary of the principles: https://uen.pressbooks.pub/servicesmgt/chapter/chapter-12-the-psychology-of-waiting/\n- Larson (1987), Perspectives on Queues: Social Justice and the Psychology of Queueing, Operations Research 35(6):895-905. A speculative forum piece: customers can be angered by violations of first-in, first-out order, and the experience of waiting may not scale linearly with delay: https://ideas.repec.org/a/inm/oropre/v35y1987i6p895-905.html\n- Buell & Chakraborty, Last Place Aversion in Queues (working paper), summarised by Harvard Business School. In a grocery store with five lanes, 71 of 286 customers switched lines and 67 of those switched while last; in an online experiment people were about twice as likely to switch when last, even when the other line was no shorter; switchers waited about 57 seconds longer; those last throughout rated satisfaction 19% lower (about 70 extra seconds of waiting by the author's estimate): https://www.library.hbs.edu/working-knowledge/switching-queues-just-makes-customers-wait-longer-but-they-do-it-anyway\n- Zhou & Soman (2003), Looking Back: Exploring the Psychology of Queuing and the Effect of the Number of People Behind, Journal of Consumer Research. More people behind you made people feel more positive and less likely to leave the line: https://ideas.repec.org/a/oup/jconrs/v29y2003i4p517-30.html\n\nCaveats: the grocery observations used short lines and a small sample, the Buell work is a working paper, and Larson's paper is speculative. None of this shows that the other line is truly faster. The coupon joke and the closing tip (pick a line and stay) are illustrations drawn from the switching result, not tested advice. General information only."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You picked the shortest checkout line. [0.3] Then the person ahead pulls out a coupon from 2019. [0.3] Meanwhile, the next line is zooming. Why does this always happen?"
+  },
+  {
+   "id": "b",
+   "text": "Part of it is how time feels. [0.3] In his classic essay on waiting lines, David Maister argued that empty time feels longer, anxiety stretches waits, and uncertain waits feel longer than known ones."
+  },
+  {
+   "id": "c",
+   "text": "Fairness matters too. [0.3] Operations researcher Richard Larson argued, in a speculative 1987 paper, that people get angry when queue order is broken, and that waiting doesn't scale in a straight line."
+  },
+  {
+   "id": "d",
+   "text": "Then there's last place. [0.3] Harvard's Ryan Buell watched a five-lane grocery store. Of two hundred eighty-six customers, seventy-one switched lines, and sixty-seven were at the back."
+  },
+  {
+   "id": "e",
+   "text": "In an online experiment, people were about twice as likely to switch when last, even if the other line was no shorter. [0.3] Switchers waited about a minute longer in total, the opposite of what they wanted."
+  },
+  {
+   "id": "f",
+   "text": "Being last also stings. [0.3] People last the whole time rated satisfaction nineteen percent lower, about seventy extra seconds of waiting, in the author's estimate."
+  },
+  {
+   "id": "g",
+   "text": "And in a 2003 study, having more people behind you made waiting feel better, and made people less likely to give up and leave."
+  },
+  {
+   "id": "h",
+   "text": "Honest part: that grocery sample was small, and Buell's work is a working paper. [0.3] Still, the advice writes itself. Pick a line, stay put, and quietly forgive the coupon person."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": [
+       "smile",
+       [
+        "picked",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "checkout",
+      "dx": 250,
+      "yaw": -0.3,
+      "pose": "idle",
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.95,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.3,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE SHORTEST LINE!",
+     "at": "shortest",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.5
+     ],
+     [
+      "ding",
+      "shortest",
+      0.5
+     ],
+     [
+      "tick",
+      0.3,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "ahead",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.3,
+      "pose": "scratch",
+      "ex": [
+       "neutral",
+       [
+        "coupon",
+        "neutral"
+       ]
+      ],
+      "who": "n2"
+     },
+     {
+      "at": "checkout",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "face",
+      "ex": [
+       "neutral",
+       [
+        "coupon",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "COUPON FROM 2019",
+     "at": "coupon",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sting",
+      "coupon",
+      0.4
+     ],
+     [
+      "duum",
+      "from",
+      0.9
+     ],
+     [
+      "gasp",
+      "pulls",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "next",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": [
+       "alarm",
+       [
+        "is",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "checkout",
+      "dx": 500,
+      "walk": 1,
+      "dir": 1,
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.3,
+      0.04
+     ]
+    ],
+    "card": {
+     "text": "THE NEXT LINE:|ZOOMING",
+     "at": "is",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "next",
+      0.6
+     ],
+     [
+      "boing",
+      "is",
+      0.5
+     ],
+     [
+      "bonk",
+      "always",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "HOW TIME FEELS",
+     "at": "how",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "how",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "classic",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "MAISTER:|THE PSYCHOLOGY OF|WAITING LINES",
+     "at": "maister",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "classic",
+      0.4
+     ],
+     [
+      "pop",
+      "maister",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "empty",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "cooler",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": [
+       "sleepy",
+       [
+        "anxiety",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EMPTY TIME|ANXIETY|UNCERTAINTY",
+     "at": "anxiety",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "empty",
+      0.4
+     ],
+     [
+      "tick",
+      "anxiety",
+      0.4
+     ],
+     [
+      "duum",
+      "uncertain",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1400,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": [
+       "neutral",
+       [
+        "matters",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "x": 1850,
+      "yaw": -0.4,
+      "pose": "crossed",
+      "ex": "neutral",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FAIRNESS MATTERS",
+     "at": "matters",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "matters",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "larson",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "pointUp",
+      "ex": "smile",
+      "hp": -0.3,
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LARSON, 1987:|SPECULATIVE PAPER",
+     "at": "speculative",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "larson",
+      0.4
+     ],
+     [
+      "scratch",
+      "speculative",
+      0.4,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "angry",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -200,
+      "yaw": 0.3,
+      "pose": "idle",
+      "who": "n1"
+     },
+     {
+      "at": "checkout",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "broken",
+        "alarm"
+       ]
+      ],
+      "who": "n5"
+     },
+     {
+      "at": "checkout",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "cheer",
+      "ex": [
+       "neutral",
+       [
+        "angry",
+        "alarm"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.3,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CUTTING IN LINE =|ANGRY",
+     "at": "order",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gasp",
+      "angry",
+      0.5
+     ],
+     [
+      "boing",
+      "broken",
+      0.5
+     ],
+     [
+      "duum",
+      "straight",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -300,
+      "yaw": 0.3,
+      "pose": "idle",
+      "who": "n2"
+     },
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.3,
+      "pose": "idle",
+      "who": "n3"
+     },
+     {
+      "at": "checkout",
+      "dx": 100,
+      "yaw": 0.3,
+      "pose": "idle",
+      "who": "n4"
+     },
+     {
+      "at": "checkout",
+      "dx": 300,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "sad",
+       [
+        "last",
+        "sad"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.8,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THEN THERE'S|LAST PLACE",
+     "at": "there's",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "there's",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "buell",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "RYAN BUELL:|5 LANES, 286 SHOPPERS",
+     "at": "grocery",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "buell",
+      0.4
+     ],
+     [
+      "pop",
+      "five-lane",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "seventy-one",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "sixty-seven",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "71 SWITCHED.|67 WERE LAST.",
+     "at": "switched",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "seventy-one",
+      0.4
+     ],
+     [
+      "duum",
+      "sixty-seven",
+      0.9
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": [
+       "neutral",
+       [
+        "twice",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ONLINE TEST:|2X LIKELIER TO SWITCH",
+     "at": "experiment",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "twice",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "waited",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "treadmill",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "minute",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SWITCHERS WAITED|~57 S LONGER",
+     "at": "minute",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "minute",
+      0.9
+     ],
+     [
+      "tick",
+      0.5,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "sad",
+       [
+        "also",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BEING LAST|STINGS",
+     "at": "also",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "boing",
+      "also",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "rated",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "19% LESS SATISFIED|~70 EXTRA SECONDS",
+     "at": "nineteen",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "nineteen",
+      0.5
+     ],
+     [
+      "pop",
+      "seventy",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "booth",
+      "dx": -100,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "more",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "booth",
+      "dx": 250,
+      "yaw": -0.4,
+      "pose": "cheer",
+      "ex": "joy",
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2003: MORE PEOPLE|BEHIND = BETTER",
+     "at": "study",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "study",
+      0.5
+     ],
+     [
+      "sparkle",
+      "better",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "crossed",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SMALL SAMPLE.|WORKING PAPER.",
+     "at": "small",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "part",
+      0.7
+     ],
+     [
+      "sting",
+      "part",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "advice",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "checkout",
+      "dx": -100,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "checkout",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "scratch",
+      "ex": "neutral",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "PICK A LINE.|STAY PUT.",
+     "at": "stay",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "advice",
+      0.4
+     ],
+     [
+      "ding",
+      "put",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "quietly",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FORGIVE THE|COUPON PERSON",
+     "at": "forgive",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "coupon",
+      0.5
+     ],
+     [
+      "sparkle",
+      "forgive",
+      0.4
+     ],
+     [
+      "rimshot",
+      "coupon",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
