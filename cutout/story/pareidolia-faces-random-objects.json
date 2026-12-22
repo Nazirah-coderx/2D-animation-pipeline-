@@ -1,0 +1,1467 @@
+{
+ "id": "pareidolia-faces-random-objects",
+ "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+ "youtube": {
+  "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+  "description": "Why does your brain see faces in outlets, clouds and toast? A psychology look at pareidolia and face perception.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Wardle, Taubert, Teichmann & Baker (2020), Rapid and dynamic processing of face pareidolia in the human brain, Nature Communications. MEG (22 people) and fMRI (16 analysed): illusory-face objects (e.g. bell peppers, a coffee cup) were at first represented more like real faces, with decoding peaking around 160 ms, and within about 250 ms became equivalent to ordinary objects. Only face-selective regions (FFA, OFA) distinguished them. The authors suggest a fast, broadly tuned face detector favouring sensitivity over selectivity, which produces false alarms that are then rapidly resolved: https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186\n- Hadjikhani, Kveraga, Naik & Ahlfors (2009), Early (M170) activation of face-specific cortex by face-like objects, NeuroReport. MEG in 7 analysed participants: face-like objects produced a fusiform face area response at about 165 ms, similar to the M170 for real faces; ordinary objects did not. Authors interpret this as an early perceptual process, not later reinterpretation: https://pmc.ncbi.nlm.nih.gov/articles/2713437/\n\nCaveats: both studies are small, the evolutionary \"why\" is a hypothesis, and the line about a subcortical route is only a suggestion the authors did not test. The talking outlets, toast and cucumber jokes are illustrations, not findings. General information only."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "That electrical outlet is judging you. [0.3] So is the front of that car. [0.3] And no, you're not losing it. Your brain just can't help seeing faces."
+  },
+  {
+   "id": "b",
+   "text": "It's called pareidolia: seeing faces in things that aren't faces. [0.3] Clouds, toast, burnt pans, the moon, one very sad cucumber."
+  },
+  {
+   "id": "c",
+   "text": "Why? Humans care a lot about faces. [0.3] Finding a face fast, friend or foe, is a big deal. [0.3] So the brain's face detector seems tuned to say yes first and check later."
+  },
+  {
+   "id": "d",
+   "text": "In 2009, Nouchine Hadjikhani's team recorded brain activity while people viewed things that looked like faces. [0.3] About one hundred sixty-five milliseconds in, the brain's face area responded, much like it does for real faces. Everyday objects didn't do that."
+  },
+  {
+   "id": "e",
+   "text": "In 2020, Susan Wardle and colleagues tested twenty-two people with illusory faces, like bell peppers and coffee cups. [0.3] At first, the brain treated them like real faces. [0.3] Within about a quarter of a second, it switched them back to ordinary objects."
+  },
+  {
+   "id": "f",
+   "text": "So it looks like a quick false alarm, then a correction right after. [0.3] You see the face, then you remember it's a pepper after all. [0.3] All in a blink."
+  },
+  {
+   "id": "g",
+   "text": "Now the honest part. [0.3] Those studies were small, and the reason why is still just a hypothesis, for now. [0.3] Scientists suggest an early, very sensitive face detector, but exactly how it works is still being studied."
+  },
+  {
+   "id": "h",
+   "text": "So next time your toaster looks furious, relax. [0.3] It isn't judging you. [0.3] Your brain is just really, really good at faces."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "counter",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "judging",
+        "alarm"
+       ]
+      ],
+      "hp": 0.3,
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "( O _ O )",
+     "at": "outlet",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.5
+     ],
+     [
+      "pop",
+      "outlet",
+      0.6
+     ],
+     [
+      "duum",
+      "judging",
+      0.8
+     ],
+     [
+      "gasp",
+      "judging",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "front",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1400,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": [
+       "neutral",
+       [
+        "of",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "( > _ < )",
+     "at": "of",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "of",
+      0.6
+     ],
+     [
+      "squeak",
+      "front",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "losing",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "alarm",
+       [
+        "brain",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NOT LOSING IT",
+     "at": "losing",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "losing",
+      0.5
+     ],
+     [
+      "ding",
+      "help",
+      0.4
+     ],
+     [
+      "sparkle",
+      "brain",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "PAREIDOLIA",
+     "at": "called",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.5
+     ],
+     [
+      "duum",
+      "called",
+      0.9
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "toast",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "pointUp",
+      "ex": "joy",
+      "hp": -0.5,
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CLOUDS. TOAST.|BURNT PANS. MOON.",
+     "at": "burnt",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "toast",
+      0.5
+     ],
+     [
+      "pop",
+      "burnt",
+      0.5
+     ],
+     [
+      "pop",
+      "moon",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "sad",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "produce",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "neutral",
+       [
+        "very",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "( T _ T )",
+     "at": "sad",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "one",
+      0.5
+     ],
+     [
+      "rimshot",
+      "very",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FACES MATTER",
+     "at": "care",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "care",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "fast",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "friend",
+        "alarm"
+       ]
+      ],
+      "who": "blue"
+     },
+     {
+      "at": "seat",
+      "dx": 150,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FRIEND OR FOE?",
+     "at": "friend",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "friend",
+      0.4
+     ],
+     [
+      "gasp",
+      "foe",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "brain's",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": [
+       "think",
+       [
+        "yes",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YES FIRST.|CHECK LATER.",
+     "at": "tuned",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "yes",
+      0.5
+     ],
+     [
+      "boing",
+      "check",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -150,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "board",
+      "dx": 200,
+      "yaw": -0.3,
+      "pose": "point",
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.3,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2009: BRAIN ACTIVITY|FACE-LIKE OBJECTS",
+     "at": "2009",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "2009",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "hundred",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "pointUp",
+      "ex": "smile",
+      "hp": -0.3,
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "~165 MS:|FACE AREA RESPONDS",
+     "at": "milliseconds",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "hundred",
+      0.4
+     ],
+     [
+      "duum",
+      "milliseconds",
+      0.9
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "objects",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": "neutral",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ORDINARY OBJECTS:|NO RESPONSE",
+     "at": "didn't",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "bonk",
+      "didn't",
+      0.5
+     ],
+     [
+      "squeak",
+      "objects",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2020: 22 PEOPLE|BELL PEPPERS, MUGS",
+     "at": "2020",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "2020",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "first",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "real",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "AT FIRST:|LIKE REAL FACES",
+     "at": "real",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gasp",
+      "first",
+      0.4
+     ],
+     [
+      "duum",
+      "real",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "quarter",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "alarm",
+       [
+        "ordinary",
+        "smile"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "~0.25 S LATER:|ORDINARY OBJECTS",
+     "at": "switched",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "quarter",
+      0.5
+     ],
+     [
+      "pop",
+      "switched",
+      0.5
+     ],
+     [
+      "rimshot",
+      "back",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hips",
+      "ex": [
+       "alarm",
+       [
+        "correction",
+        "smile"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FALSE ALARM,|THEN FIX",
+     "at": "quick",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "sting",
+      "quick",
+      0.4
+     ],
+     [
+      "ding",
+      "correction",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "remember",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": [
+       "think",
+       [
+        "pepper",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "OH. IT'S A PEPPER.",
+     "at": "pepper",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gasp",
+      "see",
+      0.4
+     ],
+     [
+      "boing",
+      "pepper",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "shelves",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE HONEST|PART",
+     "at": "honest",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "honest",
+      0.7
+     ],
+     [
+      "sting",
+      "honest",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "small",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SMALL STUDIES|WHY = HYPOTHESIS",
+     "at": "hypothesis",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "small",
+      0.4
+     ],
+     [
+      "bonk",
+      "hypothesis",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "suggest",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EARLY, SENSITIVE|FACE DETECTOR",
+     "at": "sensitive",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "early",
+      0.4
+     ],
+     [
+      "tick",
+      "works",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "toaster",
+        "laugh"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "RELAX.",
+     "at": "looks",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "boing",
+      "furious",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "isn't",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "IT ISN'T|JUDGING YOU",
+     "at": "judging",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "judging",
+      0.5
+     ],
+     [
+      "ding",
+      "isn't",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "just",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "GOOD AT FACES",
+     "at": "good",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "just",
+      0.8
+     ],
+     [
+      "sparkle",
+      "good",
+      0.4
+     ],
+     [
+      "rimshot",
+      "good",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
