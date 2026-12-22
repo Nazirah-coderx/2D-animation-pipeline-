@@ -1,0 +1,1427 @@
+{
+ "id": "tip-of-tongue-word-retrieval",
+ "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+ "youtube": {
+  "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+  "description": "Why can you know a word and still not say it? A psychology look at the tip-of-the-tongue state and word retrieval.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Brown (1991), A review of the tip-of-the-tongue experience, Psychological Bulletin 109(2):204-223. Covers Brown & McNeill (1966): TOTs on about 13% of retrieval attempts; first-letter guesses right about 57% of the time versus about 10% in a don't-know control. Also: TOTs occur about once a week, are more frequent with age (diary averages of about 1.0 per week for younger adults and 1.7 for older adults), and many resolve on their own: https://core.ac.uk/download/208321001.pdf and abstract https://www.ncbi.nlm.nih.gov/pubmed/2034750\n- Burke & Shafto (2004), Aging and Language Production, Current Directions in Psychological Science. Describes the transmission-deficit view: meaning is active but connections to sounds are weak, especially for rarely used words and proper names: https://pmc.ncbi.nlm.nih.gov/articles/PMC2293308\n\nCaveats: researchers still debate the mechanism (incomplete activation or weak links, blocking by a competing word, and others), and they may work together. Figures come from specific studies and vary by method. I did not verify any general fix for tip-of-the-tongue moments; \"pops back on its own\" reflects that many resolve spontaneously, in varying proportions across studies. The actor, boat and 3 a.m. jokes are illustrations. General information only."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Quick, who's the actor in that movie with the boat, again? [0.3] You remember his haircut and his dog. You cannot say his name."
+  },
+  {
+   "id": "b",
+   "text": "Congratulations, you're having a tip-of-the-tongue moment. [0.3] It's the strong feeling you know a word, but it's just out of reach."
+  },
+  {
+   "id": "c",
+   "text": "In 1966, Brown and McNeill read people definitions of rare words and asked for the word. [0.3] About thirteen percent of the time, people reported being on the tip of the tongue."
+  },
+  {
+   "id": "d",
+   "text": "Here's what's wild: they often knew pieces of it. [0.3] Guessing the first letter, they were right about fifty-seven percent of the time, versus about ten percent when they truly didn't know the word."
+  },
+  {
+   "id": "e",
+   "text": "So the word isn't gone. [0.3] One leading idea says the meaning is active, but the link to the sounds is weak, especially for rarely used words and names. [0.3] You know the shop, the street, and the door, but not the number on it."
+  },
+  {
+   "id": "f",
+   "text": "That's why names are the worst. [0.3] These moments also grow more common with age: in diary studies, about 1.7 a week for older adults, versus one for younger ones."
+  },
+  {
+   "id": "g",
+   "text": "Another idea is blocking: a wrong word keeps barging in. [0.3] Researchers still debate which explanation is right, and both may play a part."
+  },
+  {
+   "id": "h",
+   "text": "So what helps? [0.3] Most of these moments pass, often when the word pops back on its own. [0.3] And that actor? Don't worry. It will come to you at three in the morning."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -200,
+      "yaw": 0.5,
+      "pose": "point",
+      "ex": [
+       "think",
+       [
+        "actor",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "sofa",
+      "dx": 200,
+      "yaw": -0.5,
+      "pose": "shrug",
+      "ex": "think",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THAT ACTOR...|WHAT'S HIS NAME?",
+     "at": "actor",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.5
+     ],
+     [
+      "scratch",
+      0.9,
+      0.4,
+      0,
+      0.6
+     ],
+     [
+      "pop",
+      "actor",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "movie",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "boat",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE ONE WITH|THE BOAT",
+     "at": "boat",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "movie",
+      0.4
+     ],
+     [
+      "boing",
+      "boat",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "remember",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": [
+       "joy",
+       [
+        "haircut",
+        "think"
+       ],
+       [
+        "cannot",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YOU CANNOT|SAY HIS NAME",
+     "at": "cannot",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "haircut",
+      0.4
+     ],
+     [
+      "duum",
+      "cannot",
+      0.9
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "TIP-OF-THE-TONGUE|MOMENT",
+     "at": "you're",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "you're",
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "strong",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YOU KNOW IT.|YOU CAN'T SAY IT.",
+     "at": "just",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "strong",
+      0.4
+     ],
+     [
+      "ding",
+      "just",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1966: BROWN|AND MCNEILL",
+     "at": "1966",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "1966",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "definitions",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": -250,
+      "pose": "chin",
+      "who": "n1"
+     },
+     {
+      "at": "desks",
+      "dx": 0,
+      "pose": "scratch",
+      "who": "n2"
+     },
+     {
+      "at": "desks",
+      "dx": 250,
+      "pose": "think",
+      "who": "n3"
+     },
+     {
+      "at": "board",
+      "dx": 0,
+      "pose": "point",
+      "ex": "smile",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.85,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "READ A DEFINITION.|NAME THE WORD.",
+     "at": "rare",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "definitions",
+      0.4
+     ],
+     [
+      "boing",
+      "asked",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "thirteen",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": [
+       "think",
+       [
+        "tip",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "~13% OF TRIES|FELT TIP-OF-TONGUE",
+     "at": "percent",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "thirteen",
+      0.9
+     ],
+     [
+      "pop",
+      "percent",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "wild",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THEY KNEW|PIECES OF IT",
+     "at": "wild",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "sting",
+      "wild",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "first",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.2,
+      "pose": "pointUp",
+      "ex": "smile",
+      "hp": -0.3,
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "FIRST LETTER:|~57% RIGHT",
+     "at": "fifty-seven",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "first",
+      0.5
+     ],
+     [
+      "ding",
+      "fifty-seven",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "versus",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "think",
+       [
+        "ten",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DON'T KNOW:|~10% RIGHT",
+     "at": "ten",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "versus",
+      0.8
+     ],
+     [
+      "bonk",
+      "truly",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE WORD|ISN'T GONE",
+     "at": "isn't",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "ding",
+      "isn't",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "leading",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "MEANING: ON.|SOUNDS: WEAK LINK",
+     "at": "meaning",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "leading",
+      0.4
+     ],
+     [
+      "pop",
+      "meaning",
+      0.5
+     ],
+     [
+      "zap",
+      "weak",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "shop",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": [
+       "smile",
+       [
+        "number",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SHOP. STREET. DOOR.|NOT THE NUMBER.",
+     "at": "street",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "shop",
+      0.4
+     ],
+     [
+      "tick",
+      "street",
+      0.4
+     ],
+     [
+      "tick",
+      "door",
+      0.4
+     ],
+     [
+      "boing",
+      "number",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": "sad",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NAMES:|THE WORST",
+     "at": "names",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "duum",
+      "names",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "age",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "think",
+      "who": "gray"
+     },
+     {
+      "at": "bench",
+      "dx": 150,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "chin",
+      "ex": "think",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "MORE COMMON|WITH AGE",
+     "at": "common",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "age",
+      0.4
+     ],
+     [
+      "pop",
+      "common",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "diary",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DIARIES: ~1.7/WEEK|OLDER, ~1/WEEK YOUNGER",
+     "at": "older",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "diary",
+      0.4
+     ],
+     [
+      "pop",
+      "older",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "crossed",
+      "ex": [
+       "neutral",
+       [
+        "barging",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BLOCKING:|A WRONG WORD BARGES IN",
+     "at": "blocking",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "squeak",
+      "barging",
+      0.5
+     ],
+     [
+      "bonk",
+      "wrong",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "debate",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "STILL DEBATED|MAY BOTH APPLY",
+     "at": "still",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "debate",
+      0.8
+     ],
+     [
+      "scratch",
+      "both",
+      0.4,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHAT HELPS?",
+     "at": "what",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "what",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "pass",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "pops",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "OFTEN IT POPS|BACK ON ITS OWN",
+     "at": "pops",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "pops",
+      0.7
+     ],
+     [
+      "sparkle",
+      "pops",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "come",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "three",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "3 A.M.:|THE ACTOR'S NAME",
+     "at": "three",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      0.1,
+      0.3,
+      0,
+      1.2
+     ],
+     [
+      "duum",
+      "three",
+      0.9
+     ],
+     [
+      "boing",
+      "in",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
