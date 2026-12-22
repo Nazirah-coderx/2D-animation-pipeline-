@@ -1,0 +1,1674 @@
+{
+ "id": "conversation-competition-one-upping",
+ "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+ "youtube": {
+  "title": "How Magicians Make You Miss Things Happening Right in Front of You",
+  "description": "Why do some people turn every conversation into a competition? A psychology look at one-upping, social comparison and the need to feel better than others.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Derber (1979), The Pursuit of Attention: Power and Ego in Everyday Life, Oxford University Press. Describes \"shift\" responses (turning attention back to yourself) versus \"support\" responses (keeping the other person talking), as summarised by Celeste Headlee at TED Ideas: https://www.ted.com/ideas/why-we-should-all-stop-saying-i-know-exactly-how-you-feel/\n- Festinger (1954) and Wills (1981), social comparison theory: a drive for self-evaluation through comparison with others, and downward comparison when the self feels threatened, aimed at protecting self-esteem; as summarised in Morina (2021), Perspectives on Psychological Science: https://pmc.ncbi.nlm.nih.gov/articles/PMC8564255\n- Gibbons & Buunk (1999), Individual differences in social comparison: development of a scale of social comparison orientation, Journal of Personality and Social Psychology. People systematically differ in how much they compare themselves with others (summary via the Max Planck Institute for Social Law and Social Policy page on the German INCOM scale): https://mpisoc.mpg.de/en/social-law/publications/detail/publication/individual-differences-in-social-comparison-and-its-consequences-for-life-satisfaction-introducing-a-short-scale-of-the-iowa-netherlands-comparison-orientation-measure\n\nCaveats: these sources do not directly test why someone turns conversations into competitions. Connecting one-upping to a need to feel secure or superior is a plausible interpretation, not a proven cause, and it will not fit every person. This is general psychology, not a diagnosis of anyone, and \"shifting\" is something almost everyone does sometimes. The dialogue and examples are jokes. General information only."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "A friend says, I had a rough week. [0.3] You say, oh, mine was worse, I had two rough weeks. [0.3] Congratulations, you're in the Conversation Olympics, and nobody asked for a medal."
+  },
+  {
+   "id": "b",
+   "text": "Some people turn everything into a contest. [0.3] When you're tired, they're exhausted, apparently. When you get promoted, they get promoted twice, naturally. [0.3] So why do they?"
+  },
+  {
+   "id": "c",
+   "text": "Sociologist Charles Derber described two kinds of replies. [0.3] A support response keeps the other person talking: why, what happened next? [0.3] A shift response drags the spotlight back to you: me too, only worse, actually."
+  },
+  {
+   "id": "d",
+   "text": "Shifting is normal. [0.3] Celeste Headlee notes our brains link what we hear to our own memories, automatically. [0.3] It only becomes a pattern when the spotlight never goes back."
+  },
+  {
+   "id": "e",
+   "text": "Now add comparison. [0.3] In 1954, Leon Festinger proposed a drive to evaluate ourselves by comparing. [0.3] And researchers found some people compare far more than others."
+  },
+  {
+   "id": "f",
+   "text": "There's a second motive: feeling good. [0.3] Thomas Wills's 1981 research on downward comparison suggests threatened people compare with those worse off to feel better."
+  },
+  {
+   "id": "g",
+   "text": "So one possible reading is that one-upping is a quick way to feel secure. [0.3] If my week was worse, or better, then I matter, right? [0.3] But that's an interpretation, not a diagnosis, and it won't fit everyone."
+  },
+  {
+   "id": "h",
+   "text": "A kinder move: ask one more question before sharing your own story. [0.3] Most people with a rough week probably want to be heard, not ranked. [0.3] In conversation, winning often costs you the connection."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "face",
+      "ex": [
+       "sad",
+       [
+        "says",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"ROUGH WEEK.\"",
+     "at": "friend",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "friend",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "mine",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hips",
+      "ex": [
+       "smile",
+       [
+        "two",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"MINE WAS WORSE.\"",
+     "at": "worse",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "mine",
+      0.8
+     ],
+     [
+      "boing",
+      "two",
+      0.5
+     ],
+     [
+      "rimshot",
+      "two",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "olympics",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": -250,
+      "yaw": 0.4,
+      "pose": "cheer",
+      "ex": "alarm",
+      "who": "purple"
+     },
+     {
+      "at": "bench",
+      "dx": 250,
+      "yaw": -0.4,
+      "pose": "cheer",
+      "ex": [
+       "joy",
+       [
+        "asked",
+        "alarm"
+       ]
+      ],
+      "who": "gray"
+     },
+     {
+      "at": "bench",
+      "dx": 0,
+      "pose": "crossed",
+      "ex": "neutral",
+      "who": "n1"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      430,
+      0.85,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      430,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CONVERSATION|OLYMPICS",
+     "at": "nobody",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "olympics",
+      0.5
+     ],
+     [
+      "ding",
+      "nobody",
+      0.5
+     ],
+     [
+      "bonk",
+      "asked",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EVERYTHING IS|A CONTEST",
+     "at": "everything",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "duum",
+      "everything",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "tired",
+   "wsAct",
+   {
+    "scene": "living",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "sofa",
+      "dx": -200,
+      "yaw": 0.5,
+      "pose": "idle",
+      "ex": [
+       "sleepy",
+       [
+        "tired",
+        "sleepy"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "sofa",
+      "dx": 200,
+      "yaw": -0.5,
+      "pose": "crossed",
+      "ex": [
+       "neutral",
+       [
+        "exhausted",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "TIRED?|EXHAUSTED!",
+     "at": "exhausted",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "tired",
+      0.5
+     ],
+     [
+      "boing",
+      "exhausted",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "twice",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": [
+       "joy",
+       [
+        "twice",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "PROMOTED?|TWICE.",
+     "at": "twice",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "cashreg",
+      "twice",
+      0.4
+     ],
+     [
+      "gasp",
+      "twice",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "why",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "think",
+       [
+        "why",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHY?",
+     "at": "why",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "scratch",
+      0.1,
+      0.4,
+      0,
+      0.6
+     ],
+     [
+      "tick",
+      "why",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CHARLES DERBER:|TWO KINDS OF REPLIES",
+     "at": "charles",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "charles",
+      0.5
+     ],
+     [
+      "ding",
+      "described",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "support",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "table",
+      "dx": 200,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "happened",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SUPPORT:|KEEPS THEM TALKING",
+     "at": "keeps",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "support",
+      0.5
+     ],
+     [
+      "sparkle",
+      "happened",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "shift",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "yaw": 0.4,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "worse",
+        "sad"
+       ]
+      ],
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 200,
+      "yaw": -0.4,
+      "pose": "hips",
+      "ex": [
+       "smile",
+       [
+        "spotlight",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SHIFT:|SPOTLIGHT BACK|TO ME",
+     "at": "spotlight",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "drags",
+      0.5
+     ],
+     [
+      "boing",
+      "worse",
+      0.5
+     ],
+     [
+      "duum",
+      "spotlight",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SHIFTING IS|NORMAL",
+     "at": "is",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "is",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "headlee",
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BRAINS LINK NEW INFO|TO OWN MEMORIES",
+     "at": "brains",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "headlee",
+      0.4
+     ],
+     [
+      "pop",
+      "memories",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "pattern",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1450,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "neutral",
+       [
+        "never",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "x": 1900,
+      "yaw": -0.5,
+      "pose": "hips",
+      "ex": "smile",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.1,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.5,
+      0
+     ]
+    ],
+    "card": {
+     "text": "A PATTERN:|SPOTLIGHT NEVER BACK",
+     "at": "pattern",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "pattern",
+      0.8
+     ],
+     [
+      "sting",
+      "never",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NOW: COMPARISON",
+     "at": "add",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "add",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "1954",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "pointUp",
+      "ex": "smile",
+      "hp": -0.3,
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1954: FESTINGER|WE COMPARE TO SELF-EVALUATE",
+     "at": "leon",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "1954",
+      0.4
+     ],
+     [
+      "ding",
+      "evaluate",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "found",
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": -150,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": [
+       "think",
+       [
+        "some",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "seat",
+      "dx": 150,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "n4"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      420,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      420,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SOME COMPARE|FAR MORE",
+     "at": "far",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "some",
+      0.5
+     ],
+     [
+      "boing",
+      "far",
+      0.4
+     ],
+     [
+      "duum",
+      "compare",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "neutral",
+       [
+        "motive",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE SECOND MOTIVE:|FEELING GOOD",
+     "at": "second",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "second",
+      0.5
+     ],
+     [
+      "sparkle",
+      "motive",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "research",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DOWNWARD COMPARISON|WILLS, 1981",
+     "at": "downward",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "research",
+      0.4
+     ],
+     [
+      "ding",
+      "suggests",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "threatened",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "worse",
+        "smile"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THREATENED SELF:|COMPARE DOWNWARD",
+     "at": "compare",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "gasp",
+      "threatened",
+      0.5
+     ],
+     [
+      "duum",
+      "worse",
+      0.8
+     ],
+     [
+      "sparkle",
+      "feel",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ONE POSSIBLE READING",
+     "at": "reading",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      "reading",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "week",
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "x": 1200,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "sad",
+       [
+        "matter",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"I MATTER.\"",
+     "at": "matter",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "worse",
+      0.5
+     ],
+     [
+      "ding",
+      "matter",
+      0.5
+     ],
+     [
+      "sparkle",
+      "matter",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "interpretation",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "think",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "AN INTERPRETATION,|NOT A DIAGNOSIS",
+     "at": "interpretation",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "interpretation",
+      0.8
+     ],
+     [
+      "scratch",
+      "won't",
+      0.4,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ONE MORE QUESTION",
+     "at": "move",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "move",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "want",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": [
+       "sad",
+       [
+        "heard",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "HEARD,|NOT RANKED",
+     "at": "heard",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "heard",
+      0.5
+     ],
+     [
+      "sparkle",
+      "heard",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "winning",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "joy",
+       [
+        "costs",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WINNING OFTEN COSTS|THE CONNECTION",
+     "at": "costs",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "winning",
+      0.8
+     ],
+     [
+      "boing",
+      "costs",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
