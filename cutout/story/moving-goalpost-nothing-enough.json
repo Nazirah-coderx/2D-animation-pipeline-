@@ -1,0 +1,1738 @@
+{
+ "id": "moving-goalpost-nothing-enough",
+ "title": "The Moving Goalpost Trick: Why Nothing You Do Is Ever Enough",
+ "youtube": {
+  "title": "The Moving Goalpost Trick: Why Nothing You Do Is Ever Enough",
+  "description": "The moving goalpost trick: why a win never feels like enough, and what that can do to your confidence. A psychology Short with a few honest caveats.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Hedonic treadmill (Brickman & Campbell, 1971) and expectations (Rutledge et al., 2014), as summarised by LSE Psychology: https://blogs.lse.ac.uk/psychologylse/2022/04/05/i-cant-get-no-satisfaction\n- Diener, Lucas & Scollon (2006), Beyond the hedonic treadmill: revising the adaptation theory of well-being, American Psychologist. Set points differ between people and can shift: https://pubmed.ncbi.nlm.nih.gov/16719675/\n- Maier & Seligman (2016), Learned helplessness at fifty, Psychological Review. Animals given inescapable shocks later failed to try to escape; the authors now argue passivity is the default and that detecting control is the active ingredient: https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136\n- Curran & Hill (2022), Psychological Bulletin, via LSE news. Parental expectations and criticism were linked with perfectionism (a large link with socially prescribed perfectionism), and perceived expectations rose over time. Correlational: https://www.lse.ac.uk/News/Latest-news-from-LSE/2022/c-Mar-22/Rising-Parental-Expectations-Linked-to-Perfectionism\n\nCaveats: no source here directly tests \"moving goalposts\" at work or school. Learned helplessness comes from animal and lab research, so it is an analogy for everyday life, not proof. The perfectionism findings are correlational and come from students in the UK, US and Canada. This is general psychology, not a diagnosis. If constant pressure is weighing on you, a doctor or therapist can help. The dialogue and examples are jokes."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "You hit the goal. [0.3] Great job, says the boss, now the goal is twice as far. [0.3] You sprint there, sweating, and the boss says, oh, we moved it again."
+  },
+  {
+   "id": "b",
+   "text": "Welcome to the moving goalpost trick. [0.3] You score, and somebody quietly drags the posts down the field. [0.3] So why does nothing ever feel like enough?"
+  },
+  {
+   "id": "c",
+   "text": "Meet Sam. [0.3] Sam gets a ninety-five on the exam, and hears, why not a hundred? [0.3] Next time, Sam gets a hundred, and hears, well, it was an easy test. [0.3] Same effort, brand new excuse."
+  },
+  {
+   "id": "d",
+   "text": "Researchers call part of this hedonic adaptation. [0.3] In 1971, Brickman and Campbell described a treadmill: good events lift us, then we adapt and the thrill fades. [0.3] Later work shows it isn't that rigid."
+  },
+  {
+   "id": "e",
+   "text": "Expectations matter too. [0.3] A 2014 study by Rutledge and colleagues found that happiness in the moment reflects expectations, so a win can feel flat when you expected more. [0.3] Raise the bar, and the same win shrinks."
+  },
+  {
+   "id": "f",
+   "text": "Now the dark part. [0.3] In classic learned helplessness experiments, animals given shocks they couldn't escape later stopped trying. [0.3] That's animals, so treat it as an analogy, not proof."
+  },
+  {
+   "id": "g",
+   "text": "So what might this do to confidence? [0.3] If wins never count, you may start measuring yourself by what's missing. [0.3] Curran and Hill's research links rising parental expectations with perfectionism, though that's correlation, not proof."
+  },
+  {
+   "id": "h",
+   "text": "Try this. [0.3] Define done before you start. [0.3] And check who's moving the posts, because sometimes it's you."
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": -100,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "desk",
+      "dx": 300,
+      "yaw": -0.5,
+      "pose": "crossed",
+      "ex": "smile",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "GOAL: HIT!",
+     "at": "hit",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "ding",
+      "hit",
+      0.5
+     ],
+     [
+      "sparkle",
+      "hit",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "job",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "n2"
+     },
+     {
+      "at": "rail",
+      "dx": 400,
+      "yaw": -0.5,
+      "pose": "idle",
+      "ex": [
+       "smile",
+       [
+        "twice",
+        "alarm"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NOW|TWICE AS FAR",
+     "at": "twice",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "job",
+      0.4
+     ],
+     [
+      "duum",
+      "twice",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "sprint",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "treadmill",
+      "dx": 0,
+      "yaw": 0.5,
+      "pose": "idle",
+      "ex": [
+       "alarm",
+       [
+        "sweating",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"WE MOVED IT.\"",
+     "at": "moved",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "sprint",
+      0.4
+     ],
+     [
+      "scratch",
+      "moved",
+      0.5,
+      0,
+      0.6
+     ],
+     [
+      "boing",
+      "it",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE MOVING|GOALPOST TRICK",
+     "at": "moving",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "duum",
+      "goalpost",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "score",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": -200,
+      "yaw": 0.4,
+      "pose": "cheer",
+      "ex": [
+       "joy",
+       [
+        "drags",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "towel",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "hips",
+      "ex": "smile",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "POSTS MOVE|QUIETLY",
+     "at": "quietly",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "score",
+      0.5
+     ],
+     [
+      "slidewhistle",
+      "drags",
+      0.5,
+      0,
+      1.0
+     ],
+     [
+      "pop",
+      "posts",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "nothing",
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "bed",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": [
+       "sad",
+       [
+        "ever",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NEVER ENOUGH",
+     "at": "ever",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "nothing",
+      0.4
+     ],
+     [
+      "sting",
+      "ever",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "who": "gray"
+     },
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SAM: 95%",
+     "at": "ninety-five",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "ding",
+      "ninety-five",
+      0.5
+     ],
+     [
+      "sparkle",
+      "exam",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "why",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "neutral",
+      "talk": 1,
+      "who": "n3"
+     },
+     {
+      "at": "desks",
+      "dx": 100,
+      "yaw": -0.3,
+      "pose": "shrug",
+      "ex": [
+       "sad",
+       [
+        "not",
+        "sad"
+       ]
+      ],
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHY NOT|100?",
+     "at": "not",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "not",
+      0.8
+     ],
+     [
+      "gasp",
+      "why",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "easy",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "brand",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"EASY TEST.\"",
+     "at": "easy",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "easy",
+      0.4
+     ],
+     [
+      "boing",
+      "brand",
+      0.4
+     ],
+     [
+      "scratch",
+      "brand",
+      0.4,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "HEDONIC|ADAPTATION",
+     "at": "hedonic",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "hedonic",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "1971",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "treadmill",
+      "dx": 0,
+      "yaw": 0.5,
+      "pose": "idle",
+      "ex": [
+       "smile",
+       [
+        "thrill",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1971: THE|HEDONIC TREADMILL",
+     "at": "treadmill",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "1971",
+      0.4
+     ],
+     [
+      "ding",
+      "campbell",
+      0.4
+     ],
+     [
+      "rise",
+      "lift",
+      0.3,
+      0,
+      1.0
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "shows",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "NOT A FIXED RULE:|SET POINTS CAN SHIFT",
+     "at": "isn't",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "shows",
+      0.4
+     ],
+     [
+      "pop",
+      "isn't",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "EXPECTATIONS|MATTER",
+     "at": "matter",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "matter",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "2014",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "pointUp",
+      "ex": "think",
+      "hp": -0.3,
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2014: RUTLEDGE|HAPPINESS TRACKS|EXPECTATIONS",
+     "at": "rutledge",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "2014",
+      0.4
+     ],
+     [
+      "ding",
+      "reflects",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "flat",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": [
+       "smile",
+       [
+        "flat",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "A WIN,|BUT FLAT",
+     "at": "flat",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "flat",
+      0.5
+     ],
+     [
+      "sting",
+      "expected",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "bar",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "pointUp",
+      "ex": [
+       "neutral",
+       [
+        "same",
+        "sad"
+       ]
+      ],
+      "hp": -0.4,
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "BAR RAISED:|SAME WIN, SMALLER",
+     "at": "bar",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rise",
+      "bar",
+      0.3,
+      0,
+      1.0
+     ],
+     [
+      "duum",
+      "same",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "@0",
+      "x": 1200,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "alarm",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE DARK PART",
+     "at": "dark",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "duum",
+      "dark",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "learned",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "LEARNED|HELPLESSNESS",
+     "at": "helplessness",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "learned",
+      0.4
+     ],
+     [
+      "zap",
+      "shocks",
+      0.4
+     ],
+     [
+      "sting",
+      "couldn't",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "treat",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ANALOGY,|NOT PROOF",
+     "at": "analogy",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "treat",
+      0.4
+     ],
+     [
+      "ding",
+      "analogy",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHAT ABOUT|CONFIDENCE?",
+     "at": "might",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      "might",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "wins",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "sad",
+       [
+        "measuring",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WINS DON'T COUNT",
+     "at": "never",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "never",
+      0.8
+     ],
+     [
+      "gasp",
+      "start",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "hill's",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CURRAN & HILL:|PARENTAL EXPECTATIONS|AND PERFECTIONISM",
+     "at": "parental",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "research",
+      0.4
+     ],
+     [
+      "ding",
+      "perfectionism",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "though",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "shrug",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CORRELATION,|NOT PROOF",
+     "at": "correlation",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "scratch",
+      "though",
+      0.4,
+      0,
+      0.6
+     ],
+     [
+      "pop",
+      "correlation",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "kitchen",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      0.6,
+      0.5
+     ],
+     [
+      "sparkle",
+      1.0,
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "done",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "hold",
+      "ex": [
+       "smile",
+       [
+        "before",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DEFINE \"DONE\"|BEFORE YOU START",
+     "at": "before",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "done",
+      0.5
+     ],
+     [
+      "sparkle",
+      "before",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "check",
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "dusk",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WHO'S MOVING|THE POSTS?",
+     "at": "moving",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      "check",
+      0.4
+     ],
+     [
+      "tick",
+      "who's",
+      0.4
+     ],
+     [
+      "duum",
+      "posts",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "sometimes",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "alarm",
+       [
+        "it's",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SOMETIMES|IT'S YOU",
+     "at": "it's",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "sometimes",
+      0.4
+     ],
+     [
+      "ding",
+      "it's",
+      0.4
+     ],
+     [
+      "sparkle",
+      "it's",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
