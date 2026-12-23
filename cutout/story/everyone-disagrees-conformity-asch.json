@@ -1,0 +1,1517 @@
+{
+ "id": "everyone-disagrees-conformity-asch",
+ "title": "What Happens When Everyone Disagrees With You?",
+ "youtube": {
+  "title": "What Happens When Everyone Disagrees With You?",
+  "description": "What actually happens in your head when everyone disagrees with you? A look at the Asch conformity experiments, what a brain scan study found, and why one ally changes everything.\n\nSources (abstracts and summaries; I could not open every original paper):\n- Asch (1951), the line-judgment experiments. 50 students; about 32% of critical trials went along with a wrong majority, about 75% at least once, 25% never; with one actor giving the right answer, going along fell to about 5%. Figures from this summary, which also lists criticisms: https://www.simplypsychology.org/asch-conformity.html\n- Berns et al. (2005), Neurobiological correlates of social conformity and independence during mental rotation, Biological Psychiatry. Conformity was linked to changes in an occipital-parietal network; independence to greater amygdala and caudate activity: https://pesquisa.bvsalud.org/brasil/resource/pt/mdl-15978553\n- Bond & Smith (1996), meta-analysis of 133 Asch-type studies across 17 countries; more conformity in collectivist than in individualistic countries (summary): https://open.maricopa.edu/culturepsychology/chapter/conformity/\n\nCaveats: Asch's original sample was small, all male students, and measured public compliance (what people said), not private belief. Later replications and reviews report conformity effects but with variation. The brain scan result is one study, and the amygdala is linked to many functions, so \"emotion\" is a loose reading. The meeting scene is a joke. General psychology, not a diagnosis."
+ },
+ "voice": "am_adam",
+ "pace": {
+  "speed": 0.94,
+  "comma": 0.06,
+  "sentence": 0.26,
+  "beat": 0.75,
+  "lead": 0.5,
+  "tail": 1.4
+ },
+ "ambient": {
+  "chords": [
+   [
+    57,
+    60,
+    64,
+    67
+   ],
+   [
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    55,
+    59,
+    62,
+    65
+   ],
+   [
+    52,
+    55,
+    59,
+    62
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "id": "a",
+   "text": "Seven strangers insist the short line is longer. [0.3] You can see it plainly. [0.3] Everyone else sounds so sure. [0.3] So why are you doubting your own eyes?"
+  },
+  {
+   "id": "b",
+   "text": "In 1951, psychologist Solomon Asch set up exactly this. [0.3] Fifty students thought they were taking a vision test, but the other people were actors giving wrong answers on purpose."
+  },
+  {
+   "id": "c",
+   "text": "Alone, people almost never got the lines wrong. [0.3] With the group watching, they went along with the wrong answer about a third of the time."
+  },
+  {
+   "id": "d",
+   "text": "And roughly three quarters went along at least once. [0.3] Only a quarter never did."
+  },
+  {
+   "id": "e",
+   "text": "Now picture a meeting. [0.3] Everyone loves the terrible plan, so you say, sounds great. [0.3] Inside, your brain is screaming, but outside, you're a bobblehead."
+  },
+  {
+   "id": "f",
+   "text": "Why? [0.3] Psychologists describe two pulls: wanting to be right, and wanting to belong. [0.3] A 2005 brain scan study found that standing alone against the group lit up the amygdala, a region often linked to emotion."
+  },
+  {
+   "id": "g",
+   "text": "Here's the good news. [0.3] In Asch's variations, when just one actor gave the right answer, going along dropped to about five percent. [0.3] One ally can break the spell."
+  },
+  {
+   "id": "i",
+   "text": "Culture matters too. [0.3] A review of 133 studies in 17 countries found more going along in collectivist cultures than in individualistic ones."
+  },
+  {
+   "id": "h",
+   "text": "But remember, Asch measured what people said out loud, not what they believed. [0.3] So when everyone disagrees, ask yourself: am I wrong, or just outnumbered?"
+  }
+ ],
+ "shots": [
+  [
+   "a",
+   null,
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": -300,
+      "yaw": 0.5,
+      "pose": "idle",
+      "ex": "neutral",
+      "who": "gray"
+     },
+     {
+      "at": "board",
+      "dx": 100,
+      "yaw": -0.4,
+      "pose": "point",
+      "ex": "smile",
+      "who": "n1"
+     },
+     {
+      "at": "board",
+      "dx": 450,
+      "yaw": -0.3,
+      "pose": "crossed",
+      "ex": "smile",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"THE SHORT LINE|IS LONGER.\"",
+     "at": "strangers",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "duum",
+      "insist",
+      0.8
+     ],
+     [
+      "pop",
+      "strangers",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "can",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": [
+       "neutral",
+       [
+        "see",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "YOU CAN SEE IT",
+     "at": "see",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "can",
+      0.4
+     ],
+     [
+      "gasp",
+      "see",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "a",
+   "sounds",
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "doubting",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "DOUBTING YOUR|OWN EYES?",
+     "at": "doubting",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "sting",
+      "sounds",
+      0.3
+     ],
+     [
+      "scratch",
+      "doubting",
+      0.5,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.3,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.8,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1951: SOLOMON ASCH",
+     "at": "asch",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "asch",
+      0.5
+     ],
+     [
+      "ding",
+      "exactly",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "students",
+   "wsAct",
+   {
+    "scene": "classroom",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "desks",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "gray"
+     },
+     {
+      "at": "board",
+      "dx": -200,
+      "yaw": 0.3,
+      "pose": "crossed",
+      "ex": "smile",
+      "who": "n4"
+     },
+     {
+      "at": "board",
+      "dx": 300,
+      "yaw": -0.3,
+      "pose": "hips",
+      "ex": "smile",
+      "who": "n5"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.9,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.3,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"VISION TEST\"|(IT WASN'T)",
+     "at": "vision",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "students",
+      0.4
+     ],
+     [
+      "ding",
+      "vision",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "b",
+   "actors",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": "smile",
+      "who": "n2"
+     },
+     {
+      "at": "bench",
+      "dx": 250,
+      "sit": 1,
+      "yaw": -0.3,
+      "pose": "crossed",
+      "ex": "smile",
+      "who": "n6"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE OTHERS:|ACTORS",
+     "at": "giving",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "rimshot",
+      "actors",
+      0.4
+     ],
+     [
+      "duum",
+      "wrong",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   null,
+   "wsAct",
+   {
+    "scene": "library",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ALONE: ALMOST|NEVER WRONG",
+     "at": "people",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "ding",
+      "people",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "c",
+   "group",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "yaw": 0.4,
+      "pose": "shrug",
+      "ex": [
+       "sad",
+       [
+        "third",
+        "sad"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "n3"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WITH A GROUP:|ABOUT 1 IN 3",
+     "at": "third",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "group",
+      0.5
+     ],
+     [
+      "duum",
+      "third",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   null,
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "pointUp",
+      "ex": "think",
+      "hp": -0.3,
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "3 IN 4 WENT ALONG|AT LEAST ONCE",
+     "at": "three",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      "three",
+      0.4
+     ],
+     [
+      "boing",
+      "least",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "d",
+   "quarter",
+   "wsAct",
+   {
+    "scene": "park",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "bench",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "1 IN 4 NEVER DID",
+     "at": "never",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "quarter",
+      0.5
+     ],
+     [
+      "sparkle",
+      "never",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   null,
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "point",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": -0.3,
+      "pose": "crossed",
+      "ex": "smile",
+      "who": "n1"
+     },
+     {
+      "at": "cooler",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "idle",
+      "ex": "smile",
+      "who": "n2"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      0.8,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.2,
+      0
+     ]
+    ],
+    "card": {
+     "text": "A MEETING",
+     "at": "picture",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "pop",
+      "picture",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "loves",
+   "wsAct",
+   {
+    "scene": "office",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": [
+       "smile",
+       [
+        "sounds",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "\"SOUNDS GREAT!\"",
+     "at": "sounds",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "pop",
+      "terrible",
+      0.5
+     ],
+     [
+      "ding",
+      "sounds",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "e",
+   "brain",
+   "wsAct",
+   {
+    "scene": "rooftop",
+    "tod": "dusk",
+    "cast": [
+     {
+      "at": "rail",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "face",
+      "ex": [
+       "alarm",
+       [
+        "outside",
+        "joy"
+       ]
+      ],
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "INSIDE: SCREAMING|OUTSIDE: BOBBLEHEAD",
+     "at": "screaming",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "duum",
+      "screaming",
+      0.8
+     ],
+     [
+      "boing",
+      "outside",
+      0.5
+     ],
+     [
+      "rimshot",
+      "outside",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   null,
+   "wsAct",
+   {
+    "scene": "dorm",
+    "tod": "night",
+    "cast": [
+     {
+      "x": 1200,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "sfx": [
+     [
+      "scratch",
+      0.1,
+      0.4,
+      0,
+      0.6
+     ],
+     [
+      "tick",
+      0.9,
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "pulls",
+   "wsAct",
+   {
+    "scene": "gym",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "mirror",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "TWO PULLS:|BE RIGHT.|BELONG.",
+     "at": "right",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "pulls",
+      0.4
+     ],
+     [
+      "ding",
+      "right",
+      0.4
+     ],
+     [
+      "ding",
+      "describe",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "f",
+   "scan",
+   "wsAct",
+   {
+    "scene": "lab",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "board",
+      "dx": 0,
+      "yaw": 0.2,
+      "pose": "hold",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      480,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      480,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "2005 BRAIN SCAN:|AMYGDALA LIT UP",
+     "at": "2005",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "2005",
+      0.4
+     ],
+     [
+      "duum",
+      "amygdala",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   null,
+   "wsAct",
+   {
+    "scene": "street",
+    "tod": "golden",
+    "cast": [
+     {
+      "x": 1500,
+      "yaw": 0.3,
+      "pose": "cheer",
+      "ex": "joy",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "THE GOOD NEWS",
+     "at": "good",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "sparkle",
+      "good",
+      0.3
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "variations",
+   "wsAct",
+   {
+    "scene": "restaurant",
+    "tod": "indoorWarm",
+    "cast": [
+     {
+      "at": "table",
+      "dx": -200,
+      "yaw": 0.4,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "gray"
+     },
+     {
+      "at": "table",
+      "dx": 250,
+      "yaw": -0.4,
+      "pose": "idle",
+      "ex": [
+       "neutral",
+       [
+        "five",
+        "joy"
+       ]
+      ],
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ONE ALLY: ABOUT|5% WENT ALONG",
+     "at": "right",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "variations",
+      0.4
+     ],
+     [
+      "pop",
+      "five",
+      0.5
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "g",
+   "ally",
+   "wsAct",
+   {
+    "scene": "beach",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "towel",
+      "dx": -150,
+      "yaw": 0.4,
+      "pose": "cheer",
+      "ex": "joy",
+      "talk": 1,
+      "who": "blue"
+     },
+     {
+      "at": "towel",
+      "dx": 250,
+      "yaw": -0.5,
+      "pose": "cheer",
+      "ex": "joy",
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "cast",
+      450,
+      1.0,
+      0
+     ],
+     [
+      "end",
+      "cast",
+      450,
+      1.4,
+      0
+     ]
+    ],
+    "card": {
+     "text": "ONE ALLY BREAKS|THE SPELL",
+     "at": "break",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "boing",
+      "can",
+      0.4
+     ],
+     [
+      "sparkle",
+      "break",
+      0.3
+     ],
+     [
+      "duum",
+      "break",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "i",
+   null,
+   "wsAct",
+   {
+    "scene": "subway",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "seat",
+      "dx": 0,
+      "sit": 1,
+      "yaw": 0.3,
+      "pose": "chin",
+      "ex": "think",
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      420,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      420,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "CULTURE MATTERS",
+     "at": "matters",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      "matters",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "i",
+   "studies",
+   "wsAct",
+   {
+    "scene": "market",
+    "tod": "day",
+    "cast": [
+     {
+      "at": "aisle",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "open",
+      "ex": "smile",
+      "talk": 1,
+      "who": "purple"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      1.9,
+      0
+     ]
+    ],
+    "card": {
+     "text": "133 STUDIES,|17 COUNTRIES",
+     "at": "countries",
+     "tone": "cool",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "tick",
+      "review",
+      0.4
+     ],
+     [
+      "ding",
+      "countries",
+      0.4
+     ],
+     [
+      "pop",
+      "collectivist",
+      0.4
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   null,
+   "wsAct",
+   {
+    "scene": "bedroom",
+    "tod": "night",
+    "cast": [
+     {
+      "at": "desk",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "think",
+      "ex": "think",
+      "talk": 1,
+      "who": "blue"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.5,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.0,
+      0
+     ]
+    ],
+    "card": {
+     "text": "SAID,|NOT BELIEVED",
+     "at": "not",
+     "tone": "dark",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "whoosh",
+      0.05,
+      0.4
+     ],
+     [
+      "tick",
+      "remember",
+      0.4
+     ],
+     [
+      "scratch",
+      "not",
+      0.5,
+      0,
+      0.6
+     ]
+    ]
+   },
+   "whip"
+  ],
+  [
+   "h",
+   "everyone",
+   "wsAct",
+   {
+    "scene": "cafe",
+    "tod": "golden",
+    "cast": [
+     {
+      "at": "table",
+      "dx": 0,
+      "yaw": 0.3,
+      "pose": "shrug",
+      "ex": [
+       "think",
+       [
+        "wrong",
+        "alarm"
+       ]
+      ],
+      "talk": 1,
+      "who": "gray"
+     }
+    ],
+    "cam": [
+     [
+      0,
+      "@0",
+      450,
+      1.4,
+      0
+     ],
+     [
+      "end",
+      "@0",
+      450,
+      2.1,
+      0
+     ]
+    ],
+    "card": {
+     "text": "WRONG,|OR OUTNUMBERED?",
+     "at": "just",
+     "tone": "warm",
+     "x": "@0"
+    },
+    "sfx": [
+     [
+      "ding",
+      "everyone",
+      0.4
+     ],
+     [
+      "sting",
+      "wrong",
+      0.3
+     ],
+     [
+      "duum",
+      "just",
+      0.8
+     ]
+    ]
+   },
+   "whip"
+  ]
+ ]
+}
